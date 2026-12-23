@@ -18,7 +18,7 @@ def load(root: Path, file: Path, part: str | None = None) -> list[dict]:
     targets = {t["file"][:-4]: t for t in json.loads((root / "targets.json").read_text())}
     out, cache = [], {}
     for q in json.loads(file.read_text()):
-        if part and q["part"] != part:
+        if part and part not in (q["part"], q["id"]):
             continue
         if q["doc"] not in cache:
             t = targets[q["doc"]]
@@ -46,12 +46,15 @@ def summary(rows: list[dict]) -> dict:
 
 
 def run(questions: list[dict], model, out: Path | None = None) -> list[dict]:
-    rows = []
+    rows = json.loads(out.read_text())["rows"] if out and out.exists() else []  # a stopped run goes on where it was
+    done = {r["id"] for r in rows}
     for q in questions:
+        if q["id"] in done:
+            continue
         began = time.time()
         v = relevance.decide(q["who"], q["name"], q["cur"], q["changes"], model)
         rows.append({k: q[k] for k in ("id", "who", "affected", "articles")} | {"said": v.affected, "article": v.article, "quote": v.quote,
-                    "explanation": v.explanation, "refused": v.refused, "opened": v.opened, "steps": v.steps, "seconds": round(time.time() - began, 1)})
+                    "explanation": v.explanation, "refused": v.refused, "applies": v.applies, "opened": v.opened, "steps": v.steps, "trace": v.trace, "seconds": round(time.time() - began, 1)})
         r = rows[-1]
         print("ok " if r["said"] == r["affected"] else "?? " if r["said"] is None else "XX ", r["id"], r["article"], r["steps"], r["seconds"], flush=True)
         if out:

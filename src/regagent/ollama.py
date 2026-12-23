@@ -12,9 +12,9 @@ class Local:
         self.read_s = self.write_s = 0.0
         self.longest = 0
 
-    def __call__(self, messages: list[dict], tools: list[dict]) -> dict:
-        body = {"model": self.model, "messages": messages, "tools": tools, "stream": False, "think": self.think, "keep_alive": "10m",
-                "options": {"temperature": 0, "seed": 1, "num_ctx": self.context, "num_predict": 3000 if self.think else 700}}
+    def __call__(self, messages: list[dict], schema: dict) -> str:
+        body = {"model": self.model, "messages": messages, "format": schema, "stream": False, "think": self.think, "keep_alive": "10m",
+                "options": {"temperature": 0, "seed": 1, "num_ctx": self.context, "num_predict": 3000 if self.think else 450}}
         req = urllib.request.Request(f"{self.base}/api/chat", json.dumps(body).encode(), {"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=600) as r:
             d = json.loads(r.read())
@@ -23,4 +23,4 @@ class Local:
         self.wrote += d.get("eval_count", 0)
         self.write_s += d.get("eval_duration", 0) / 1e9
         self.longest = max(self.longest, d.get("prompt_eval_count", 0) + d.get("eval_count", 0))
-        return d["message"]
+        return d["message"]["content"]
