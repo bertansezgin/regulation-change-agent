@@ -1,0 +1,701 @@
+[
+ {
+  "id": "20260429-2-evet",
+  "part": "dev",
+  "doc": "20260429-2",
+  "who": "Yetki belgesi olan bir kuyumcuyum. Geçen hafta dükkânımı başka bir adrese taşıdım.",
+  "affected": true,
+  "articles": [
+   "8"
+  ],
+  "because": "içeriğindeki bilgilerden herhangi birinde değişiklik olması durumunda tadil edilir"
+ },
+ {
+  "id": "20260429-2-hayir",
+  "part": "dev",
+  "doc": "20260429-2",
+  "who": "Ev hanımıyım. Kendi bileziklerimi bozdurmak istiyorum, ticaret yapmıyorum.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "tacirler ile esnaf ve sanatkârların kuyum ticareti faaliyetlerini"
+ },
+ {
+  "id": "20260429-4-evet",
+  "part": "dev",
+  "doc": "20260429-4",
+  "who": "Kendi evimi emlakçı olmadan bir tanıdığıma satacağım. Alıcı parayı havaleyle ödemek istiyor.",
+  "affected": true,
+  "articles": [
+   "ek 1",
+   "2",
+   "geçici 1"
+  ],
+  "because": "İşletmelerin ve diğer gerçek veya tüzel kişilerin taşınmaz satışlarında"
+ },
+ {
+  "id": "20260429-4-hayir",
+  "part": "dev",
+  "doc": "20260429-4",
+  "who": "Bir alışveriş merkezini yönetiyoruz. Yaptığımız tek iş, AVM'deki boş dükkânların kiralanmasına aracılık etmek.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "alışveriş merkezlerindeki iş yerlerinin kiralanmasına aracılık hizmetleri bu Yönetmelik kapsamı dışındadır"
+ },
+ {
+  "id": "20260507-4-evet",
+  "part": "dev",
+  "doc": "20260507-4",
+  "who": "İnternetten yayın yapan bir televizyon kanalıyız. Lisans ücretini taksitle ödüyoruz ve RTÜK'e teminat mektubu verdik.",
+  "affected": true,
+  "articles": [
+   "12"
+  ],
+  "because": "Üst Kurula sunulan teminat mektupları kuruluşun talebi halinde yeni bir teminat mektubuyla değiştirilebilir"
+ },
+ {
+  "id": "20260507-4-hayir",
+  "part": "dev",
+  "doc": "20260507-4",
+  "who": "Sunucu kiralayan bir barındırma şirketiyiz. Bir televizyon kanalının sitesine yalnızca yer sağlıyoruz.",
+  "affected": false,
+  "articles": [
+   "2",
+   "12"
+  ],
+  "because": "yalnızca yer sağlayan gerçek ve tüzel kişiler, bu Yönetmeliğin uygulanmasında platform işletmecisi sayılmaz"
+ },
+ {
+  "id": "20261013-1-evet",
+  "part": "dev",
+  "doc": "20261013-1",
+  "who": "Şehir içinde uygulamayla kiralanan paylaşımlı elektrikli skuterler işletiyoruz.",
+  "affected": true,
+  "articles": [
+   "22",
+   "2"
+  ],
+  "because": "paylaşımlı e-skuter işletmeciliği faaliyeti yapanlar"
+ },
+ {
+  "id": "20261013-1-hayir",
+  "part": "dev",
+  "doc": "20261013-1",
+  "who": "Turistlere pedallı bisiklet kiralayan bir dükkânım var. Skuterimiz yok.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "karayolunda kullanılacak e-skuterler, paylaşımlı e-skuter işletmeciliği faaliyeti yapanlar"
+ },
+ {
+  "id": "20260826-1-evet",
+  "part": "dev",
+  "doc": "20260826-1",
+  "who": "Basit konaklama belgesi olan 18 odalı bir pansiyon işletiyorum. Bahçede yüzme havuzumuz var.",
+  "affected": true,
+  "articles": [
+   "8/a",
+   "10"
+  ],
+  "because": "Basit konaklama tesislerinde aşağıdaki nitelikler aranır"
+ },
+ {
+  "id": "20260826-1-hayir",
+  "part": "dev",
+  "doc": "20260826-1",
+  "who": "Turistlere günlük tekne turu düzenliyorum. Konaklama tesisim ya da plajım yok.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "basit konaklama tesislerine ve plaj işletmelerine belge verilmesine"
+ },
+ {
+  "id": "20260724-20-evet",
+  "part": "dev",
+  "doc": "20260724-20",
+  "who": "Süt ineği besleyen bir çiftliğim var. Tüberküloz testinde bir hayvan pozitif çıktı.",
+  "affected": true,
+  "articles": [
+   "7",
+   "9",
+   "11",
+   "12"
+  ],
+  "because": "son pozitif vaka uzaklaştırıldıktan"
+ },
+ {
+  "id": "20260724-20-hayir",
+  "part": "dev",
+  "doc": "20260724-20",
+  "who": "Yalnızca koyun ve keçi yetiştiriyorum, sığırım yok.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "sığır cinsi hayvanların tüberkülozdan korunması"
+ },
+ {
+  "id": "20260429-3-evet",
+  "part": "test",
+  "doc": "20260429-3",
+  "who": "Yetki belgesi olan bir ikinci el oto galericisiyim. İş yerimi başka bir adrese taşıdım.",
+  "affected": true,
+  "articles": [
+   "8"
+  ],
+  "because": "içeriğindeki bilgilerden herhangi birinde değişiklik olması durumunda tadil edilir"
+ },
+ {
+  "id": "20260429-3-hayir",
+  "part": "test",
+  "doc": "20260429-3",
+  "who": "Araç kiralama şirketiyiz. İki yıldır şirket adına kayıtlı olan filo araçlarımızı satıyoruz.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "adına en az altı ay süreyle tescilli olan taşıtların"
+ },
+ {
+  "id": "20260604-3-evet",
+  "part": "test",
+  "doc": "20260604-3",
+  "who": "Denizde ağ kafeslerde çipura yetiştiriyoruz. Son yıllarda onaylı kapasitemizin ancak yarısı kadar üretebildik.",
+  "affected": true,
+  "articles": [
+   "11",
+   "geçici 1"
+  ],
+  "because": "onaylı proje kapasitesinin %75’inin altında üretim yapması halinde"
+ },
+ {
+  "id": "20260604-3-hayir",
+  "part": "test",
+  "doc": "20260604-3",
+  "who": "Teknemle denizde avladığım balıkları halde satıyorum. Yetiştiricilik yapmıyorum.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "yapılacak su ürünleri yetiştiriciliğine ilişkin tesislerin kurulma yerleri"
+ },
+ {
+  "id": "20260618-5-evet",
+  "part": "test",
+  "doc": "20260618-5",
+  "who": "Limanda gemilere kumanya satan bir gümrüksüz satış mağazası işletiyoruz.",
+  "affected": true,
+  "articles": [
+   "3",
+   "12"
+  ],
+  "because": "özel antrepo sayılan yerleri"
+ },
+ {
+  "id": "20260618-5-hayir",
+  "part": "test",
+  "doc": "20260618-5",
+  "who": "Şehir merkezinde vergileri ödenmiş parfüm ve kozmetik satan normal bir mağazam var.",
+  "affected": false,
+  "articles": [
+   "1",
+   "3",
+   "14"
+  ],
+  "because": "gümrüksüz satış mağazaları ve bunların depolarının açılışına"
+ },
+ {
+  "id": "20260611-5-evet",
+  "part": "test",
+  "doc": "20260611-5",
+  "who": "İnternet servis sağlayıcısıyız. Yeni abonelerle uzaktan, elektronik ortamda sözleşme yapıyoruz.",
+  "affected": true,
+  "articles": [
+   "7"
+  ],
+  "because": "Abonelik sözleşmeleri, başvuru sahibinin kimliği"
+ },
+ {
+  "id": "20260611-5-hayir",
+  "part": "test",
+  "doc": "20260611-5",
+  "who": "Evlere elektrik satan bir enerji şirketiyiz. Müşterilerimizle elektrik aboneliği sözleşmesi yapıyoruz.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "elektronik haberleşme sektöründe tüketici hakları ile işletmeci yükümlülüklerini kapsar"
+ },
+ {
+  "id": "20260701-9-evet",
+  "part": "test",
+  "doc": "20260701-9",
+  "who": "Instagram'da 80 bin takipçim var. Markaların bana ücretsiz gönderdiği ürünleri paylaşıyorum.",
+  "affected": true,
+  "articles": [
+   "23/a",
+   "4"
+  ],
+  "because": "Sosyal medya etkileyicileri aracılığıyla yapılan reklamların"
+ },
+ {
+  "id": "20260701-9-hayir",
+  "part": "test",
+  "doc": "20260701-9",
+  "who": "Yalnızca fabrikalara endüstriyel rulman satıyoruz. Tüketiciye satışımız ve reklamımız yok.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "tüketiciye yönelik her türlü ticari reklam ile haksız ticari uygulamayı kapsar"
+ },
+ {
+  "id": "20260702-4-evet",
+  "part": "test",
+  "doc": "20260702-4",
+  "who": "Özel tıbbi amaçlı gıda ithal ediyoruz. Ürünlerimiz henüz ruhsat almadı, eski izinle satıyoruz.",
+  "affected": true,
+  "articles": [
+   "geçici 1",
+   "6"
+  ],
+  "because": "ruhsatlandırma işlemi sonuçlandırılıncaya kadar"
+ },
+ {
+  "id": "20260702-4-hayir",
+  "part": "test",
+  "doc": "20260702-4",
+  "who": "Sporcular için protein tozu üretiyoruz.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "sporcu gıdalarını"
+ },
+ {
+  "id": "20260703-8-evet",
+  "part": "test",
+  "doc": "20260703-8",
+  "who": "Sekiz metrelik özel teknem var. Amatör denizci belgem yok ama gemici yeterlik belgem var.",
+  "affected": true,
+  "articles": [
+   "5"
+  ],
+  "because": "veya gemici yeterlik belgesi"
+ },
+ {
+  "id": "20260703-8-hayir",
+  "part": "test",
+  "doc": "20260703-8",
+  "who": "Yurt dışına yük taşıyan kuru yük gemileri işleten bir armatör şirketiz. Özel teknemiz ya da yatımız yok.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "özel tekne ve özel yat cinsindeki deniz araçları"
+ },
+ {
+  "id": "20260703-9-evet",
+  "part": "test",
+  "doc": "20260703-9",
+  "who": "Optik mağazamız var. Kontakt lensleri internet sitemizden de satmak istiyoruz.",
+  "affected": true,
+  "articles": [
+   "26"
+  ],
+  "because": "kontakt lens ürünlerinin tüketiciye hitaben internet ortamında satışı"
+ },
+ {
+  "id": "20260703-9-hayir",
+  "part": "test",
+  "doc": "20260703-9",
+  "who": "Hastanelere ameliyat masası satan bir firmayız. Kontakt lens satmıyoruz.",
+  "affected": false,
+  "articles": [
+   "26"
+  ],
+  "because": "kontakt lens ürünlerinin tüketiciye hitaben internet ortamında satışı"
+ },
+ {
+  "id": "20260721-2-evet",
+  "part": "test",
+  "doc": "20260721-2",
+  "who": "Yeraltında kömür çıkaran bir maden ocağı işletiyoruz.",
+  "affected": true,
+  "articles": [
+   "4",
+   "annex"
+  ],
+  "because": "Yeraltı maden işyerlerinde havalandırmayı sağlamak amacı ile"
+ },
+ {
+  "id": "20260721-2-hayir",
+  "part": "test",
+  "doc": "20260721-2",
+  "who": "Tamamen yer üstünde çalışan bir taş ocağımız var. Yeraltında hiç çalışma yapmıyoruz.",
+  "affected": false,
+  "articles": [
+   "4",
+   "annex"
+  ],
+  "because": "Yeraltı maden işyerlerinde havalandırmayı sağlamak amacı ile"
+ },
+ {
+  "id": "20260723-2-evet",
+  "part": "test",
+  "doc": "20260723-2",
+  "who": "Sigorta şirketleri için serbest çalışarak hasar dosyalarını araştırıyorum. Şirketlerin çalışanı değilim.",
+  "affected": true,
+  "articles": [
+   "8/b",
+   "geçici 2"
+  ],
+  "because": "hasar araştırmacılığı faaliyetinde bulunulabilmesi"
+ },
+ {
+  "id": "20260723-2-hayir",
+  "part": "test",
+  "doc": "20260723-2",
+  "who": "Sigorta şirketlerine dava takibi yapan bir avukatlık bürosuyuz.",
+  "affected": false,
+  "articles": [
+   "1"
+  ],
+  "because": "Avukatlık hizmetleri"
+ },
+ {
+  "id": "20260812-2-evet",
+  "part": "test",
+  "doc": "20260812-2",
+  "who": "Yüksek binaları patlayıcı kullanarak yıkan bir yıkım firmasıyız.",
+  "affected": true,
+  "articles": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "because": "Patlayıcı ile yapılacak tüm yıkımlar"
+ },
+ {
+  "id": "20260812-2-hayir",
+  "part": "test",
+  "doc": "20260812-2",
+  "who": "Evlerde boya ve badana yapıyorum. Yıkım işi almıyorum.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "yıkımına dair iş ve işlemleri kapsar"
+ },
+ {
+  "id": "20260813-1-evet",
+  "part": "test",
+  "doc": "20260813-1",
+  "who": "Ömrünü tamamlamış araba lastiklerini toplayıp geri kazandığımız bir tesisimiz var.",
+  "affected": true,
+  "articles": [
+   "5"
+  ],
+  "because": "Ömrünü tamamlamış lastik toplama faaliyeti gerçekleştirecek işletmeler"
+ },
+ {
+  "id": "20260813-1-hayir",
+  "part": "test",
+  "doc": "20260813-1",
+  "who": "Bisiklet tamircisiyim. Yalnızca eski bisiklet lastiklerini topluyorum.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "bisiklet ve dolgu lastikleri hariç"
+ },
+ {
+  "id": "20260829-4-evet",
+  "part": "test",
+  "doc": "20260829-4",
+  "who": "2018'de ruhsat almış bir özel hastaneyiz. Bazı odalarımız yönetmelikteki fiziki ölçüleri tutmuyor.",
+  "affected": true,
+  "articles": [
+   "geçici 15",
+   "6"
+  ],
+  "because": "30/1/2025 tarihinden önce ruhsatlandırılmış özel hastaneler"
+ },
+ {
+  "id": "20260829-4-hayir",
+  "part": "test",
+  "doc": "20260829-4",
+  "who": "Özel bir ağız ve diş sağlığı hastanesi işletiyoruz.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "ağız ve diş sağlığı hastaneleri hariç olmak üzere"
+ },
+ {
+  "id": "20260904-1-evet",
+  "part": "test",
+  "doc": "20260904-1",
+  "who": "Elektronik para kuruluşuyuz. Müşterilerimizle mobil uygulamadan, uzaktan sözleşme yapıyoruz.",
+  "affected": true,
+  "articles": [
+   "41"
+  ],
+  "because": "Uzaktan iletişim aracı ile müşterinin"
+ },
+ {
+  "id": "20260904-1-hayir",
+  "part": "test",
+  "doc": "20260904-1",
+  "who": "İnternetten kitap satıyorum. Ödemeleri anlaşmalı bir ödeme kuruluşu alıyor, ben ödeme hizmeti vermiyorum.",
+  "affected": false,
+  "articles": [
+   "1",
+   "41"
+  ],
+  "because": "ödeme kuruluşları ve elektronik para kuruluşlarının yetkilendirilmesi"
+ },
+ {
+  "id": "20260916-7-evet",
+  "part": "test",
+  "doc": "20260916-7",
+  "who": "Marketlere kakaolu ve şekerli paket süt üretiyoruz.",
+  "affected": true,
+  "articles": [
+   "4",
+   "5",
+   "8",
+   "14"
+  ],
+  "because": "Çeşnili içme sütlerinde kullanılacak toplam çeşni oranı"
+ },
+ {
+  "id": "20260916-7-hayir",
+  "part": "test",
+  "doc": "20260916-7",
+  "who": "Çiftliğimizde sağdığımız çiğ sütü bir süt fabrikasına satıyoruz.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "Çiğ sütü kapsamaz"
+ },
+ {
+  "id": "20260925-2-evet",
+  "part": "test",
+  "doc": "20260925-2",
+  "who": "Özel bir şirkette İş Kanunu'na tabi çalışıyorum. Haftanın iki günü evden, üç günü ofisten çalışıyorum.",
+  "affected": true,
+  "articles": [
+   "9"
+  ],
+  "because": "bir kısmının uzaktan çalışma usulüyle yerine getirilmesi"
+ },
+ {
+  "id": "20260925-2-hayir",
+  "part": "test",
+  "doc": "20260925-2",
+  "who": "Devlet memuruyum. Kurumum haftada bir gün evden çalışmama izin veriyor.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "İş Kanununun 14 üncü maddesi uyarınca uzaktan çalışanları ve bunların işverenlerini kapsar"
+ },
+ {
+  "id": "20261010-18-evet",
+  "part": "test",
+  "doc": "20261010-18",
+  "who": "Okul kantinlerinde satılan paketli bisküvi üretiyoruz.",
+  "affected": true,
+  "articles": [
+   "5",
+   "7",
+   "10",
+   "4",
+   "2",
+   "1"
+  ],
+  "because": "Beslenme Skoru"
+ },
+ {
+  "id": "20261010-18-hayir",
+  "part": "test",
+  "doc": "20261010-18",
+  "who": "Okul kantinlerine şişelenmiş doğal mineralli su satıyoruz. Başka ürünümüz yok.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "Doğal Mineralli Sular Hakkında Yönetmelikte yer alan ürünleri kapsamaz"
+ },
+ {
+  "id": "20261013-2-evet",
+  "part": "test",
+  "doc": "20261013-2",
+  "who": "Taşıma işleri organizatörü yetki belgemiz var. Müşterilerin yükünü başka nakliyecilere taşıtıyoruz.",
+  "affected": true,
+  "articles": [
+   "21",
+   "2"
+  ],
+  "because": "taşıma işleri organizatörü olarak faaliyet gösteren"
+ },
+ {
+  "id": "20261013-2-hayir",
+  "part": "test",
+  "doc": "20261013-2",
+  "who": "Tek kamyonum var, kendi kamyonumla yük taşıyorum. Organizatörlük yapmıyorum.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "taşıma işleri organizatörü olarak faaliyet gösteren"
+ },
+ {
+  "id": "20261015-1-evet",
+  "part": "test",
+  "doc": "20261015-1",
+  "who": "Mağazamızda telefon ve beyaz eşyayı müşterilere taksitle satıyoruz.",
+  "affected": true,
+  "articles": [
+   "12/b"
+  ],
+  "because": "taksitli mal ve hizmet satışlarında taksitlendirme sürelerini belirlemeye"
+ },
+ {
+  "id": "20261015-1-hayir",
+  "part": "test",
+  "doc": "20261015-1",
+  "who": "İnşaat firmasıyız. Yalnızca kendi yaptığımız daireleri taksitle satıyoruz.",
+  "affected": false,
+  "articles": [
+   "12/b"
+  ],
+  "because": "konut satışı haricindeki taksitli mal ve hizmet satışlarında"
+ },
+ {
+  "id": "20261016-16-evet",
+  "part": "test",
+  "doc": "20261016-16",
+  "who": "Elektrikle çalışan ev tipi çamaşır kurutma makinesi üretiyoruz.",
+  "affected": true,
+  "articles": [
+   "6",
+   "10",
+   "annex",
+   "1"
+  ],
+  "because": "ev tipi çamaşır kurutma makinelerini"
+ },
+ {
+  "id": "20261016-16-hayir",
+  "part": "test",
+  "doc": "20261016-16",
+  "who": "Yalnızca hem yıkayan hem kurutan kurutmalı çamaşır makinesi üretiyoruz.",
+  "affected": false,
+  "articles": [
+   "1"
+  ],
+  "because": "Ev tipi kurutmalı çamaşır makinelerine"
+ },
+ {
+  "id": "20261027-2-evet",
+  "part": "test",
+  "doc": "20261027-2",
+  "who": "Yazlığımı turistlere haftalık kiralıyorum. Turizm amaçlı kiralama izin belgem var.",
+  "affected": true,
+  "articles": [
+   "12"
+  ],
+  "because": "belge sahibine eksikliklerini giderebilmesi için otuz gün süre verilir"
+ },
+ {
+  "id": "20261027-2-hayir",
+  "part": "test",
+  "doc": "20261027-2",
+  "who": "Dairemi bir öğrenciye bir yıllık sözleşmeyle kiraya verdim.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "yüz gün veya yüz günden daha kısa süreyle turizm amaçlı kiralanmasına"
+ },
+ {
+  "id": "20261121-7-evet",
+  "part": "test",
+  "doc": "20261121-7",
+  "who": "İlaç firmasıyız. Hekimleri yurt dışındaki bilimsel bir toplantıya götüreceğiz.",
+  "affected": true,
+  "articles": [
+   "11",
+   "5"
+  ],
+  "because": "yurt dışı toplantılarda ise en az on iş günü önce"
+ },
+ {
+  "id": "20261121-7-hayir",
+  "part": "test",
+  "doc": "20261121-7",
+  "who": "Cilt bakım kremi gibi kozmetik ürünler satıyoruz. İlaç, tıbbi mama ya da beslenme ürünümüz yok.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "beşeri tıbbi ürünlerin, enteral beslenme ürünlerinin ve tıbbi mamaların tanıtım faaliyetlerini kapsar"
+ },
+ {
+  "id": "20261203-3-evet",
+  "part": "test",
+  "doc": "20261203-3",
+  "who": "Tehlikeli atık taşıyoruz. Yeni bir aracımız için atık taşıma lisansı alacağız.",
+  "affected": true,
+  "articles": [
+   "14"
+  ],
+  "because": "Lisans alacak araçlar için aşağıdaki şartlar aranır"
+ },
+ {
+  "id": "20261203-3-hayir",
+  "part": "test",
+  "doc": "20261203-3",
+  "who": "Yalnızca ömrünü tamamlamış hurda otomobilleri taşıyoruz.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "Ömrünü tamamlamış araçlar"
+ },
+ {
+  "id": "20261219-2-evet",
+  "part": "test",
+  "doc": "20261219-2",
+  "who": "Müteahhidim. Yetki belgesi grubumu yükseltmek için ciro belgelerimle başvuracağım.",
+  "affected": true,
+  "articles": [
+   "12"
+  ],
+  "because": "toplam ciro ya da yapım işleri cirosu sunulabilir"
+ },
+ {
+  "id": "20261219-2-hayir",
+  "part": "test",
+  "doc": "20261219-2",
+  "who": "İnşaat malzemesi satan bir dükkânım var. Müteahhitlik yapmıyorum.",
+  "affected": false,
+  "articles": [
+   "2"
+  ],
+  "because": "yapı müteahhitliğini üstlenecek olan gerçek ve tüzel kişileri kapsar"
+ }
+]
