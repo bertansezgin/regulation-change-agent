@@ -1,6 +1,7 @@
 """Turn the records into a small static site (Turkish, no scripts from other sites)."""
 from __future__ import annotations
 
+import datetime as dt
 import html
 import json
 import sys
@@ -103,7 +104,7 @@ def build(root: Path, site: Path, days: int = 30) -> list[dict]:
     by_day: dict[str, list[dict]] = {}
     for r in records:
         by_day.setdefault(r["day"], []).append(r)
-    body = ["<h1>Yönetmeliklerde ne değişti?</h1><p>Her gün Resmî Gazete okunur; hangi maddenin nasıl değiştiği, kaynak cümlesiyle birlikte burada gösterilir.</p>"]
+    body = ["<h1>Yönetmeliklerde ne değişti?</h1><p>Resmî Gazete'deki yönetmelik ve tebliğ değişiklikleri: hangi madde nasıl değişti, ne zaman yürürlükte, kaynak cümlesi hangisi.</p>"]
     for d in sorted(by_day, reverse=True)[:days]:
         body.append(f"<h2>{day_name(d)}</h2>" + "\n".join(show(r) for r in by_day[d]))
     (site / "index.html").write_text(page("Yönetmeliklerde ne değişti?", "\n".join(body)))
@@ -120,7 +121,7 @@ def accuracy(root: Path, site: Path) -> None:
         if f.exists():
             m = summary(json.loads(f.read_text()))
             pct = [f"%{100 * m[k]:.1f}".replace(".", ",") for k in ("article_recall", "article_precision", "texts_right", "documents_fully_right")]
-            rows.append(f"<tr><td>{day_name(a)} – {day_name(b)}<br><span class='soft'>{names[part]}</span></td><td>{m['scored']}</td><td>{m['articles_official']}</td>" + "".join(f"<td>{x}</td>" for x in pct) + "</tr>")
+            rows.append(f"<tr><td>{day_name(a)} – {day_name((dt.date.fromisoformat(b) - dt.timedelta(days=1)).isoformat())}<br><span class='soft'>{names[part]}</span></td><td>{m['scored']}</td><td>{m['articles_official']}</td>" + "".join(f"<td>{x}</td>" for x in pct) + "</tr>")
     body = f"""<h1>Ne kadar doğru?</h1><p>Devletin mevzuat sitesi, değişen maddenin yanına onu değiştiren Resmî Gazete'nin sayısını yazar. Buradaki sonuçlar o notlarla otomatik karşılaştırılır.</p>
 <table><tr><th>Dönem</th><th>Belge</th><th>Değişen madde</th><th>Bulunan</th><th>İsabet</th><th>Metni aynı</th><th>Tamamen doğru belge</th></tr>{''.join(rows)}</table>
 <h2>Bu sayılar neyi göstermez</h2><p>Ek tablolar ve formlar ayrı dosyada tutulduğu ve not taşımadığı için ölçülemez; doğru sayılmaz, ayrı sayılır. Mevzuat sitesinde bulunamayan yönetmelikler ve henüz yürürlüğe girmemiş değişiklikler de ölçüme girmez. Sonradan bir daha değişen maddeler hata görünebilir.</p>"""
