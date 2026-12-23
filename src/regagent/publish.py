@@ -110,8 +110,26 @@ def build(root: Path, site: Path, days: int = 30) -> list[dict]:
     return records
 
 
+def accuracy(root: Path, site: Path) -> None:
+    from .evaluate import PARTS, summary
+
+    names = {"clean": "Kurallar bitmeden hiç açılmamış", "test": "Birkaç cümlesi önceden görülmüş", "dev": "Kurallar buna bakılarak yazıldı"}
+    rows = []
+    for part, (a, b) in PARTS.items():
+        f = root / f"evaluation-{part}.json"
+        if f.exists():
+            m = summary(json.loads(f.read_text()))
+            pct = [f"%{100 * m[k]:.1f}".replace(".", ",") for k in ("article_recall", "article_precision", "texts_right", "documents_fully_right")]
+            rows.append(f"<tr><td>{day_name(a)} – {day_name(b)}<br><span class='soft'>{names[part]}</span></td><td>{m['scored']}</td><td>{m['articles_official']}</td>" + "".join(f"<td>{x}</td>" for x in pct) + "</tr>")
+    body = f"""<h1>Ne kadar doğru?</h1><p>Devletin mevzuat sitesi, değişen maddenin yanına onu değiştiren Resmî Gazete'nin sayısını yazar. Buradaki sonuçlar o notlarla otomatik karşılaştırılır.</p>
+<table><tr><th>Dönem</th><th>Belge</th><th>Değişen madde</th><th>Bulunan</th><th>İsabet</th><th>Metni aynı</th><th>Tamamen doğru belge</th></tr>{''.join(rows)}</table>
+<h2>Bu sayılar neyi göstermez</h2><p>Ek tablolar ve formlar ayrı dosyada tutulduğu ve not taşımadığı için ölçülemez; doğru sayılmaz, ayrı sayılır. Mevzuat sitesinde bulunamayan yönetmelikler ve henüz yürürlüğe girmemiş değişiklikler de ölçüme girmez. Sonradan bir daha değişen maddeler hata görünebilir.</p>"""
+    (site / "dogruluk.html").write_text(page("Ne kadar doğru?", body))
+
+
 if __name__ == "__main__":
     import collections
 
     recs = build(Path(sys.argv[1]), Path(sys.argv[2]))
+    accuracy(Path(sys.argv[1]), Path(sys.argv[2]))
     print(len(recs), "documents", dict(collections.Counter(c["state"] for r in recs for i in r["items"] for c in (i["changes"] or [i]))))

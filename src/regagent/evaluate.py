@@ -57,13 +57,15 @@ def score(changes: list[rules.Change], cur: current.Current, issue: str) -> dict
 
 
 READ_ON = "2026-12-23"  # the day the official texts were downloaded
-TEST_FROM = "2026-10-23"  # rules were written while looking only at earlier issues
+# Rules were written on "dev". A few sentences from "test" had been seen while exploring the data,
+# so "clean" (issues nobody opened before the rules were frozen at commit 2a09d5f) is the number to quote.
+PARTS = {"clean": ("2026-04-22", "2026-06-22"), "dev": ("2026-06-22", "2026-10-23"), "test": ("2026-10-23", "2026-12-23")}
 
 
 def run(root: Path, part: str = "dev", reader=rules.read) -> list[dict]:
     out = []
     for t in json.loads((root / "targets.json").read_text()):
-        if not t["ref"] or (part == "dev") != (t["day"] < TEST_FROM):
+        if not t["ref"] or not PARTS[part][0] <= t["day"] < PARTS[part][1]:
             continue
         doc = amendment.parse(decode((root / "gazette" / t["day"] / t["file"]).read_bytes()))
         cur = current.read(current.download(t["ref"], root / "current"))
