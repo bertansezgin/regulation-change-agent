@@ -20,7 +20,7 @@ def test_waiting_documents_are_read_again_and_one_failure_does_not_stop_the_run(
     records, work = tmp_path / "records", tmp_path / "work"
     records.mkdir()
     daily.save(records, {f: rec(f, s) for f, s in (("20261220-1.htm", "waiting"), ("20261220-2.htm", "confirmed"), ("20261220-10.htm", "waiting"))}, {"2026-12-20"})
-    monkeypatch.setattr(daily.gazette, "download", lambda day, root: [])
+    monkeypatch.setattr(daily.gazette, "download", lambda day, root, skip: [])
     monkeypatch.setattr(daily.gazette, "fetch", lambda url: b"x")
     monkeypatch.setattr(daily.prepare, "one", lambda path, root, seen, official: {"file": path.name, "ref": {}, "error": "site down" if "-10" in path.name else None})
     monkeypatch.setattr(daily.publish, "record", lambda root, t: rec(t["file"], "confirmed"))
@@ -36,7 +36,7 @@ def test_an_unreadable_day_is_not_marked_as_read(tmp_path, monkeypatch):
     records.mkdir()
     (records / "runs.jsonl").write_text(json.dumps({"through": "2026-12-22"}) + "\n")
 
-    def download(day, root):
+    def download(day, root, skip):
         if day.isoformat() == "2026-12-23":
             raise RuntimeError("could not download")
         return []
@@ -54,7 +54,7 @@ def test_new_documents_are_published_even_when_the_official_site_is_down(tmp_pat
     names = ["20261224-1.htm", "20261224-2.htm"]
     for n in names:
         (folder / n).write_text("x")
-    monkeypatch.setattr(daily.gazette, "download", lambda day, root: [{"day": "2026-12-24", "file": n, "amends": True} for n in names] if day.day == 24 else [])
+    monkeypatch.setattr(daily.gazette, "download", lambda day, root, skip: [{"day": "2026-12-24", "file": n, "amends": True} for n in names] if day.day == 24 else [])
     asked = []
 
     def one(path, root, seen, official):

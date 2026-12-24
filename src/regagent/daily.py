@@ -42,6 +42,8 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
     known = load(records)
     log = records / "runs.jsonl"
     last = json.loads(log.read_text().splitlines()[-1])["through"] if log.exists() and log.read_text().strip() else max((r["day"] for r in known.values()), default=today.isoformat())
+    official = current.answers()  # does the site with the consolidated texts answer today?
+    skip = {n for n, r in known.items() if not official or not unfinished(r)}  # nothing new can be learned about these
     first = min(dt.date.fromisoformat(last), today) - dt.timedelta(days=BACK)
     jobs: dict[str, Path] = {}
     new, confirmed, failed, seen = [], 0, [], {}
@@ -49,7 +51,7 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
     for n in range((today - first).days + 1):
         day = first + dt.timedelta(days=n)
         try:
-            docs = gazette.download(day, work / "gazette")
+            docs = gazette.download(day, work / "gazette", skip)
         except RuntimeError as e:  # the next run starts again from the last day that was read completely
             failed.append({"day": day.isoformat(), "error": str(e)[:200]})
             continue
@@ -57,9 +59,9 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
             through = max(through, day.isoformat())
         for d in docs:
             path = work / "gazette" / d["day"] / d["file"]
-            if d["amends"] and path.exists() and (d["file"] not in known or unfinished(known[d["file"]])):
+            if d["amends"] and path.exists() and d["file"] not in skip:
                 jobs[d["file"]] = path
-    official = current.answers()  # does the site with the consolidated texts answer today?
+        print(day, len(docs), "documents,", len(jobs), "to read", flush=True)
     since = (today - dt.timedelta(days=WAIT)).isoformat()
     for r in known.values():
         if official and r["day"] >= since and unfinished(r) and r["file"] not in jobs:

@@ -19,7 +19,7 @@ def fetch(url: str, tries: int = 5) -> bytes | None:
     """Return the page, or None when the site says it does not exist."""
     for attempt in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=15) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -52,8 +52,8 @@ def index(day: dt.date) -> list[dict]:
     return out
 
 
-def download(day: dt.date, root: Path) -> list[dict]:
-    """Save the day's index and every document that amends a regulation or communiqué."""
+def download(day: dt.date, root: Path, skip: set[str] = frozenset()) -> list[dict]:
+    """Save the day's index and every document that amends a regulation or communiqué, except those in skip."""
     folder = root / day.isoformat()
     done = folder / "index.json"
     if done.exists():
@@ -62,11 +62,11 @@ def download(day: dt.date, root: Path) -> list[dict]:
     docs = index(day)
     for d in docs:
         d["amends"] = bool(AMENDS.search(d["title"].replace("İ", "i").replace("I", "ı")))
-        if d["amends"] and d["file"].endswith(".htm"):
+        if d["amends"] and d["file"].endswith(".htm") and d["file"] not in skip:
             raw = fetch(d["url"])
             if raw:
                 (folder / d["file"]).write_bytes(raw)
-            time.sleep(0.3)
+            time.sleep(1)  # the site stops answering when it is asked too fast
     done.write_text(json.dumps(docs, ensure_ascii=False, indent=1))
     return docs
 
