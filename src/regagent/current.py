@@ -24,10 +24,10 @@ def search(phrase: str, kind: str) -> list[dict]:
     body = {"draw": 1, "columns": [], "order": [], "start": 0, "length": 50, "search": {"value": "", "regex": False},
             "parameters": {"MevzuatTur": kind, "AranacakIfade": phrase, "AranacakYer": "2", "TamCumle": False, "GenelArama": False}}
     req = urllib.request.Request(f"{SITE}/MevzuatDatatable", json.dumps(body).encode(), {**HEADERS, "Content-Type": "application/json; charset=utf-8"})
-    for wait in (0, 10, 30, 60):  # the site answers with an HTML page when it is asked too fast
+    for wait in (0, 10, 30):  # the site answers with an HTML page when it is asked too fast
         time.sleep(PAUSE + wait)
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=15) as r:
                 if "json" in r.headers.get("content-type", ""):
                     return json.loads(r.read()).get("data") or []
         except urllib.error.HTTPError as e:

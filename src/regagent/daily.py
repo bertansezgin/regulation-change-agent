@@ -15,6 +15,7 @@ from pathlib import Path
 from . import current, gazette, prepare, publish
 
 BACK = 3  # days read again on every run, for issues that appear late
+PATIENCE = 300  # seconds for the official site; it can be very slow from abroad, and the gazette must be published anyway
 WAIT = 60  # days during which an unconfirmed document is looked at again
 TURKIYE = dt.timezone(dt.timedelta(hours=3))
 
@@ -65,7 +66,7 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
         print(day, len(docs), "documents,", len(jobs), "to read", flush=True)
     since = (today - dt.timedelta(days=WAIT)).isoformat()
     for r in known.values():
-        if official and r["day"] >= since and unfinished(r) and r["file"] not in jobs:
+        if official and time.monotonic() - began < PATIENCE and r["day"] >= since and unfinished(r) and r["file"] not in jobs:
             path = work / "gazette" / r["day"] / r["file"]
             path.parent.mkdir(parents=True, exist_ok=True)
             try:
@@ -77,7 +78,9 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
                 path.write_bytes(raw)
                 jobs[r["file"]] = path
     read = 0
-    for name, path in jobs.items():
+    asked = time.monotonic()
+    for name, path in sorted(jobs.items(), key=lambda j: j[0] in known):  # new documents first
+        official = official and time.monotonic() - asked < PATIENCE
         if not official and name in known:
             continue  # nothing new can be learned about it today
         try:
