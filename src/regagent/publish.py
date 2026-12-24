@@ -145,7 +145,7 @@ def agent_exam(results: Path) -> str:
             rows.append(f"<tr><td>{name}</td><td>{m['right']} / {m['questions']}</td><td>{m['missed'].replace('/', ' / ')}</td><td>{m['false_alarm'].replace('/', ' / ')}</td><td>{m['left_to_a_person']}</td></tr>")
     if not rows:
         return ""
-    return f"""<h2>“Beni ilgilendiriyor mu?” ajanı</h2><p>Kendi bilgisayarında çalışan bir yapay zekâ modeli, kişinin anlattığı işe bakıp değişikliğin onu ilgilendirip ilgilendirmediğine karar verir. Alıntıyı model yazmaz: yalnız parçanın numarasını gösterir, metni kod basar.</p>
+    return f"""<h2>“Beni ilgilendiriyor mu?”</h2><p>Kendi bilgisayarında çalışan bir yapay zekâ modeli, kişinin anlattığı işe bakıp değişikliğin onu ilgilendirip ilgilendirmediğine karar verir. Alıntıyı model yazmaz: yalnız parçanın numarasını gösterir, metni kod basar.</p>
 <table><tr><th>Model</th><th>Doğru</th><th>Kaçırdı</th><th>Boş uyarı</th><th>İnsana bıraktı</th></tr>{''.join(rows)}</table>
 <p>48 soru az; bir iki soruluk fark rastlantı olabilir. Sorular ve doğru cevaplar model çalıştırılmadan önce yönetmelik metninden çıkarıldı ve donduruldu; her cevabın dayandığı cümle kodla doğrulandı, ama bağımsız bir hukukçu bakmadı. Sık görülen hata: “şunlar kapsam dışıdır” cümlesinin atlanması.</p>"""
 

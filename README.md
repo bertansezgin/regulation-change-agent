@@ -10,9 +10,9 @@ you whether the change concerns you. Every result shows the sentence it came fro
 **1. What changed?** Plain rules, no model. Amending language is formulaic, and the rules read about 97% of the orders.
 Code rejects any wording that is not in the source; what cannot be read goes to a review list instead of the site.
 
-**2. Does it concern me?** An agent on a local open-source model, because this needs understanding. You describe your
-business in a sentence or two. The agent sees the scope article and the changes, opens other articles when it needs
-them, and marks every change yes, no or maybe. Three things are kept away from the model:
+**2. Does it concern me?** A local open-source model, because this needs understanding. You describe your business in a
+sentence or two. The model sees the scope article and the changes, may open other articles, and marks every change yes,
+no or maybe. Three things are kept away from it:
 
 - It never writes a quotation. It points at a numbered passage and code prints the passage.
 - It cannot name an article that does not exist or a passage it was not shown; the server only accepts JSON that code has listed.
@@ -53,6 +53,8 @@ as a maker of sports food for a rule on medical food. Questions and answers were
 | Qwen3 4B, 4-bit | 40 / 48 | 6 / 24 | 2 / 24 | 0 | 23 |
 
 - The 4B model has the same total as the one in use, but it stays silent on 6 of 24 relevant changes. A missed change costs more than an extra alert, so the total alone is the wrong number to choose by.
+- Opening articles is possible, not proven useful: in thinking mode the model opened none and answered all 48 questions in one step from what code had put in front of it. The 4B model opened articles in all 48 and still missed the most.
+- The mode in use was chosen on these same 48 questions, so its score is a little optimistic.
 - 4-bit and 8-bit are within one or two questions of each other. With 48 questions that is not a real difference.
 - Most false alarms come from skipping an exclusion ("this regulation does not cover …"). See `results/` for every answer.
 - The expected answers were taken from the regulation texts with the help of an AI assistant, and code checked that each one rests on a sentence in the source. No lawyer has reviewed them.
@@ -78,7 +80,7 @@ The official texts keep changing, so a later run can differ slightly from the ta
 ## Where things are
 
 `gazette` download · `amendment` split into orders · `rules` read an order · `guard` reject unsourced wording · `dates` when it applies ·
-`current` official text · `daily` the morning run · `publish` the site · `relevance` the agent · `ask` use it · `evaluate`, `exam` the measurements
+`current` official text · `daily` the morning run · `publish` the site · `relevance` the decision · `ask` use it · `evaluate`, `exam` the measurements
 
 `agent` is an experimental model loop for the few orders the rules cannot read; it has not been measured and the site does not use it.
 
