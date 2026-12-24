@@ -15,7 +15,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (regulation-change-agent; research)"}
 AMENDS = re.compile(r"(yönetmeli|tebliğ).*değişiklik yapıl", re.I)
 
 
-def fetch(url: str, tries: int = 3) -> bytes | None:
+def fetch(url: str, tries: int = 5) -> bytes | None:
     """Return the page, or None when the site says it does not exist."""
     for attempt in range(tries):
         try:
@@ -26,7 +26,7 @@ def fetch(url: str, tries: int = 3) -> bytes | None:
                 return None
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             pass
-        time.sleep(2 * (attempt + 1))
+        time.sleep(2 ** (attempt + 1))  # 2, 4, 8, 16, 32 s: the site drops connections now and then
     raise RuntimeError(f"could not download {url}")
 
 

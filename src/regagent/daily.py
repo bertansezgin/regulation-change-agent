@@ -44,9 +44,18 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
     last = json.loads(log.read_text().splitlines()[-1])["through"] if log.exists() and log.read_text().strip() else max((r["day"] for r in known.values()), default=today.isoformat())
     first = min(dt.date.fromisoformat(last), today) - dt.timedelta(days=BACK)
     jobs: dict[str, Path] = {}
+    new, confirmed, failed, seen = [], 0, [], {}
+    through = last
     for n in range((today - first).days + 1):
         day = first + dt.timedelta(days=n)
-        for d in gazette.download(day, work / "gazette"):
+        try:
+            docs = gazette.download(day, work / "gazette")
+        except RuntimeError as e:  # the next run starts again from the last day that was read completely
+            failed.append({"day": day.isoformat(), "error": str(e)[:200]})
+            continue
+        if not any("day" in f for f in failed):
+            through = max(through, day.isoformat())
+        for d in docs:
             path = work / "gazette" / d["day"] / d["file"]
             if d["amends"] and path.exists() and (d["file"] not in known or unfinished(known[d["file"]])):
                 jobs[d["file"]] = path
@@ -55,10 +64,15 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
         if r["day"] >= since and unfinished(r) and r["file"] not in jobs:
             path = work / "gazette" / r["day"] / r["file"]
             path.parent.mkdir(parents=True, exist_ok=True)
-            if raw := gazette.fetch(r["gazette"]):
+            try:
+                raw = gazette.fetch(r["gazette"])
+            except RuntimeError as e:
+                failed.append({"file": r["file"], "error": str(e)[:200]})
+                continue
+            if raw:
                 path.write_bytes(raw)
                 jobs[r["file"]] = path
-    new, confirmed, failed, seen = [], 0, [], {}
+    read = 0
     for name, path in jobs.items():
         try:
             target = prepare.one(path, work, seen)
@@ -73,8 +87,9 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
         else:
             confirmed += states(row).count("confirmed") - states(known[name]).count("confirmed")
         known[name] = row
+        read += 1
     save(records, known, {known[n]["day"] for n in jobs if n in known})
-    line = {"at": dt.datetime.now(TURKIYE).isoformat(timespec="minutes"), "through": today.isoformat(), "new": new, "looked_at_again": len(jobs) - len(new) - len(failed),
+    line = {"at": dt.datetime.now(TURKIYE).isoformat(timespec="minutes"), "through": through, "new": new, "looked_at_again": read - len(new),
             "newly_confirmed": confirmed, "to_review": sum("review" in states(known[n]) for n in new), "failed": failed, "seconds": round(time.monotonic() - began)}
     with log.open("a") as f:
         f.write(json.dumps(line, ensure_ascii=False) + "\n")
@@ -87,5 +102,5 @@ if __name__ == "__main__":
     line = run(work, records, dt.datetime.now(TURKIYE).date())
     publish.build(records, site)
     print(json.dumps(line, ensure_ascii=False, indent=1))
-    if line["failed"] and len(line["failed"]) > line["looked_at_again"] + len(line["new"]):
-        sys.exit("most documents failed; the run is marked red so that GitHub sends a mail")
+    if any("day" in f for f in line["failed"]) or len(line["failed"]) > line["looked_at_again"] + len(line["new"]):
+        (work / "problem").write_text(json.dumps(line["failed"], ensure_ascii=False))  # the workflow saves what was read, then fails so that GitHub sends a mail

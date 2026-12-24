@@ -22,3 +22,18 @@ def test_waiting_documents_are_read_again_and_one_failure_does_not_stop_the_run(
     saved = json.loads((records / "2026-12-20.json").read_text())
     assert [(r["file"], daily.states(r)) for r in saved] == [("20261220-1.htm", ["confirmed"]), ("20261220-2.htm", ["confirmed"]), ("20261220-10.htm", ["waiting"])]
     assert len((records / "runs.jsonl").read_text().splitlines()) == 1
+
+
+def test_an_unreadable_day_is_not_marked_as_read(tmp_path, monkeypatch):
+    records = tmp_path / "records"
+    records.mkdir()
+    (records / "runs.jsonl").write_text(json.dumps({"through": "2026-12-22"}) + "\n")
+
+    def download(day, root):
+        if day.isoformat() == "2026-12-23":
+            raise RuntimeError("could not download")
+        return []
+
+    monkeypatch.setattr(daily.gazette, "download", download)
+    line = daily.run(tmp_path / "work", records, dt.date(2026, 12, 24))
+    assert line["through"] == "2026-12-22" and line["failed"][0]["day"] == "2026-12-23"
