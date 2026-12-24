@@ -6,6 +6,7 @@ WORK is a scratch folder. What must survive between runs is in records/: one fil
 from __future__ import annotations
 
 import datetime as dt
+import faulthandler
 import json
 import sys
 import time
@@ -106,6 +107,7 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
 
 
 if __name__ == "__main__":
+    faulthandler.dump_traceback_later(60, repeat=True)  # a slow run says in its log where it is waiting
     work, records, site = (Path(a) for a in sys.argv[1:4])
     records.mkdir(exist_ok=True)
     line = run(work, records, dt.datetime.now(TURKIYE).date())
