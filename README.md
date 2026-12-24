@@ -20,6 +20,14 @@ them, and marks every change yes, no or maybe. Three things are kept away from t
 
 The model's own explanation is kept in the logs but not shown to the reader: it can be wrong even when the decision is right.
 
+A real run on the gazette of 24 December 2026, for someone who wrote "I am a contractor building flats on my own land and
+will apply for a building permit" (in Turkish). It went through eight amended regulations and stopped at the right one:
+
+    ·  İlgilendirmiyor: ELEKTRİK, SU VE GAZ SAYAÇLARI MUAYENE YÖNETMELİĞİ
+    !  İLGİLENDİRİYOR: PLANLI ALANLAR İMAR YÖNETMELİĞİ (24 Aralık 2026)
+       Madde 57: “b) Ayrıca ilgili mühendis ve mimarlarca hazırlanan; asansör avan projesi, ısı ve su yalıtım projesi …”
+    ·  İlgilendirmiyor: (six more)
+
 ## How well does it work?
 
 **What changed.** The state's consolidated texts mark each changed place with the gazette issue that changed it, for
