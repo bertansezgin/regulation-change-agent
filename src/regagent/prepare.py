@@ -9,11 +9,11 @@ from . import amendment, current
 from .gazette import decode
 
 
-def one(path: Path, root: Path, seen: dict) -> dict:
+def one(path: Path, root: Path, seen: dict, official: bool = True) -> dict:
     a = amendment.parse(decode(path.read_bytes()))
     row = {"file": path.name, "day": path.parent.name, "issue": a.issue_number, "title": a.title, "target_name": a.target_name,
            "target_date": a.target_date, "target_number": a.target_number, "articles": len(a.articles), "ref": None, "error": None}
-    if a.target_number:
+    if a.target_number and official:
         try:
             key = (a.target_date, a.target_number, a.target_name)
             if key not in seen:

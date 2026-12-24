@@ -15,7 +15,7 @@ def test_waiting_documents_are_read_again_and_one_failure_does_not_stop_the_run(
     daily.save(records, {f: rec(f, s) for f, s in (("20261220-1.htm", "waiting"), ("20261220-2.htm", "confirmed"), ("20261220-10.htm", "waiting"))}, {"2026-12-20"})
     monkeypatch.setattr(daily.gazette, "download", lambda day, root: [])
     monkeypatch.setattr(daily.gazette, "fetch", lambda url: b"x")
-    monkeypatch.setattr(daily.prepare, "one", lambda path, root, seen: {"file": path.name, "error": "site down" if "-10" in path.name else None})
+    monkeypatch.setattr(daily.prepare, "one", lambda path, root, seen, official: {"file": path.name, "ref": {}, "error": "site down" if "-10" in path.name else None})
     monkeypatch.setattr(daily.publish, "record", lambda root, t: rec(t["file"], "confirmed"))
     line = daily.run(work, records, dt.date(2026, 12, 24))
     assert (line["looked_at_again"], line["newly_confirmed"], [f["file"] for f in line["failed"]]) == (1, 1, ["20261220-10.htm"])
@@ -37,3 +37,25 @@ def test_an_unreadable_day_is_not_marked_as_read(tmp_path, monkeypatch):
     monkeypatch.setattr(daily.gazette, "download", download)
     line = daily.run(tmp_path / "work", records, dt.date(2026, 12, 24))
     assert line["through"] == "2026-12-22" and line["failed"][0]["day"] == "2026-12-23"
+
+
+def test_new_documents_are_published_even_when_the_official_site_is_down(tmp_path, monkeypatch):
+    records, work = tmp_path / "records", tmp_path / "work"
+    records.mkdir()
+    folder = work / "gazette" / "2026-12-24"
+    folder.mkdir(parents=True)
+    names = ["20261224-1.htm", "20261224-2.htm"]
+    for n in names:
+        (folder / n).write_text("x")
+    monkeypatch.setattr(daily.gazette, "download", lambda day, root: [{"day": "2026-12-24", "file": n, "amends": True} for n in names] if day.day == 24 else [])
+    asked = []
+
+    def one(path, root, seen, official):
+        asked.append(official)
+        return {"file": path.name, "ref": None, "error": "search is refusing requests" if official else None}
+
+    monkeypatch.setattr(daily.prepare, "one", one)
+    monkeypatch.setattr(daily.publish, "record", lambda root, t: rec(t["file"], "unchecked") | {"day": "2026-12-24", "official": None})
+    line = daily.run(work, records, dt.date(2026, 12, 24))
+    assert (line["new"], line["official_site"], asked) == (names, False, [True, False])
+    assert all(daily.unfinished(r) for r in daily.load(records).values())

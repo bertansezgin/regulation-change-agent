@@ -72,12 +72,18 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
             if raw:
                 path.write_bytes(raw)
                 jobs[r["file"]] = path
-    read = 0
+    read, official = 0, True  # official: does the site with the consolidated texts answer today?
     for name, path in jobs.items():
+        if not official and name in known:
+            continue  # nothing new can be learned about it today
         try:
-            target = prepare.one(path, work, seen)
+            target = prepare.one(path, work, seen, official)
             if target["error"]:
-                raise RuntimeError(target["error"])
+                failed.append({"file": name, "error": target["error"]})
+                official = False
+                if name in known:
+                    continue
+                target["ref"] = None  # publish what the gazette says; it is compared on a later day
             row = publish.record(work, target)
         except Exception as e:  # one bad document must not stop the day; it is in the log and is tried again tomorrow
             failed.append({"file": name, "error": repr(e)[:200]})
@@ -90,7 +96,7 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
         read += 1
     save(records, known, {known[n]["day"] for n in jobs if n in known})
     line = {"at": dt.datetime.now(TURKIYE).isoformat(timespec="minutes"), "through": through, "new": new, "looked_at_again": read - len(new),
-            "newly_confirmed": confirmed, "to_review": sum("review" in states(known[n]) for n in new), "failed": failed, "seconds": round(time.monotonic() - began)}
+            "newly_confirmed": confirmed, "to_review": sum("review" in states(known[n]) for n in new), "official_site": official, "failed": failed, "seconds": round(time.monotonic() - began)}
     with log.open("a") as f:
         f.write(json.dumps(line, ensure_ascii=False) + "\n")
     return line
