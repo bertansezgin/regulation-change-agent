@@ -1,0 +1,1038 @@
+[
+ {
+  "day": "2026-12-19",
+  "file": "20261219-1.htm",
+  "issue": "33465",
+  "regulation": "AİLE VE SOSYAL HİZMETLER BAKANLIĞI DİSİPLİN AMİRLERİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39521&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "16/5/2022 tarihli ve 31837 sayılı Resmî Gazete’de yayımlanan Aile ve Sosyal Hizmetler Bakanlığı Disiplin Amirleri Yönetmeliğinin EK-1’i ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-12-19",
+  "file": "20261219-2.htm",
+  "issue": "33465",
+  "regulation": "YAPI MÜTEAHHİTLERİNİN SINIFLANDIRILMASI VE KAYITLARININ TUTULMASI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=31301&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "2/3/2019 tarihli ve 30702 sayılı Resmî Gazete’de yayımlanan Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (k) bendinde yer alan “(diploma için 250 katı)” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasının (k) bendinde yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "(diploma için 250 katı)",
+      "new": "",
+      "quote": "2/3/2019 tarihli ve 30702 sayılı Resmî Gazete’de yayımlanan Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (k) bendinde yer alan “(diploma için 250 katı)” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin sekizinci fıkrasında yer alan “(a)” ibaresinden sonra gelmek üzere “, (d)” ibaresi eklenmiş, aynı maddenin onuncu fıkrasının sonuna aşağıdaki cümleler ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add_phrase",
+      "place": "sekizinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "(a)",
+      "new": ", (d)",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin sekizinci fıkrasında yer alan “(a)” ibaresinden sonra gelmek üzere “, (d)” ibaresi eklenmiş, aynı maddenin onuncu fıkrasının sonuna aşağıdaki cümleler ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "Ancak, tasfiyesiz sona eren şirket/şirketler ya da işletmeler adına olan yeterlik belgeleri kullanılabilir. Bu durumda mevcut yetki belge grubu, devir alan ya da yeni kurulan şirket adına aktarılamaz.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin sekizinci fıkrasında yer alan “(a)” ibaresinden sonra gelmek üzere “, (d)” ibaresi eklenmiş, aynı maddenin onuncu fıkrasının sonuna aşağıdaki cümleler ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasının (a) bendinde yer alan “verilen,” ibaresinden sonra gelmek üzere “başvuru sırasında sahte veya gerçeğe aykırı belge sunan,” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (a) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "verilen,",
+      "new": "başvuru sırasında sahte veya gerçeğe aykırı belge sunan,",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasının (a) bendinde yer alan “verilen,” ibaresinden sonra gelmek üzere “başvuru sırasında sahte veya gerçeğe aykırı belge sunan,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasının (d) bendi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "repeal",
+      "place": "birinci fıkrasının (d) bendi yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasının (d) bendi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "11",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "f) İşlem ücretinin Bakanlık döner sermaye işletmesi müdürlüğü hesabına yatırıldığına dair dekont. (Döner sermaye işletmesi müdürlüğünün başvuru sistemi üzerinden gerçekleştirilen elektronik tahsilat işlemlerinde dekont istenmez.)",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasının (d) bendi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (c) bendinin dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "ikinci fıkrasının (c) bendinin dördüncü cümlesi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Başvuru tarihi yılın ilk dört ayında olanlar tarafından başvuru tarihinin içinde bulunduğu yıldan önceki iki yıla ait yıl sonu bilançosu veya bilançonun gerekli görülen bölümleri ya da bunlara eşdeğer belgeler sunulur.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (c) bendinin dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(4) Başvuru sahibinin iş hacmini göstermek üzere toplam ciro ya da yapım işleri cirosu sunulabilir. Toplam cironun, başvurulan yetki belgesi grubunda sunulması gereken asgari iş deneyim tutarının E1, E ve D1 grubu için %6’sından; D, C1 ve C grubu için %10’undan; daha üst gruplar için %12’sinden az olmaması gerekir. Daha alt gruplar için ciro şartı aranmaz. Başvuru tarihi yılın ilk dört ayında olanlar, başvuru tarihinin içinde bulunduğu yıldan önceki iki yıla ait gelir tablosu sunar. Bu gelir tablosu ile yeterlik kriterini sağlayamayanlar ise önceki iki yıldan başlamak üzere son altı yıla kadar olan gelir tablolarını birlikte sunabilirler ve bu durumda, gelir tabloları sunulan yılların parasal tutarlarının ortalaması üzerinden yeterlik kriterlerinin sağlanıp sağlanmadığına bakılır. Yapım işleri cirosu sunanların, bu fıkraya göre geriye doğru altı yıldan herhangi birinde, bu fıkrada belirtilen toplam iş hacminin %80’ini sağlamaları yeterlidir.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (c) bendinin dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(5) Dördüncü fıkrada yer alan maddi yeterliğin, asgari ciro miktarının iki katından az olmayacak şekilde, başvuru sahibinin kendi adına olan maddi duran varlık ile sağlanması mümkündür. Bu durumda, başvuru tarihinin içinde bulunduğu yıldan bir önceki yıla ait gelir tablosu esas alınır.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (c) bendinin dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasında yer alan “ve iş gücünü gösteren belgeler” ibaresi yürürlükten kaldırılmış, aynı maddenin ikinci fıkrasına aşağıdaki bent eklenmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "ve iş gücünü gösteren belgeler",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasında yer alan “ve iş gücünü gösteren belgeler” ibaresi yürürlükten kaldırılmış, aynı maddenin ikinci fıkrasına aşağıdaki bent eklenmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "13",
+      "action": "add",
+      "place": "ikinci fıkrasına aşağıdaki bent eklenmiş",
+      "old": "",
+      "new": "g) (a) bendi kapsamında yer alan mezuniyet belgeleri, toplam süresi on beş yılı geçmemek kaydıyla mezuniyetten sonra geçen her yıl, yapı sınır bedelinin %1’i olarak hesaplanmak üzere benzer iş deneyimi olarak dikkate alınır. Bu süre, yapım işlerinde benzer iş grupları listesinde yer alan işlerden herhangi bir işe ait iş deneyimi bulunanlar için uygulanmaz.",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasında yer alan “ve iş gücünü gösteren belgeler” ibaresi yürürlükten kaldırılmış, aynı maddenin ikinci fıkrasına aşağıdaki bent eklenmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "13",
+      "action": "repeal",
+      "place": "üçüncü fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasında yer alan “ve iş gücünü gösteren belgeler” ibaresi yürürlükten kaldırılmış, aynı maddenin ikinci fıkrasına aşağıdaki bent eklenmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 14 üncü maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin dördüncü fıkrasında yer alan “konu edilse dahi,” ibaresinden sonra gelmek üzere “ilk sözleşme tarihi esas alınır ve” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Yetki belgesi grupları, mesleki ve teknik yeterlikler ile ekonomik ve mali yeterlikler esas alınarak; A, B, B1, C, C1, D, D1, E, E1, F, F1, G, G1, H ve geçici olmak üzere gruplandırılır. Bu gruplandırmaya göre 12 nci ve 13 üncü maddelerde sayılanlarla birlikte asgari iş deneyim tutarı olarak yapı sınır bedelinin; A grubu için iki katı, B grubu için 7/5 katı, B1 grubu için 6/5 katı, C grubu için 1 katı, C1 grubu için 5/6 katı, D grubu için 2/3 katı, D1 grubu için 1/2 katı, E grubu için 1/3 katı, E1 grubu için 1/5 katı, F grubu için 1/10 katı, F1 grubu için 17/200 katı, G grubu için 7/100 katı, G1 grubu için 1/20 katı aranır. H grubu ve geçici grup için ekonomik, mali, mesleki ve teknik yeterlik aranmaz.",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin dördüncü fıkrasında yer alan “konu edilse dahi,” ibaresinden sonra gelmek üzere “ilk sözleşme tarihi esas alınır ve” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14",
+      "action": "add_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "konu edilse dahi,",
+      "new": "ilk sözleşme tarihi esas alınır ve",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin dördüncü fıkrasında yer alan “konu edilse dahi,” ibaresinden sonra gelmek üzere “ilk sözleşme tarihi esas alınır ve” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 14/A maddesinin ikinci fıkrasının dördüncü cümlesinde yer alan “illerde” ve “, ilçelerde mal müdürlüklerine” ibareleri yürürlükten kaldırılmış ve aynı fıkranın sonuna aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "14/a",
+      "action": "repeal_phrase",
+      "place": "ikinci fıkrasının dördüncü cümlesinde yer alan “…” ve “…” ibareleri yürürlükten kaldırılmış",
+      "old": "illerde / , ilçelerde mal müdürlüklerine",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 14/A maddesinin ikinci fıkrasının dördüncü cümlesinde yer alan “illerde” ve “, ilçelerde mal müdürlüklerine” ibareleri yürürlükten kaldırılmış ve aynı fıkranın sonuna aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14/a",
+      "action": "add",
+      "place": "ve aynı fıkranın sonuna aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Belge geçerlik süresi içerisinde güncel teminat sunulabilir, bu durum mevcut belge geçerlik süresini değiştirmez.",
+      "quote": "Aynı Yönetmeliğin 14/A maddesinin ikinci fıkrasının dördüncü cümlesinde yer alan “illerde” ve “, ilçelerde mal müdürlüklerine” ibareleri yürürlükten kaldırılmış ve aynı fıkranın sonuna aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasının ikinci cümlesinde yer alan “yapı yaklaşık maliyetindeki” ibaresi “yapı sınır bedelindeki” şeklinde değiştirilmiş ve aynı maddenin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının ikinci cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "yapı yaklaşık maliyetindeki",
+      "new": "yapı sınır bedelindeki",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasının ikinci cümlesinde yer alan “yapı yaklaşık maliyetindeki” ibaresi “yapı sınır bedelindeki” şeklinde değiştirilmiş ve aynı maddenin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace",
+      "place": "altıncı fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(6) Kamu veya özel sektöre bedel içeren bir sözleşme kapsamında tamamlanan işlerde, iş deneyim belgelerinde belirtilen tutar esas alınır.",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasının ikinci cümlesinde yer alan “yapı yaklaşık maliyetindeki” ibaresi “yapı sınır bedelindeki” şeklinde değiştirilmiş ve aynı maddenin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 19 uncu maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "19",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) Yetki belgesi geçerlik süresi dolduğu halde yenileme işlemi yaptırmayanların mevcut belge grubu iptal edilerek bunlar H grubuna atanır. İlk belge yenilemesi başvurusunda başvuru tarihindeki iş hacmini gösteren belge sunmayanlar, 14 üncü maddenin birinci fıkrasına göre bulundukları grubun gerektirdiği asgari iş deneyim tutarının üçte ikisi kadar iş deneyimi gerektiren gruba atanır. Yenileme işlemi yaptırmayan ya da yenileme tarihinde yeterliliğini kaybeden yıkım müteahhitlerinin belge grubu iptal edilir.",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin ikinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiş, aynı fıkranın (b) bendinde yer alan “Başvuru tarihinde” ibaresinden sonra gelmek üzere “ya da bildirim yükümlülüğü kapsamında” ibaresi eklenmiş ve aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin üçüncü fıkrasında yer alan “bir yıl süreyle” ibaresinden sonra gelmek üzere “; aynı fıkranın (d) bendinde yazılı fiilleri işleyenler beş yıl süreyle” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace",
+      "place": "birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "ç) Kanunun 28 inci maddesinin onuncu fıkrası kapsamında yapı kullanma izin belgesi düzenlenen yapılar için en az bir yıl, ilgili idarenin teklifi ve belge komisyonu kararı üzerine iptal edilir.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin ikinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiş, aynı fıkranın (b) bendinde yer alan “Başvuru tarihinde” ibaresinden sonra gelmek üzere “ya da bildirim yükümlülüğü kapsamında” ibaresi eklenmiş ve aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin üçüncü fıkrasında yer alan “bir yıl süreyle” ibaresinden sonra gelmek üzere “; aynı fıkranın (d) bendinde yazılı fiilleri işleyenler beş yıl süreyle” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "add",
+      "place": "aynı fıkraya aşağıdaki bent eklenmiş",
+      "old": "",
+      "new": "d) (a) ve (b) bentleri uyarınca yapılacak yetki belge iptali, ilgili idarenin teklifi belge komisyonu kararı üzerine Bakanlıkça; (c) ve (ç) bentleri uyarınca yapılacak yetki belge iptali ise ilgili idarenin teklifi ve belge komisyonu kararı ile gerçekleştirilir.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin ikinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiş, aynı fıkranın (b) bendinde yer alan “Başvuru tarihinde” ibaresinden sonra gelmek üzere “ya da bildirim yükümlülüğü kapsamında” ibaresi eklenmiş ve aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin üçüncü fıkrasında yer alan “bir yıl süreyle” ibaresinden sonra gelmek üzere “; aynı fıkranın (d) bendinde yazılı fiilleri işleyenler beş yıl süreyle” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "add",
+      "place": "ikinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiş",
+      "old": "",
+      "new": "Bu fıkra kapsamında tesis edilen iptal işlemleri ancak belge komisyon kararı ile kaldırılabilir:",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin ikinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiş, aynı fıkranın (b) bendinde yer alan “Başvuru tarihinde” ibaresinden sonra gelmek üzere “ya da bildirim yükümlülüğü kapsamında” ibaresi eklenmiş ve aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin üçüncü fıkrasında yer alan “bir yıl süreyle” ibaresinden sonra gelmek üzere “; aynı fıkranın (d) bendinde yazılı fiilleri işleyenler beş yıl süreyle” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "add_phrase",
+      "place": "aynı fıkranın (b) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "Başvuru tarihinde",
+      "new": "ya da bildirim yükümlülüğü kapsamında",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin ikinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiş, aynı fıkranın (b) bendinde yer alan “Başvuru tarihinde” ibaresinden sonra gelmek üzere “ya da bildirim yükümlülüğü kapsamında” ibaresi eklenmiş ve aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin üçüncü fıkrasında yer alan “bir yıl süreyle” ibaresinden sonra gelmek üzere “; aynı fıkranın (d) bendinde yazılı fiilleri işleyenler beş yıl süreyle” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiş",
+      "old": "",
+      "new": "d) Sahte veya gerçeğe aykırı belge kullanılarak temin edilen müteahhitlik yetki belge grubu kullanılarak bir yapıya başlanılması,",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin ikinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiş, aynı fıkranın (b) bendinde yer alan “Başvuru tarihinde” ibaresinden sonra gelmek üzere “ya da bildirim yükümlülüğü kapsamında” ibaresi eklenmiş ve aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin üçüncü fıkrasında yer alan “bir yıl süreyle” ibaresinden sonra gelmek üzere “; aynı fıkranın (d) bendinde yazılı fiilleri işleyenler beş yıl süreyle” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "add_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "bir yıl süreyle",
+      "new": "; aynı fıkranın (d) bendinde yazılı fiilleri işleyenler beş yıl süreyle",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin ikinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiş, aynı fıkranın (b) bendinde yer alan “Başvuru tarihinde” ibaresinden sonra gelmek üzere “ya da bildirim yükümlülüğü kapsamında” ibaresi eklenmiş ve aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin üçüncü fıkrasında yer alan “bir yıl süreyle” ibaresinden sonra gelmek üzere “; aynı fıkranın (d) bendinde yazılı fiilleri işleyenler beş yıl süreyle” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(4) İkinci fıkranın (a), (b), (c) ve (d) bentleri kapsamında haklarında işlem tesis edilenlerin durumları, bu bentlerle ilişkili mevcut işlerine ait yapı ruhsatlarının iptal edilerek mühürlenmesi için İl Müdürlüğü tarafından ruhsat düzenleyen tüm idarelere bildirilir. Anılan fıkranın (a) veya (d) bentlerinin uygulanması halinde, ayrıca bu fiillerin işlendiği illerin Cumhuriyet Başsavcılıklarına bildirimde bulunulur.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin ikinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiş, aynı fıkranın (b) bendinde yer alan “Başvuru tarihinde” ibaresinden sonra gelmek üzere “ya da bildirim yükümlülüğü kapsamında” ibaresi eklenmiş ve aynı fıkraya aşağıdaki bent eklenmiş, aynı maddenin üçüncü fıkrasında yer alan “bir yıl süreyle” ibaresinden sonra gelmek üzere “; aynı fıkranın (d) bendinde yazılı fiilleri işleyenler beş yıl süreyle” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 21 inci maddesinin ikinci fıkrasının (c) bendinde yer alan “iptal edileceğine” ibaresinden sonra gelmek üzere “veya teminatın irat kaydedileceğine” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "add_phrase",
+      "place": "ikinci fıkrasının (c) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "iptal edileceğine",
+      "new": "veya teminatın irat kaydedileceğine",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesinin ikinci fıkrasının (c) bendinde yer alan “iptal edileceğine” ibaresinden sonra gelmek üzere “veya teminatın irat kaydedileceğine” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "21",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(5) 20 nci maddenin ikinci fıkrasının (a), (b), (c) ve (d) bentleri kapsamında yapılan yetki belge numarası iptallerinde belge komisyonu tarafından bu maddenin ikinci fıkrasının (c) bendine göre işlem yapılır.",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesinin ikinci fıkrasının (c) bendinde yer alan “iptal edileceğine” ibaresinden sonra gelmek üzere “veya teminatın irat kaydedileceğine” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin dördüncü fıkrasının sonuna aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "add",
+      "place": "dördüncü fıkrasının sonuna aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Bu amaçla 20 nci maddenin birinci fıkrasının (c) ve (ç) bentleri ile aynı maddenin ikinci fıkrasının (a), (b), (c) ve (d) bentlerinde sayılan durumlar nedeniyle yapılacak iptal işlemleri bu fıkra kapsamında yerine getirilir.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin dördüncü fıkrasının sonuna aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) 20 nci maddenin birinci fıkrasının (a), (b) veya (ç) bentlerine göre yetki belgesi numarası iptal edilen yapı müteahhidine, iptal işlemine sebep olan sorumluluklarını yerine getirinceye kadar yetki belgesi numarası kullandırılmaz. İptal süresi içerisinde iptal işlemine esas teşkil eden aykırılığın giderilmesi ya da iptal işlemine sebep olan sorumlulukların yerine getirilmesi halinde, bu sürenin dolması beklenmeksizin yetki belge numarası işleme açılır.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 26 ncı maddesinin birinci fıkrasının üçüncü cümlesinde yer alan “yapı ruhsatı düzenlenmesi” ibaresinden sonra gelmek üzere “ya da yenilenmesi” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "26",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının üçüncü cümlesinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "yapı ruhsatı düzenlenmesi",
+      "new": "ya da yenilenmesi",
+      "quote": "Aynı Yönetmeliğin 26 ncı maddesinin birinci fıkrasının üçüncü cümlesinde yer alan “yapı ruhsatı düzenlenmesi” ibaresinden sonra gelmek üzere “ya da yenilenmesi” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "26",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(5) Yetki belgeli yapı müteahhidi olmaksızın ya da sahte veya gerçeğe aykırı belge kullanılarak temin edilen müteahhitlik sınıflandırma belgesi ile başlanılan yapının ruhsatı iptal edilir ve yapı mühürlenir.",
+      "quote": "Aynı Yönetmeliğin 26 ncı maddesinin birinci fıkrasının üçüncü cümlesinde yer alan “yapı ruhsatı düzenlenmesi” ibaresinden sonra gelmek üzere “ya da yenilenmesi” ibaresi eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasında yer alan ““ortak girişim” ve “şirket bölünmesi”” ibaresi ““ortak girişim, şirket bölünmesi, devri ve birleşmesi”” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "28",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "“ortak girişim” ve “şirket bölünmesi”",
+      "new": "“ortak girişim, şirket bölünmesi, devri ve birleşmesi”",
+      "quote": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasında yer alan ““ortak girişim” ve “şirket bölünmesi”” ibaresi ““ortak girişim, şirket bölünmesi, devri ve birleşmesi”” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 1 inci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "repeal",
+      "place": "ikinci fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 8",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Uygulanmaya başlama süresi\nGEÇİCİ MADDE 8- (1) Bu maddeyi ihdas eden Yönetmeliğin 10 uncu maddesi ile 19 uncu maddenin dördüncü fıkrasında yapılan değişiklik, bu maddenin yürürlüğe girdiği tarihten önce yapılan grup yenileme ve H grubuna düşürme işlemlerine yönelik olarak uygulanmaz.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin EK-2’si, EK-8’i, EK-10’u ve EK-11’i ekteki şekilde değiştirilmiş, aynı Yönetmeliğe EK-2’den sonra gelmek üzere ekte yer alan EK-2A eklenmiş ve aynı Yönetmeliğin EK-4’ü yürürlükten kaldırılmıştır.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-12-19",
+  "file": "20261219-3.htm",
+  "issue": "33465",
+  "regulation": "KARAYOLLARI TRAFİK YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8182&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "18/7/1997 tarihli ve 23053 mükerrer sayılı Resmî Gazete’de yayımlanan Karayolları Trafik Yönetmeliğinin geçici 12 nci maddesinin birinci fıkrasında yer alan “bu fıkranın yürürlük tarihinden sonra” ibaresi “1/1/2028 tarihinden sonra” şeklinde, ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 12",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "bu fıkranın yürürlük tarihinden sonra",
+      "new": "1/1/2028 tarihinden sonra",
+      "quote": "18/7/1997 tarihli ve 23053 mükerrer sayılı Resmî Gazete’de yayımlanan Karayolları Trafik Yönetmeliğinin geçici 12 nci maddesinin birinci fıkrasında yer alan “bu fıkranın yürürlük tarihinden sonra” ibaresi “1/1/2028 tarihinden sonra” şeklinde, ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 12",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "1 sayılı Cetvelin C) Hususiyetlerine Göre Araçlarda Bulundurulacak Techizat bölümünde yer alan araç takip ve kamera sistemi ile görüntü kayıt cihazı ve acil durum butonu teçhizatı bulundurma şartı kapsamda bulunan taşıtlardan;\na) 2027 ile 2025 arasındaki model taşıtlar için 1/1/2028,\nb) 2024 ile 2022 arasındaki model taşıtlar için 1/1/2029,\nc) 2021 ile 2018 arasındaki model taşıtlar için 1/1/2030,\nç) 2017 ile 2014 arasındaki model taşıtlar için 1/1/2031,\nd) 2013 ve öncesi model taşıtlar için 1/1/2032,\ntarihinden sonraki ilk muayenelerine kadar aranmaz.",
+      "quote": "18/7/1997 tarihli ve 23053 mükerrer sayılı Resmî Gazete’de yayımlanan Karayolları Trafik Yönetmeliğinin geçici 12 nci maddesinin birinci fıkrasında yer alan “bu fıkranın yürürlük tarihinden sonra” ibaresi “1/1/2028 tarihinden sonra” şeklinde, ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-19",
+  "file": "20261219-4.htm",
+  "issue": "33465",
+  "regulation": "ELEKTRİK PİYASASI YAN HİZMETLER YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24112&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "26/11/2017 tarihli ve 30252 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Yan Hizmetler Yönetmeliğinin 31/E maddesinin üçüncü fırkası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "31/e",
+      "action": "replace",
+      "place": "üçüncü fırkası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Toplayıcılara kritik ayları takip eden fatura dönemlerinde talep tarafı katılımı hizmeti kapsamında yapılacak ödemeler, aylık kapasite bedeli ile aktivasyon talimatı alıp yerine getirilmesi halinde oluşan aktivasyon bedelinin toplamından oluşur ve aşağıdaki formüller uyarınca hesaplanır:",
+      "quote": "26/11/2017 tarihli ve 30252 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Yan Hizmetler Yönetmeliğinin 31/E maddesinin üçüncü fırkası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 11 inci maddesinde yer alan “31/12/2026” ibaresi “1/1/2028” olarak değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 11",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” olarak değiştirilmiştir",
+      "old": "31/12/2026",
+      "new": "1/1/2028",
+      "quote": "Aynı Yönetmeliğin geçici 11 inci maddesinde yer alan “31/12/2026” ibaresi “1/1/2028” olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-19",
+  "file": "20261219-5.htm",
+  "issue": "33465",
+  "regulation": "RESMÎ İLAN VE REKLAM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261219-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40056&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmeliğin; a) 8 inci, 16 ncı ve 17 nci maddeleri 1/1/2027 tarihinde, b) 15 inci maddesinin birinci fıkrasının (a) bendi 1/7/2027 tarihinde, c) Diğer hükümleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "1/2/2023 tarihli ve 32091 sayılı Resmî Gazete’de yayımlanan Resmî İlan ve Reklam Yönetmeliğinin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 3- (1) Bu Yönetmelik, 2/1/1961 tarihli ve 195 sayılı Basın İlan Kurumu Teşkiline Dair Kanunun 34, 35, 35/A, 36, 45/A, 53 ve geçici 9 uncu maddelerine dayanılarak hazırlanmıştır.",
+      "quote": "1/2/2023 tarihli ve 32091 sayılı Resmî Gazete’de yayımlanan Resmî İlan ve Reklam Yönetmeliğinin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "hh) Okur sayısı: 195 sayılı Kanunun 35/A maddesi kapsamında, BİK Analitik aracılığıyla ölçümlenen ve okur bazlı trafik olarak nitelendirilen ziyaretçi trafik bilgilerini,\nıı) Okur bazlı trafik: BİK Analitik aracılığıyla ölçümlenen ziyaretçi trafik bilgilerinden, içeriklerin okunmasına ve ziyaretçi etkileşimlerine ilişkin veriler de dikkate alınarak, Yönetim Kurulunca belirlenen ölçümleme ve değerlendirmeye ilişkin usul ve esaslara göre gerçek okur davranışlarıyla uyumlu olduğu tespit edilen ziyaretçi trafik bilgilerini,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "add",
+      "place": "ikinci fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Ancak, bu gazete ve internet haber sitelerinin Kuruma yazılı başvuru yapmaları ve gerekli şartları taşımaları halinde, resmî reklam yayımlama hakları devam eder.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 18 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 18- (1) Gazete ve internet haber sitelerinin, ikinci ve üçüncü kısımlarda gösterilen sayı ve görevlerde fikir işçisini istihdam etmeleri zorunludur.\n(2) Kadroda gösterilecek fikir işçilerinin;\na) İş sözleşmelerinin, 5953 sayılı Kanuna uygun olarak yazılı şekilde ve tam süreli yapılması,\nb) Ücretlerinin tam gün ve tam ay üzerinden sözleşmelerine uygun şekilde eksiksiz ve 18/11/2008 tarihli ve 27058 sayılı Resmî Gazete’de yayımlanan Ücret, Prim, İkramiye ve Bu Nitelikteki Her Türlü İstihkakın Bankalar Aracılığıyla Ödenmesine Dair Yönetmelik hükümlerine göre banka aracılığıyla peşin olarak ödenmesi,\nc) Sözleşmelerinde belirtilen görevlerinin karşılığı işi fiilen yapıyor olmaları,\nç) Sosyal Güvenlik Kurumu bildirimleri ve primleri ile ücretlerine dair vergi tahakkuklarının yasal süresi içerisinde ve eksiksiz yaptırılması,\nd) Kendilerine fayda sağlayacak ticari bir işle iştigal etmemeleri ve gazetecilik mesleği dışında herhangi bir faaliyette bulunmamaları,\nzorunludur.\n(3) Bu maddede belirtilen istisnalar hariç olmak üzere fikir işçilerinin, çalıştıkları gazete veya internet haber sitesinin yayın veya kontenjan yerinde ikamet etmeleri gerekir. Fikir işçileri, aynı il ve komşu illerin mülki sınırları içerisinde kalmak suretiyle, gazete veya internet haber sitesinin yayın veya kontenjan yerinin bulunduğu yerle ikamet ettiği yer arasındaki uzaklık ile toplu ulaşım imkânları da dikkate alınarak, yayın veya kontenjan yerinin dışında ikamet edebilirler. Bu gibi durumlarda, görevin maksada uygun ve sürekli şekilde yerine getirilmesinin imkân dâhilinde olup olmadığına Kurum tarafından karar verilir. Sorumlu müdür dışındaki diğer fikir işçileriyle ilgili olarak;\na) Gazetelerin kadrolarında;\n1) Yaygınlarda en fazla dört,\n2) 1. ve 2. Kategorilerde en fazla üç,\n3) 3. ve 4. Kategorilerde en fazla iki,\n4) 5. ve 6. Kategorilerde en fazla bir,\nb) İnternet haber sitelerinin kadrolarında;\n1) Genel Kategoride en fazla on,\n2) 1. ve 2. Kategorilerde en fazla dört,\n3) 3. ve 4. Kategorilerde en fazla iki,\n4) 5. Kategoride en fazla bir,\nfikir işçisi için yayın veya kontenjan yerinde ikamet şartı aranmaz. İkamet yerinin tespitinde Merkezi Nüfus İdaresi Sistemi (MERNİS) kayıtlarında yer alan birinci ikamet adresi esas alınır.\n(4) Kadroda çalışan fikir işçilerinin yazılı iş akdinin, işveren veya fikir işçisi tarafından feshi halinde fesih tarihi 5953 sayılı Kanunun 5 inci, 6 ncı ve 7 nci maddeleri uyarınca belirlenir.\n(5) Yazar olarak istihdam edilenler hakkında ikinci fıkranın (d) bendinde, üçüncü fıkrada ve 20 nci maddenin birinci ve üçüncü fıkralarında yer alan şartlar aranmaz. Bu fıkra kapsamında istihdam edilenler, üçüncü fıkrada yer alan sayıya dahil değildir.",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(3) Yüksek lisans, doktora, açıköğretim ve uzaktan eğitim programları hariç olmak üzere aktif öğrenime devam edenler, fikir işçisi kadrolarında yer alamazlar.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(4) Askerlik hizmetini yapmak üzere silahaltına alınanlar ile ücretsiz izin kullananlar, fikir işçisi kadrolarında yer alamazlar.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesi başlığıyla birlikte aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace",
+      "place": "başlığıyla birlikte aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Kaynak gösterilmesi ve alıntı sınırı\nMADDE 24- (1) Gazete ve internet haber sitelerinin içeriklerinde;\na) Kadroda beyan edilen kişiler tarafından üretilen içeriğin sahibi olan fikir işçisinin belirtilmesi,\nb) Kamu kurum, kuruluş, müessese, belediye ve iştirakleri ile diğer mahallî idareler, siyasi partiler, sivil toplum kuruluşları ve benzerleri tarafından hazırlanan basın açıklamaları, bildiriler ve bültenlerde ilgili kurum ve kuruluşların gösterilmesi,\nc) Sözleşmeye bağlanmış olarak, telif veya abonelik ücreti ödenmek suretiyle temin edilen haberlerde ilgili kişinin veya haber ajansının belirtilmesi,\nç) Fikir işçileri tarafından bilgilerin toplanıp derlenerek haberleştirildiği durumlarda haber merkezi ibaresinin kullanılması,\nzorunludur.\n(2) İnternet ortamı ile süreli ya da süresiz yayınlardan, adı ve gerekli diğer bilgiler kaynağı belirtilmek şartıyla, haber sayısının veya yüzölçümünün % 10’unu geçmemek üzere içerik aktarımı yapılabilir.\n(3) Herhangi bir yöntem ve surette doğrudan aktarım yapılan her bir haber veya köşe yazısının en fazla %30’una içeriklerde yer verilebilir. Gazete ve internet haber sitelerinin içerikleri, herhangi bir program, yazılım, yapay zekâ veya benzeri sistemler aracılığıyla otomatik şekilde üretilemez. Bu şekilde mesleki ve fikrî faaliyet olmaksızın yapılan aktarımlar özgün içerik olarak kabul edilmez.\n(4) Alıntı kullanılan içeriklerde, 5/12/1951 tarihli ve 5846 sayılı Fikir ve Sanat Eserleri Kanununun ilgili hükümleri gereğince alıntı yapılan yayının adı ve gerekli diğer bilgiler açık olarak belirtilir.\n(5) Aynı imtiyaz sahibine ait birden fazla süreli yayında istihdam edilen fikir işçilerinin ürettikleri içerikler, kadrosunda bulunduğu süreli yayındaki görevlerini yerine getirmek kaydıyla aynı imtiyaz sahibine ait diğer süreli yayında da yer alabilir. Ancak, bu içerikler süreli yayınların zorunlu olarak oluşturması gereken içerik ve haber sayılarına dahil edilmez.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesi başlığıyla birlikte aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 25 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "25",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Aynı veya ayrı yerdeki iki ya da daha çok süreli yayında benzer içeriğe yer verilemez. Benzerliğin tespitinde sözleşmeye bağlanmış içerikler dikkate alınmaz. Tespitin yapılmasını müteakip ihlale ilişkin yapılacak mahsup işlemleri saklı kalmak kaydıyla süreli yayınlara, bildirim yapılır ve gerekli önlemleri almaları için tebliğinden itibaren on gün süre verilir. Süreli yayınların gerekli önlemleri almadığının belirlenmesi halinde, ikinci fıkra kapsamında işlem tesis edilir.",
+      "quote": "Aynı Yönetmeliğin 25 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 43 üncü maddesinin birinci fıkrasında yer alan “7” ibaresi “10” şeklinde, “20” ibaresi “30” şeklinde değiştirilmiş ve aynı maddenin ikinci fıkrasının üçüncü cümlesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "43",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "7",
+      "new": "10",
+      "quote": "Aynı Yönetmeliğin 43 üncü maddesinin birinci fıkrasında yer alan “7” ibaresi “10” şeklinde, “20” ibaresi “30” şeklinde değiştirilmiş ve aynı maddenin ikinci fıkrasının üçüncü cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "43",
+      "action": "replace_phrase",
+      "place": "“…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "20",
+      "new": "30",
+      "quote": "Aynı Yönetmeliğin 43 üncü maddesinin birinci fıkrasında yer alan “7” ibaresi “10” şeklinde, “20” ibaresi “30” şeklinde değiştirilmiş ve aynı maddenin ikinci fıkrasının üçüncü cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "43",
+      "action": "repeal",
+      "place": "ikinci fıkrasının üçüncü cümlesi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 43 üncü maddesinin birinci fıkrasında yer alan “7” ibaresi “10” şeklinde, “20” ibaresi “30” şeklinde değiştirilmiş ve aynı maddenin ikinci fıkrasının üçüncü cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 44 üncü maddesinin dördüncü fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "44",
+      "action": "add",
+      "place": "dördüncü fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "ç) Aboneliklerin, abone defterine kaydedilmesi gerekir.",
+      "quote": "Aynı Yönetmeliğin 44 üncü maddesinin dördüncü fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 47 nci maddesinin birinci fıkrasının (b) bendinde yer alan “geriye doğru” ibaresi “Kuruma başvuru tarihinden önce” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "47",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (b) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "geriye doğru",
+      "new": "Kuruma başvuru tarihinden önce",
+      "quote": "Aynı Yönetmeliğin 47 nci maddesinin birinci fıkrasının (b) bendinde yer alan “geriye doğru” ibaresi “Kuruma başvuru tarihinden önce” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 58 inci maddesinin ikinci fıkrasında yer alan “yerinin” ibaresi “yerinin,” şeklinde ve aynı maddenin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "58",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "yerinin",
+      "new": "yerinin,",
+      "quote": "Aynı Yönetmeliğin 58 inci maddesinin ikinci fıkrasında yer alan “yerinin” ibaresi “yerinin,” şeklinde ve aynı maddenin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "58",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) İnternet haber siteleri, künye sayfası adresi değişikliklerini İLANBİS üzerinden, yer sağlayıcı değişikliklerini ise imzalı olarak; en geç bir iş günü öncesinde Kuruma bildirmek zorundadır.",
+      "quote": "Aynı Yönetmeliğin 58 inci maddesinin ikinci fıkrasında yer alan “yerinin” ibaresi “yerinin,” şeklinde ve aynı maddenin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 61 inci maddesinin üçüncü, dördüncü, yedinci ve onuncu fıkraları aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "61",
+      "action": "replace",
+      "place": "üçüncü, dördüncü, yedinci ve onuncu fıkraları aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(3) 1., 2., 3., 4. ve 5. Kategorilerde yer alan internet haber sitelerinin ziyaretçilerinin günlük ortalama etkileşimli sayfada kalma süresinin en az 20 saniye; Genel Kategoride ise en az 40 saniye olması zorunludur.\n(4) Ziyaretçi trafik bilgilerinde, yurt içi kaynaklı olanlar dikkate alınır. Ancak internet haber sitelerinin ziyaretçi trafik verilerinin hesaplanmasında, yurt dışı kaynaklı olanların %20’si dâhil edilir.",
+      "quote": "Aynı Yönetmeliğin 61 inci maddesinin üçüncü, dördüncü, yedinci ve onuncu fıkraları aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "61",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "(7) BİK Analitik’in kullanım koşulları, ölçümleme politikası ve teknik ayrıntılar, Genel Müdürlükçe belirlenir ve Kurumun internet siteleri üzerinden duyurulur.",
+      "quote": "Aynı Yönetmeliğin 61 inci maddesinin üçüncü, dördüncü, yedinci ve onuncu fıkraları aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 62 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "62",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 62- (1) İnternet haber sitelerinin teknolojik gelişmelere uygun, güvenli, erişilebilir ve çalışabilir şekilde tasarlanması ve kodlanması, içerik ile reklam ve benzeri unsurların ayırt edilmesinin sağlanması, kullanıcıyı yanıltıcı ve içeriğe erişimi zorlaştırıcı uygulamalardan kaçınılması zorunludur.",
+      "quote": "Aynı Yönetmeliğin 62 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 63 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "63",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(2) İnternet haber siteleri; başkaları tarafından yapılan siber saldırıları veya manipülasyon gerçekleştirildiği izlenimini veren durumları, öğrenmelerini müteakip ilgili Kurum şube müdürlüğüne yazılı olarak bildirmek ve gerekli önlemleri almak zorundadır.",
+      "quote": "Aynı Yönetmeliğin 63 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "63",
+      "action": "repeal",
+      "place": "üçüncü fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 63 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 65 inci maddesinde aşağıdaki düzenlemeler yapılmıştır: a) Üçüncü fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "65",
+      "action": "repeal",
+      "place": "aşağıdaki düzenlemeler yapılmıştır: a) üçüncü fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 65 inci maddesinde aşağıdaki düzenlemeler yapılmıştır: a) Üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-07-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 67 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "67",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 67- (1) İnternet haber sitelerinden, kategorilerine ait asgari fikir işçisi sayısının;\na) En az 2 katını kadrosunda bulunduran ve günlük asgari tekil ziyaretçi, doğrudan tekil ziyaretçi ve sayfa görüntüleme sayılarının 2 katının üzerinde olanlara 1/2 oranında,\nb) En az 3 katını kadrosunda bulunduran ve günlük asgari tekil ziyaretçi, doğrudan tekil ziyaretçi ve sayfa görüntüleme sayılarının 3 katının üzerinde olanlara 1 katı oranında,\nek gösterge uygulanır.",
+      "quote": "Aynı Yönetmeliğin 67 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 69 uncu maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "69",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Resmî ilanlar; aksi belirtilmedikçe gazetelerin genel baskılarında yayımlanır, internet haber sitelerinde ise herhangi bir coğrafi sınırlama olmaksızın masaüstü, mobil site ve varsa uygulama dâhil olmak üzere bütün erişim kanallarında tüm ziyaretçilere gösterilir.",
+      "quote": "Aynı Yönetmeliğin 69 uncu maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 95 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "95",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Kontrol kurullarının görevi; resmî ilan ve reklam yayımıyla alakalı süreli yayınların, bu Yönetmelikle yükletilen ödevler ile vasıfları, zamanında ve noksansız yerine getirip getirmediğini denetleyip tespit etmektir. Denetlemelere başlamadan önce kontrol kurulu üyeleri ile süreli yayın yetkilisinin imzalayacağı denetim için gerekli belgelerin ekinde yer alan denetim başlangıç tutanağı düzenlenir. Tutanağın bir sureti, süreli yayının yetkilisine verilir.",
+      "quote": "Aynı Yönetmeliğin 95 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 99 uncu maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "99",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(3) Denetlemeler esnasında sunulacak belgeler; gerçeğe aykırı veya yanıltıcı olamaz.",
+      "quote": "Aynı Yönetmeliğin 99 uncu maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 107 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "107",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Bu Yönetmelik hükümlerine göre; yayımlama hakkı veya aylık resmî ilan kontenjanı işlemleri, muhtelif inceleme, kontrol kurulu raporları, BİK Analitik veya İLANBİS kayıtlarının incelenmesi, soruşturulması ve araştırılması sonucu tespit olunarak karara bağlanır.",
+      "quote": "Aynı Yönetmeliğin 107 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 109 uncu maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "109",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Bekleme süresi başlatılması için talepte bulunan veya başlatılmış olan süreli yayınlarda, 113 üncü maddenin birinci fıkrasında yer alan durumların tespit edilmesi halinde, aynı maddenin ikinci fıkrası uygulanmak kaydıyla hiç başvuru yapılmamış kabul edilerek bekleme süreleri sonlandırılır.",
+      "quote": "Aynı Yönetmeliğin 109 uncu maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 113 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "113",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(2) Birinci fıkranın (b), (f), (ğ), (ı) ve (i) bentleri hariç Kurumca yapılan ilk tespitte, yayımlama hakkının durdurulması ve mahsup işlemi saklı kalmak kaydıyla süreli yayına bir kez uyarı yapılır. Uyarı yazısının tebliğinden itibaren bir yıl içinde aynı durumun tekrar etmesi halinde sona erme kararı verilir.",
+      "quote": "Aynı Yönetmeliğin 113 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-19"
+   }
+  ]
+ }
+]

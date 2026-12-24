@@ -1,0 +1,119 @@
+[
+ {
+  "day": "2026-07-07",
+  "file": "20260707-1.htm",
+  "issue": "33303",
+  "regulation": "İZMİR KÂTİP ÇELEBİ ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260707-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=22874&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "27/9/2016 tarihli ve 29840 sayılı Resmî Gazete’de yayımlanan İzmir Kâtip Çelebi Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "p) Eşdeğer diploma programı: İsimleri aynı olan veya enstitü yönetim kurulu tarafından içeriklerinin en az %80’inin aynı olduğu tespit edilen diploma programlarını,",
+      "quote": "27/9/2016 tarihli ve 29840 sayılı Resmî Gazete’de yayımlanan İzmir Kâtip Çelebi Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-07"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının birinci cümlesinde yer alan “lisansüstü eğitim programlarına” ibaresi “eşdeğer diploma programına” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının birinci cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "lisansüstü eğitim programlarına",
+      "new": "eşdeğer diploma programına",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının birinci cümlesinde yer alan “lisansüstü eğitim programlarına” ibaresi “eşdeğer diploma programına” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-07"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 47/A maddesinin başlığı “Ek süre” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "47/a",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde değiştirilmiş",
+      "old": "",
+      "new": "Ek süre",
+      "quote": "Aynı Yönetmeliğin 47/A maddesinin başlığı “Ek süre” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "47/a",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(2) Doğum yapan lisansüstü kadın öğrencilere talepleri halinde doğum sonrası iki dönem ek süre verilebilir, verilen bu ek süreler azami süreden sayılmaz.",
+      "quote": "Aynı Yönetmeliğin 47/A maddesinin başlığı “Ek süre” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-07"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-07",
+  "file": "20260707-2.htm",
+  "issue": "33303",
+  "regulation": "TRAKYA ÜNİVERSİTESİ YABANCI DİLLER YÜKSEKOKULU HAZIRLIK EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260707-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12977&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik 2026-2027 eğitim-öğretim yılı güz yarıyılı başında yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "13/4/2009 tarihli ve 27199 sayılı Resmî Gazete’de yayımlanan Trakya Üniversitesi Yabancı Diller Yüksekokulu Hazırlık Eğitim-Öğretim ve Sınav Yönetmeliğinin 6 ncı maddesinin birinci fıkrasında yer alan “en az %70’ine” ibaresi “en az %80’ine” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "en az %70’ine",
+      "new": "en az %80’ine",
+      "quote": "13/4/2009 tarihli ve 27199 sayılı Resmî Gazete’de yayımlanan Trakya Üniversitesi Yabancı Diller Yüksekokulu Hazırlık Eğitim-Öğretim ve Sınav Yönetmeliğinin 6 ncı maddesinin birinci fıkrasında yer alan “en az %70’ine” ibaresi “en az %80’ine” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": null
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 11- (1) İsteğe bağlı ve zorunlu hazırlık sınıflarında derslere devam zorunluluğu olup, öğrencilerin devam durumu yarıyıllık ve yıllık olmak üzere ayrı ayrı hesaplanır. Buna göre;\na) Güz yarıyılı sonunda yapılan yeterlik ve seviye tespit sınavına güz döneminde yapılmış olan derslerin %80 ya da daha fazlasına devam etmiş olan öğrenciler katılabilir.\nb) Bahar yarıyılı sonunda yapılan yeterlik ve seviye tespit sınavına katılabilmek için güz ve bahar yarıyıllarında yapılan derslerin toplam %80’ine devam etmiş olma şartı aranır.",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": null
+   }
+  ]
+ }
+]

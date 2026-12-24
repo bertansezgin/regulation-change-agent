@@ -1,0 +1,434 @@
+[
+ {
+  "day": "2026-07-04",
+  "file": "20260704-9.htm",
+  "issue": "33300",
+  "regulation": "KİŞİSEL SAĞLIK VERİLERİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-9.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=32610&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "21/6/2019 tarihli ve 30808 sayılı Resmî Gazete’de yayımlanan Kişisel Sağlık Verileri Hakkında Yönetmeliğin dördüncü bölümünün başlığı “Kişisel Sağlık Verilerinin Gizlenmesi, Düzeltilmesi, Yeniden Değerlendirilmesi, İmha Edilmesi ve Aktarılması” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "section heading",
+      "action": "replace",
+      "place": "21/6/2019 tarihli ve 30808 sayılı resmî gazete’de yayımlanan yönetmeliğin dördüncü bölümünün başlığı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Kişisel Sağlık Verilerinin Gizlenmesi, Düzeltilmesi, Yeniden Değerlendirilmesi, İmha Edilmesi ve Aktarılması",
+      "quote": "21/6/2019 tarihli ve 30808 sayılı Resmî Gazete’de yayımlanan Kişisel Sağlık Verileri Hakkında Yönetmeliğin dördüncü bölümünün başlığı “Kişisel Sağlık Verilerinin Gizlenmesi, Düzeltilmesi, Yeniden Değerlendirilmesi, İmha Edilmesi ve Aktarılması” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) İlgili başvuruyla sınırlı olmak üzere; Genel Müdürlük tarafından tesis edilen işlem, sağlık hizmeti sunucusunun kendi veri tabanında da gerçekleştirilir. Bu veriyi işleyen diğer kurum ve kuruluşların veri tabanlarında da gerçekleştirilmesi hususu ilgili mevzuat hükümleri kapsamında ilgili kurum ve kuruluş tarafından değerlendirilir.",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe 13 üncü maddeden sonra gelmek üzere aşağıdaki madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "13/a",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Kişisel sağlık verilerinin yeniden değerlendirilmesi\nMADDE 13/A- (1) Önceden konulmuş tanıların, kişinin güncel sağlık durumu esas alınarak yeniden değerlendirilmesi için ilgililer sağlık hizmeti sunucularına başvurabilir. Bu başvuru tek hekim tarafından konulan tanılarda üç hekimli sağlık kurulu tarafından; üç hekimli sağlık kurulu ya da tam teşekküllü sağlık kurulu tarafından konulan tanılarda ise yalnızca tam teşekküllü sağlık kurulu tarafından yeniden değerlendirilerek durum bildirir sağlık kurulu raporu düzenlenir.\n(2) Birinci fıkra uyarınca tanının kişinin güncel durumunda bulunmadığına ilişkin alınmış bir durum bildirir sağlık kurulu raporu varsa bu tanılar esas alınarak tesis edilecek iş ve işlemlerde anılan rapor doğrultusunda işlem yapılır. İlgili mevzuatında yer alan düzenlemeler saklı kalmak kaydıyla, işe giriş süreçleri başta olmak üzere tüm süreçlerde geçmişte alınmış olan tanılar esas alınamaz. Birinci fıkraya istinaden düzenlenen durum bildirir sağlık kurulu raporu dikkate alınır.",
+      "quote": "Aynı Yönetmeliğe 13 üncü maddeden sonra gelmek üzere aşağıdaki madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-04"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-04",
+  "file": "20260704-16.htm",
+  "issue": "33300",
+  "regulation": "GELİR VERGİSİ GENEL TEBLİĞİ (SERİ NO: 326)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-16.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41007&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "27/9/2024 tarihli ve 32675 sayılı Resmî Gazete’de yayımlanan Gelir Vergisi Genel Tebliği (Seri No: 326)’nin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 2- (1) 7524 sayılı Kanunun 2 nci maddesiyle 193 sayılı Kanunun mülga 17 nci maddesi başlığıyla birlikte yeniden düzenlenmiş olup maddenin 21/5/2026 tarihli ve 7582 sayılı Kanunla değişik hali aşağıdaki şekildedir:\n“Hizmet erbabına pay senedi verilmek suretiyle sağlanan menfaatlerde ücret istisnası:\nMadde 17- Sanayi ve Teknoloji Bakanlığınca belirlenen kriterlere göre teknogirişim şirketi niteliğini haiz işverenlerce hizmet erbabına bedelsiz veya indirimli olarak verilen ve ücret niteliğinde kabul edilen pay senetlerinin, verildiği tarihteki rayiç değerinin o yıldaki bir yıllık brüt ücret tutarının iki katını aşmayan kısmı gelir vergisinden istisnadır.\nŞu kadar ki, hizmet erbabı tarafından bu şekilde iktisap edilen pay senetlerinin; iktisap tarihinden itibaren iki tam yıl içerisinde elden çıkarılması halinde istisna edilen verginin tamamı, üç ila dört yıl içerisinde elden çıkarılması halinde istisna edilen verginin %75'i, beş ila altı yıl içerisinde elden çıkarılması halinde istisna edilen verginin %25'i, vergi ziyaı cezası uygulanmaksızın gecikme faizi ile birlikte işverenden tahsil edilir.\nBu şekilde istisna nedeniyle zamanında alınmayan vergilere ilişkin zamanaşımı süresi, hizmet erbabına bedelsiz veya indirimli olarak verilen pay senetlerinin hizmet erbabı tarafından elden çıkarıldığı tarihi takip eden takvim yılı başından itibaren başlar.\nBu maddenin uygulanmasına ilişkin usul ve esasları belirlemeye Hazine ve Maliye Bakanlığı yetkilidir.”\n(2) Söz konusu hüküm 2/8/2024 tarihinde, bu hükümde 7582 sayılı Kanunla yapılan değişiklikler ise 4/6/2026 tarihinde yürürlüğe girmiştir.",
+      "quote": "27/9/2024 tarihli ve 32675 sayılı Resmî Gazete’de yayımlanan Gelir Vergisi Genel Tebliği (Seri No: 326)’nin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "review"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 3 üncü maddesinin dördüncü fıkrasında yer alan “tutarını” ibaresi “tutarının iki katını” şeklinde değiştirilmiş ve aynı maddenin altıncı fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "tutarını",
+      "new": "tutarının iki katını",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin dördüncü fıkrasında yer alan “tutarını” ibaresi “tutarının iki katını” şeklinde değiştirilmiş ve aynı maddenin altıncı fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "3",
+      "action": "add",
+      "place": "altıncı fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "İstisna uygulanacak tutar ise bu ücretin iki katını aşamayacaktır.",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin dördüncü fıkrasında yer alan “tutarını” ibaresi “tutarının iki katını” şeklinde değiştirilmiş ve aynı maddenin altıncı fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 4 üncü maddesinin ikinci fıkrasında yer alan “tutarını” ibaresi “tutarının iki katını” şeklinde, üçüncü fıkrasında yer alan “Üç” ibaresi “İki” şeklinde, “Dört ila altı” ibaresi “Üç ila dört” şeklinde ve “Yedi ila on iki” ibaresi “Beş ila altı” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "tutarını",
+      "new": "tutarının iki katını",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin ikinci fıkrasında yer alan “tutarını” ibaresi “tutarının iki katını” şeklinde, üçüncü fıkrasında yer alan “Üç” ibaresi “İki” şeklinde, “Dört ila altı” ibaresi “Üç ila dört” şeklinde ve “Yedi ila on iki” ibaresi “Beş ila altı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Üç",
+      "new": "İki",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin ikinci fıkrasında yer alan “tutarını” ibaresi “tutarının iki katını” şeklinde, üçüncü fıkrasında yer alan “Üç” ibaresi “İki” şeklinde, “Dört ila altı” ibaresi “Üç ila dört” şeklinde ve “Yedi ila on iki” ibaresi “Beş ila altı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "“…” ibaresi “…” şeklinde",
+      "old": "Dört ila altı",
+      "new": "Üç ila dört",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin ikinci fıkrasında yer alan “tutarını” ibaresi “tutarının iki katını” şeklinde, üçüncü fıkrasında yer alan “Üç” ibaresi “İki” şeklinde, “Dört ila altı” ibaresi “Üç ila dört” şeklinde ve “Yedi ila on iki” ibaresi “Beş ila altı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "ve “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Yedi ila on iki",
+      "new": "Beş ila altı",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin ikinci fıkrasında yer alan “tutarını” ibaresi “tutarının iki katını” şeklinde, üçüncü fıkrasında yer alan “Üç” ibaresi “İki” şeklinde, “Dört ila altı” ibaresi “Üç ila dört” şeklinde ve “Yedi ila on iki” ibaresi “Beş ila altı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 5 inci maddesinin birinci, ikinci, beşinci, yedinci ve sekizinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "birinci, ikinci, beşinci, yedinci ve sekizinci fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Pay senedi verilmek suretiyle sağlanan menfaatlerde istisna tutarının hesabında, pay senedi verilen hizmet erbabının o yıldaki brüt ücret tutarının iki katı esas alınacaktır. Ancak, pay senedinin verildiği tarihte hizmet erbabının bir yıllık brüt ücret tutarının tam olarak tespit edilememesi halinde, pay senetlerinin verildiği tarihteki bir aylık brüt ücret tutarının 12 ile çarpılması sonucu bulunan tutar kendisine pay senedi verilen hizmet erbabının bir yıllık brüt ücreti olarak dikkate alınabilecektir. Söz konusu istisna, bu şekilde hesaplanan brüt ücretin iki katını aşmayan tutarla sınırlı olacaktır.\nÖrnek 1: Teknogirişim şirketi niteliğini haiz (A) A.Ş. ile hizmet erbabı (B) arasında yapılan sözleşme uyarınca 30/9/2026 tarihinde hizmet erbabı (B)’ye rayiç değeri 5.000.000 TL olan pay senetleri bedelsiz olarak verilmiştir. Hizmet erbabı (B)’nin 2026 yılına ilişkin bir yıllık brüt ücreti 2.600.000 TL olarak tespit edilmiştir.\nBuna göre, bedelsiz olarak verilen pay senetlerinin verildiği tarihteki rayiç bedelinin hizmet erbabı (B)’nin bir yıllık brüt ücret tutarının iki katı olan (2.600.000x2=) 5.200.000 TL’nin altında kalması nedeniyle bu şekilde sağlanan menfaatin tamamı gelir vergisinden istisna edilecektir.\nÖrnek 2: Teknogirişim şirketi niteliğini haiz (C) A.Ş. ile hizmet erbabı (D) arasında yapılan sözleşme uyarınca 10/6/2026 tarihinde hizmet erbabı (D)’ye rayiç değeri 2.500.000 TL olan pay senetleri bedelsiz olarak verilmiştir. Hizmet erbabı (D)’nin 2026 yılına ilişkin bir yıllık brüt ücreti 1.200.000 TL olarak tespit edilmiştir.\nBuna göre, bedelsiz olarak verilen pay senetlerinin verildiği tarihteki rayiç bedelinin hizmet erbabı (D)’nin bir yıllık brüt ücret tutarının iki katını aşması nedeniyle, bu şekilde sağlanan menfaatin (1.200.000x2=) 2.400.000 TL’lik kısmı gelir vergisinden istisna edilecektir. Bu tutarı aşan (2.500.000-2.400.000=) 100.000 TL’lik kısım ise brüte iblağ edilmek suretiyle gelir vergisine tabi tutulacaktır.\nÖrnek 3: Teknogirişim şirketi niteliğini haiz (E) A.Ş. ile hizmet erbabı (F) arasında yapılan sözleşmede, hizmet erbabı (F)’ye, şirketin %1’lik hissesini temsil eden pay senetlerinin rayiç değerinin %50’si oranında indirimli olarak satın alma hakkı tanınması kararlaştırılmıştır.\nBu sözleşme kapsamında, 29/9/2026 tarihinde hizmet erbabı (F)’ye rayiç değeri 5.000.000 TL olan pay senetleri 2.500.000 TL bedelle indirimli olarak verilmiştir. Hizmet erbabı (F)’nin 2026 yılına ilişkin bir yıllık brüt ücreti 1.500.000 TL olarak tespit edilmiştir.\nBuna göre, hizmet erbabı (F)’ye indirimli pay senedi verilmek suretiyle sağlanan 2.500.000 TL’lik menfaatin, bir yıllık brüt ücret tutarının iki katını aşmaması nedeniyle, tamamı gelir vergisinden istisna edilecektir.\n(2) Pay senedinin verildiği tarihte hizmet erbabının ilgili yıldaki brüt ücretinin tam olarak tespit edilememesi nedeniyle pay senedinin verildiği aydaki brüt ücret tutarının 12 ile çarpılması sonucu bulunan tutarın iki katı, yıl sonunda hizmet erbabının gerçekleşen yıllık brüt ücret tutarının iki katı ile karşılaştırılacaktır. Yıllık gerçekleşen brüt ücret tutarının iki katı, istisna kapsamında dikkate alınan yıllık brüt ücret tutarının iki katından fazla veya eksik olması halinde gerekli düzeltme işlemi yapılacaktır.\nÖrnek 4: Teknogirişim şirketi niteliğini haiz (G) A.Ş. ile hizmet erbabı (H) arasında yapılan sözleşmede, belirli bir süre işveren ile çalışılması ve belirlenen performans kriterlerinin sağlanması, ayrıca verilen pay senetlerinin altı yıldan önce elden çıkarılmaması kaydıyla şirket hisselerinden belirlenen miktarda pay senedi verilmesi kararlaştırılmıştır.\nBu sözleşme kapsamında, 26/2/2027 tarihinde hizmet erbabı (H)’ye rayiç değeri 3.200.000 TL olan pay senetleri bedelsiz olarak verilmiştir. Hizmet erbabı (H)’nin 2027 yılına ilişkin yıllık brüt ücreti bu tarihte tam olarak tespit edilemediğinden Şubat ayındaki brüt ücret tutarı 120.000 TL, 12 ile çarpılmak suretiyle yıllık brüt ücret tutarı (120.000x12=) 1.440.000 TL olarak, istisna uygulanabilecek tutar ise (1.440.000 x2=) 2.880.000 TL olarak belirlenmiştir.\nBuna göre, hizmet erbabı (H)’ye sağlanan menfaatin 2.880.000 TL’lik kısmı gelir vergisinden istisna edilecek, bu tutarı aşan (3.200.000 - 2.880.000=) 320.000 TL’lik kısım ise brüte iblağ edilmek suretiyle gelir vergisine tabi tutulacaktır.\n2027 yılı sonu itibarıyla hizmet erbabı (H)’nin gerçekleşen yıllık brüt ücretinin 1.800.000 TL, istisna uygulanabilecek tutarın ise 3.600.000 TL olduğu tespit edilmiş ve bedelsiz pay senedi verilmek suretiyle sağlanan 3.200.000 TL tutarındaki menfaatin tamamının istisna edilebileceği anlaşılmıştır.\nBu durumda, işveren tarafından Şubat 2027 dönemine ilişkin muhtasar ve prim hizmet beyannamesi düzeltilmek suretiyle yıllık brüt ücret tutarının ücret olarak vergilendirilen 320.000 TL’lik kısmı da istisnaya konu edilebilecektir.\nÖrnek 5: Teknogirişim şirketi niteliğini haiz (I) A.Ş. hizmet erbabı (İ)’ye 11/3/2027 tarihi itibarıyla 4.000.000 TL’lik pay senedini bedelsiz olarak vermiştir. 2027 yılına ilişkin brüt ücreti bu tarihte tam olarak tespit edilemeyen hizmet erbabı (İ)’ye Mart 2027 döneminde aylık (maaş), fazla mesai ve prim olmak üzere 210.000 TL ücret ödenmiştir. Buna göre istisnaya konu edilebilecek brüt ücret tutarı (210.000x12=) 2.520.000 TL olarak dikkate alınmış ve 2027 yılında istisna uygulanabilecek tutar 5.040.000 TL olarak belirlenmiştir. Buna göre, bedelsiz pay senedi verilmek suretiyle sağlanan 4.000.000 TL’lik menfaatin tamamı istisna edilmiştir.\n2027 yılı sonu itibarıyla hizmet erbabı (İ)’nin gerçekleşen yıllık brüt ücretinin 1.950.000 TL, istisna uygulanabilecek tutarın ise 3.900.000 TL olduğu tespit edilmiş, (4.000.000 - 3.900.000=) 100.000 TL tutarında istisnadan fazladan faydalanıldığı anlaşılmıştır.\nBu durumda, işveren tarafından Mart 2027 dönemine ilişkin muhtasar ve prim hizmet beyannamesi düzeltilerek, fazladan faydalanılan 100.000 TL’lik istisna tutarı brüte iblağ edilmek suretiyle gelir vergisine tabi tutulacak ve hesaplanan vergi, vergi ziyaı cezası uygulanmaksızın gecikme faiziyle tahsil edilecektir.",
+      "quote": "Aynı Tebliğin 5 inci maddesinin birinci, ikinci, beşinci, yedinci ve sekizinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-04"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-04",
+  "file": "20260704-17.htm",
+  "issue": "33300",
+  "regulation": "Gümrük Genel Tebliği (TIR İşlemleri) (Seri No: 1)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-17.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/12/2010 tarihli ve 27802 beşinci mükerrer sayılı Resmî Gazete’de yayımlanan Gümrük Genel Tebliği (TIR İşlemleri) (Seri No: 1)’nin 3 üncü maddesinin birinci fıkrasının (u) bendinde yer alan “iki” ibaresi “üç” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (u) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "iki",
+      "new": "üç",
+      "quote": "31/12/2010 tarihli ve 27802 beşinci mükerrer sayılı Resmî Gazete’de yayımlanan Gümrük Genel Tebliği (TIR İşlemleri) (Seri No: 1)’nin 3 üncü maddesinin birinci fıkrasının (u) bendinde yer alan “iki” ibaresi “üç” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 8 inci maddesinin dördüncü fıkrasına “bu taşıtlar” ibaresinden sonra gelmek üzere “diğer risk unsurları da dikkate alınarak gerekli görülmesi halinde” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "add_phrase",
+      "place": "dördüncü fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "bu taşıtlar",
+      "new": "diğer risk unsurları da dikkate alınarak gerekli görülmesi halinde",
+      "quote": "Aynı Tebliğin 8 inci maddesinin dördüncü fıkrasına “bu taşıtlar” ibaresinden sonra gelmek üzere “diğer risk unsurları da dikkate alınarak gerekli görülmesi halinde” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 15 inci maddesinin üçüncü fıkrasında yer alan “iki” ibaresi “üç” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "iki",
+      "new": "üç",
+      "quote": "Aynı Tebliğin 15 inci maddesinin üçüncü fıkrasında yer alan “iki” ibaresi “üç” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 20 nci maddesinin birinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace",
+      "place": "birinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Bir TIR taşımasında hareket ve varış gümrük idarelerinin toplam sayısı sekizi geçemez. Gümrük idareleri, hareket (veya varış) gümrük idarelerinin azami sayısını, üçten az olmamak üzere, yediden az olarak sınırlandırabilir. TIR karnesi, ancak hareket gümrük idaresinin/idarelerinin bu karneyi kabul etmesi halinde varış gümrük idaresine/idarelerine sunulabilir.",
+      "quote": "Aynı Tebliğin 20 nci maddesinin birinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Gümrük ve Ticaret Bölge Müdürlükleri",
+      "new": "Gümrük ve Dış Ticaret Bölge Müdürlükleri",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Gümrük ve Ticaret Bölge Müdürlükleri",
+      "new": "Gümrük ve Dış Ticaret Bölge Müdürlükleri",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "45",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Gümrük ve Ticaret Bölge Müdürlükleri",
+      "new": "Gümrük ve Dış Ticaret Bölge Müdürlükleri",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "18",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Gümrük ve Ticaret Bölge Müdürlüklerine",
+      "new": "Gümrük ve Dış Ticaret Bölge Müdürlüklerine",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Gümrük ve Ticaret Bölge Müdürlüklerine",
+      "new": "Gümrük ve Dış Ticaret Bölge Müdürlüklerine",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Gümrük ve Ticaret Bölge Müdürlüklerine",
+      "new": "Gümrük ve Dış Ticaret Bölge Müdürlüklerine",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Gümrük ve Ticaret Bölge Müdürlüklerine",
+      "new": "Gümrük ve Dış Ticaret Bölge Müdürlüklerine",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "65",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Gümrük ve Ticaret Bölge Müdürlüklerine",
+      "new": "Gümrük ve Dış Ticaret Bölge Müdürlüklerine",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "18",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Ulaştırma, Denizcilik ve Haberleşme Bakanlığı",
+      "new": "Ulaştırma ve Altyapı Bakanlığı",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Ulaştırma, Denizcilik ve Haberleşme Bakanlığı",
+      "new": "Ulaştırma ve Altyapı Bakanlığı",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Ulaştırma, Denizcilik ve Haberleşme Bakanlığı",
+      "new": "Ulaştırma ve Altyapı Bakanlığı",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Ulaştırma, Denizcilik ve Haberleşme Bakanlığı",
+      "new": "Ulaştırma ve Altyapı Bakanlığı",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "65",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Ulaştırma, Denizcilik ve Haberleşme Bakanlığı",
+      "new": "Ulaştırma ve Altyapı Bakanlığı",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (hh) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca",
+      "new": "Ulaştırma ve Altyapı Bakanlığınca",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Ulaştırma, Denizcilik ve Haberleşme Bakanlığından",
+      "new": "Ulaştırma ve Altyapı Bakanlığından",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "63",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Ulaştırma, Denizcilik ve Haberleşme Bakanlığından",
+      "new": "Ulaştırma ve Altyapı Bakanlığından",
+      "quote": "Aynı Tebliğin 3 üncü maddesinin birinci fıkrasının (u) bendinde, 15 inci maddesinin birinci fıkrasında, 45 inci maddesinin birinci fıkrasında yer alan “Gümrük ve Ticaret Bölge Müdürlükleri” ibareleri “Gümrük ve Dış Ticaret Bölge Müdürlükleri” şeklinde, 18 inci maddesinin altıncı fıkrasının (b) bendinde yer alan “Gümrük ve Ticaret Bölge Müdürlüklerine” ibaresi “Gümrük ve Dış Ticaret Bölge Müdürlüklerine” şeklinde; 3 üncü maddesinin birinci fıkrasının (r) bendinde, 4 üncü maddesinin ikinci fıkrasında, 8 inci maddesinin ikinci fıkrasında, 65 inci maddesinin ikinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığı” ibareleri “Ulaştırma ve Altyapı Bakanlığı” şeklinde, 3 üncü maddesinin birinci fıkrasının (hh) bendinde yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığınca” ibaresi “Ulaştırma ve Altyapı Bakanlığınca” şeklinde, 10 uncu maddesinin birinci fıkrasında ve 63 üncü maddesinin birinci fıkrasında yer alan “Ulaştırma, Denizcilik ve Haberleşme Bakanlığından” ibareleri “Ulaştırma ve Altyapı Bakanlığından” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-04"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin EK-3, EK-4 ve EK-10’u ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ }
+]

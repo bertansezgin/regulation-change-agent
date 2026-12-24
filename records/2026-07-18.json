@@ -1,0 +1,136 @@
+[
+ {
+  "day": "2026-07-18",
+  "file": "20260718-1.htm",
+  "issue": "33313",
+  "regulation": "İSTANBUL SABAHATTİN ZAİM ÜNİVERSİTESİ SÜREKLİ EĞİTİM UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260718-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16378&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "18/7/2012 tarihli ve 28357 sayılı Resmî Gazete’de yayımlanan İstanbul Sabahattin Zaim Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) Merkez (İZÜSEM): İstanbul Sabahattin Zaim Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezini,",
+      "quote": "18/7/2012 tarihli ve 28357 sayılı Resmî Gazete’de yayımlanan İstanbul Sabahattin Zaim Üniversitesi Sürekli Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-18",
+  "file": "20260718-2.htm",
+  "issue": "33313",
+  "regulation": "Karabük Üniversitesi Kadın Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliği",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260718-2.htm",
+  "official": null,
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "7/8/2016 tarihli ve 29794 sayılı Resmî Gazete’de yayımlanan Karabük Üniversitesi Kadın Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliğinin adı “Karabük Üniversitesi Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliği” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "title",
+      "action": "replace",
+      "place": "7/8/2016 tarihli ve 29794 sayılı resmî gazete’de yayımlanan yönetmeliğinin adı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Karabük Üniversitesi Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliği",
+      "quote": "7/8/2016 tarihli ve 29794 sayılı Resmî Gazete’de yayımlanan Karabük Üniversitesi Kadın Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliğinin adı “Karabük Üniversitesi Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 1 inci ve 2 nci maddelerinde yer alan “Kadın” ibareleri “Kadın ve Aile” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Kadın",
+      "new": "Kadın ve Aile",
+      "quote": "Aynı Yönetmeliğin 1 inci ve 2 nci maddelerinde yer alan “Kadın” ibareleri “Kadın ve Aile” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "2",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Kadın",
+      "new": "Kadın ve Aile",
+      "quote": "Aynı Yönetmeliğin 1 inci ve 2 nci maddelerinde yer alan “Kadın” ibareleri “Kadın ve Aile” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) Merkez (KAMER): Karabük Üniversitesi Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezini,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 5- (1) Merkezin amacı ve faaliyet alanları şunlardır:\na) Ulusal sosyal politikaların ortak hedef ve çalışmalarıyla uyum içinde kadın, erkek, çocuk, genç ve yaşlı olmak üzere ailenin tüm unsurlarını kapsayan politikaların geliştirilmesine bilimsel katkı sunmak, bu doğrultuda projeler planlamak, uygulamak ve geliştirmek.\nb) Toplumsal dinamiklerin kadın ve aile üzerindeki etkilerini bütüncül bir yaklaşımla insan hakları, toplumsal cinsiyet adaleti ve kuşaklar arası dayanışma ekseninde değerlendiren akademik çalışmalar yürütmek.\nc) Temel insan hakları çerçevesinde aile içi tüm bireylerin haklarının korunması, yaygınlaştırılması ve geliştirilmesine yönelik toplumsal farkındalık çalışmaları yürütmek; kadın ve aile unsurlarının eğitim, sosyal, kültürel, ekonomik ve siyasal alanlardaki varlığını ve çalışmalarını destekleyici faaliyetlerde bulunmak.\nç) Kadın ve aileyi ilgilendiren konularda Üniversitenin ilgili bölüm ve ana bilim dallarının iş birliğiyle yurt içinde ve yurt dışında bilimsel araştırmalar yapmak, projeler üretmek; ulusal ve uluslararası düzeyde sertifikalı eğitim programları, kurslar, seminerler, kongreler ve benzeri etkinlikler düzenlemek, düzenlenen etkinliklere katılım sağlamak.\nd) Üniversitede lisans ve lisansüstü düzeyde kadın ve aile çalışmalarıyla ilgili derslerin açılmasına katkıda bulunmak, kadın ve aile alanında eğitimler vermek, öğrencilerin ve akademisyenlerin bu alandaki araştırmalarını desteklemek, gönüllü çalışma grupları oluşturulmasına katkı sağlamak ve diğer üniversitelerle bu doğrultuda iş birliği yapmak.\ne) Kadın meselelerine, aile yapısına ve demografik değişimlere dair ulusal ve uluslararası düzeyde bilimsel/istatistiksel veriler toplamak; rapor, kitap ve dergi gibi süreli/süresiz yayınlar yapmak.\nf) Aile yapısını güçlendirmek amacıyla; ailenin fiziki, psikolojik ve sosyal sağlığını koruyucu akademik çalışmalar yapmak, aile içi iletişimi desteklemek, aile bütünlüğünü sürdürücü eğitim ve danışmanlık hizmetleri vermek.\ng) Küresel süreçlerin, dijitalleşmenin, yapay zekânın ve medyanın aile, toplumsal roller ve demografik yapı üzerindeki etkilerini kuramsal ve uygulamalı olarak çalışmak.\nğ) Aile yapısını güçlendirecek sosyal politikaları destekleyici stratejik eylem planları ve çözüm önerileri geliştirmek; bu doğrultuda kamu kurum ve kuruluşları, yerel yönetimler ve sivil toplum örgütleri ile ortak hedefler doğrultusunda iş birliği yapmak.\nh) Kamu kurumları, özel sektör ve her türlü tüzel kişilerden gelecek talepler doğrultusunda bilimsel incelemeler ve araştırmalar yapmak, raporlar hazırlamak, kurumsal eğitim ve danışmanlık hizmetleri vermek.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) Yılda en az üç kez Müdürün çağrısı üzerine Müdürün başkanlığında toplanmak,",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-18"
+   }
+  ]
+ }
+]

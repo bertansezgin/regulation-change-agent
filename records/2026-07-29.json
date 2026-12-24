@@ -1,0 +1,57 @@
+[
+ {
+  "day": "2026-07-29",
+  "file": "20260729-2.htm",
+  "issue": "33324",
+  "regulation": "KIYMETLİ MADEN STANDARTLARI VE RAFİNERİLERİ HAKKINDA TEBLİĞ (TEBLİĞ NO: 2023/1)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260729-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40085&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "23/2/2023 tarihli ve 32113 sayılı Resmî Gazete’de yayımlanan Kıymetli Maden Standartları ve Rafinerileri Hakkında Tebliğ (Tebliğ No: 2023/1)’in 6 ncı maddesinin birinci fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "add",
+      "place": "birinci fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş",
+      "old": "",
+      "new": "(2) Birebir fiziki karşılığı Darphane veya Borsa nezdinde saklanan belirli bir saflık derecesinde ve ağırlıkta işlenmemiş kıymetli madenin, Borsa üyeleri arasında transferine imkân sağlayan, dağıtık defter teknolojisi altyapısına sahip bir sistem üzerinden 6/12/2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanunu kapsamında sermaye piyasası aracı veya sermaye piyasası araçlarına özgü haklar sağlayan kripto varlık ya da platformlarda işlem gören kripto varlık olarak nitelendirilmeyen gayri maddi varlık niteliğindeki dijital kıymetli madene 6362 sayılı Kanun kapsamında faaliyet gösteren merkezi takas kuruluşları tarafından dönüştürülmesi ve bunların Borsada işlem görmesi için Bakanlığın uygun görüşünün alınması zorunludur.\n(3) İkinci fıkranın uygulanmasına ve kayıtların tutulmasına ilişkin usul ve esaslar Bakanlığın uygun görüşü alınarak Borsa tarafından yapılacak düzenlemelerle belirlenir.",
+      "quote": "23/2/2023 tarihli ve 32113 sayılı Resmî Gazete’de yayımlanan Kıymetli Maden Standartları ve Rafinerileri Hakkında Tebliğ (Tebliğ No: 2023/1)’in 6 ncı maddesinin birinci fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğe aşağıdaki geçici maddeler eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 2",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Kıymetli maden takip sistemi\nGEÇİCİ MADDE 2- (1) Bu maddenin yürürlük tarihi itibarıyla, geçici 1 inci maddenin birinci ve ikinci fıkraları kapsamında Bakanlığa başvuruda bulunan ve başvuru değerlendirme süreci devam eden Türkiye’de yerleşik tüzel kişilerin 17 nci madde uyarınca KMTS kapsamında üretim yapması zorunludur.\n(2) Birinci fıkra uyarınca KMTS kapsamında üretim yapması zorunlu olan rafineriler tarafından bu maddenin yürürlük tarihinden itibaren 1 ay içerisinde KMTS kayıt işlemleri için Darphaneye başvurması zorunludur.\n(3) Birinci fıkra uyarınca KMTS kapsamında üretim yapması zorunlu olan rafinerilerce, KMTS kayıt işlemlerinin Darphane tarafından onaylanmasını müteakip 1 ay içerisinde, KMTS kayıt tarihinden önce üretilen ve satışı gerçekleştirilmemiş standart işlenmemiş kıymetli madenler ve basılı kıymetli madenlerin 17 nci maddenin ikinci fıkrası kapsamında KMTS’ye kaydının yapılması zorunludur.",
+      "quote": "Aynı Tebliğe aşağıdaki geçici maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 3",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Geçiş hükümleri\nGEÇİCİ MADDE 3- (1) Bu maddenin yürürlük tarihi itibarıyla gayri maddi varlık niteliğindeki dijital kıymetli madenlere dönüştürülmüş olan varlıkların Borsada işlem görmesi için Bakanlığın uygun görüşü aranır.",
+      "quote": "Aynı Tebliğe aşağıdaki geçici maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-29"
+   }
+  ]
+ }
+]

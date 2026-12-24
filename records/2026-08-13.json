@@ -1,0 +1,390 @@
+[
+ {
+  "day": "2026-08-13",
+  "file": "20260813-1.htm",
+  "issue": "33339",
+  "regulation": "ÖMRÜNÜ TAMAMLAMIŞ LASTİKLERİN KONTROLÜ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260813-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10799&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "25/11/2006 tarihli ve 26357 sayılı Resmî Gazete’de yayımlanan Ömrünü Tamamlamış Lastiklerin Kontrolü Yönetmeliğinin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 3- (1) Bu Yönetmelik, 9/8/1983 tarihli ve 2872 sayılı Çevre Kanununun 8 inci, 11 inci ve 12 nci maddelerine, 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 97 nci ve 103 üncü maddelerine ve 7/3/1994 tarihli ve 94/5419 sayılı Bakanlar Kurulu Kararı ile onaylanan Tehlikeli Atıkların Sınırlarötesi Taşınımının ve Bertarafının Kontrolüne İlişkin Bazel Sözleşmesine dayanılarak hazırlanmıştır.",
+      "quote": "25/11/2006 tarihli ve 26357 sayılı Resmî Gazete’de yayımlanan Ömrünü Tamamlamış Lastiklerin Kontrolü Yönetmeliğinin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (b), (ç), (e), (i) ve (n) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (b), (ç), (e), (i) ve (n) bentleri aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "b) Bakanlık: Çevre, Şehircilik ve İklim Değişikliği Bakanlığını,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (b), (ç), (e), (i) ve (n) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "ç) Bertaraf: 2/4/2015 tarihli ve 29314 sayılı Resmî Gazete’de yayımlanan Atık Yönetimi Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (ö) bendinde tanımlanan işlemleri,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (b), (ç), (e), (i) ve (n) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "ç) Ömrünü tamamlamış lastiklerin ithalatına ilişkin iş ve işlemlerde, Atık Yönetimi Yönetmeliğinde belirlenen atık ithalatına yönelik hususlar çerçevesinde hareket edilir.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "k) Ömrünü tamamlamış lastikler; lastik üreticileri, yetkilendirilmiş kuruluşlar, çevre lisansı bulunan ÖTL geri kazanım tesisleri ve ÖTL işleyen piroliz tesisleri tarafından toplanır. Ömrünü tamamlamış lastik toplama faaliyeti gerçekleştirecek işletmeler Bakanlıktan ÖTL toplama yetkisi alır. Yetkili toplayıcılar ömrünü tamamlamış lastik toplama miktarlarını her yıl Mart ayı sonuna kadar Bakanlığa bildirirler. ÖTL geri kazanım tesisleri ve ÖTL işleyen piroliz tesisleri, ÖTL’leri yalnızca kendi tesislerinde işlemek üzere toplarlar. Bu tesisler tarafından yıllık olarak toplanacak ÖTL miktarı, tesisin yıllık ÖTL işleme kapasitesini aşamaz.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "c) İl müdürlüklerinden gelen izin, tesis kapatma onayı gibi her türlü bildirimi almak ve gerekli denetimleri yapmakla,",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "f) ÖTL toplama yetkisi vermekle,",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin başlığı “İl müdürlüklerinin görev ve yetkileri” şeklinde ve aynı maddenin birinci fıkrasında yer alan “Çevre ve şehircilik il müdürlükleri” ibaresi “İl müdürlükleri” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde",
+      "old": "",
+      "new": "İl müdürlüklerinin görev ve yetkileri",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin başlığı “İl müdürlüklerinin görev ve yetkileri” şeklinde ve aynı maddenin birinci fıkrasında yer alan “Çevre ve şehircilik il müdürlükleri” ibaresi “İl müdürlükleri” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Çevre ve şehircilik il müdürlükleri",
+      "new": "İl müdürlükleri",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin başlığı “İl müdürlüklerinin görev ve yetkileri” şeklinde ve aynı maddenin birinci fıkrasında yer alan “Çevre ve şehircilik il müdürlükleri” ibaresi “İl müdürlükleri” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (d) bendinde yer alan “çevre ve şehircilik” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasının (d) bendinde yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "çevre ve şehircilik",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (d) bendinde yer alan “çevre ve şehircilik” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "replace",
+      "place": "birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "b) Yetkili taşıyıcılar tarafından getirilmeyen ÖTL’leri tesise kabul etmemekle,",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkranın (c) bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "a) Yetkili toplayıcılarla lastik taşımak için sözleşme yapmakla,",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkranın (c) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "repeal",
+      "place": "ve aynı fıkranın (c) bendi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkranın (c) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasının (b) bendinde yer alan “çevre ve şehircilik” ibaresi yürürlükten kaldırılmış ve aynı fıkranın (d) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasının (b) bendinde yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "çevre ve şehircilik",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasının (b) bendinde yer alan “çevre ve şehircilik” ibaresi yürürlükten kaldırılmış ve aynı fıkranın (d) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "ve aynı fıkranın (d) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "d) Toplanan, geri kazanıma ve bertarafa gönderilen ÖTL miktarları için kayıt tutmakla, bunları Bakanlığın çevrimiçi programları ile beyan etmekle,",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasının (b) bendinde yer alan “çevre ve şehircilik” ibaresi yürürlükten kaldırılmış ve aynı fıkranın (d) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 14 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 14- (1) Ömrünü tamamlamış lastiklerin taşınması karayolu taşımacılığına uygun araçlarla yapılır. Taşıma araçlarının normal kasa ve ağ veya branda ile kapatılmış olması, kasanın her iki yüzünde dikey yüksekliği en az 20 cm olan \"Ömrünü Tamamlamış Lastik Taşıma Aracı\" ifadesinin yer aldığı sabit veya seyyar uyarı levhalarının bulundurulması zorunludur. Araçlarda 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanunu gereğince yangın söndürme cihazları bulundurulması gerekir. Ömrünü tamamlamış lastiklerin taşınması işlemlerinde Bakanlığın çevrimiçi programları kullanılır.",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Üreticiler, her yıl bir önceki yıl iç piyasaya sürülen lastik tonajını hesaba alarak Bakanlığın belirleyeceği oranlarda ÖTL’leri toplamak/toplatmak, toplanan miktarın geri kazanımını veya bertarafını sağlatmak ve bu işlemleri Bakanlığa belgelemekle yükümlüdürler. Bu amaçla, 18 inci maddeye göre Bakanlığa başvuru yapılması zorunludur.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 21 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 21- (1) Geçici depolama tesisi işletecek gerçek veya tüzel kişiler 13 üncü, 15 inci ve 16 ncı maddelerde belirtilen hükümlere uygun olarak il müdürlüğünden izin almak zorundadır. 5 inci maddenin birinci fıkrasının (f) bendinde belirtilen lastik tamirhaneleri, kaplamacılar, perakende satış noktaları, oto sanayi ve benzeri işletmelerin ÖTL biriktirme yerleri için il müdürlüğünden izin alma zorunluluğu bulunmamaktadır.",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin birinci fıkrasında yer alan “Çevre Kanununca Alınması Gereken İzin ve Lisanslar Hakkında Yönetmelik” ibaresi “Çevre İzin ve Lisans Yönetmeliği” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Çevre Kanununca Alınması Gereken İzin ve Lisanslar Hakkında Yönetmelik",
+      "new": "Çevre İzin ve Lisans Yönetmeliği",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin birinci fıkrasında yer alan “Çevre Kanununca Alınması Gereken İzin ve Lisanslar Hakkında Yönetmelik” ibaresi “Çevre İzin ve Lisans Yönetmeliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 23- (1) İl müdürlüğünce yapılan denetimlerde depolama alanlarının izne uygun olarak çalıştırılmadığı, ilgili mevzuatta istenen şartların yerine getirilmediğinin tespit edilmesi halinde, işletmeye tespit edilen aksaklığın giderilmesi için aksaklığın önemine ve kaynağına göre iki ay ile altı ay arasında süre verilir. Bu süre sonunda yapılan kontrollerde aksaklığın devam ettiği tespit edilirse, 25 inci madde hükmü uygulanarak işletmenin geçici depolama izni iptal edilir. Aksaklığı giderilen işletmenin, yeniden geçici depolama izni alabilmesi için 21 inci maddeye göre il müdürlüğüne müracaat etmesi zorunludur.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 26 ncı maddesinin birinci fıkrasında yer alan “Dış Ticaret Müsteşarlığı” ibaresi “Ticaret Bakanlığı” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "26",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Dış Ticaret Müsteşarlığı",
+      "new": "Ticaret Bakanlığı",
+      "quote": "Aynı Yönetmeliğin 26 ncı maddesinin birinci fıkrasında yer alan “Dış Ticaret Müsteşarlığı” ibaresi “Ticaret Bakanlığı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasında yer alan “Çevre ve Şehircilik” ibaresi “Çevre, Şehircilik ve İklim Değişikliği” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "28",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Çevre ve Şehircilik",
+      "new": "Çevre, Şehircilik ve İklim Değişikliği",
+      "quote": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasında yer alan “Çevre ve Şehircilik” ibaresi “Çevre, Şehircilik ve İklim Değişikliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   }
+  ]
+ },
+ {
+  "day": "2026-08-13",
+  "file": "20260813-2.htm",
+  "issue": "33339",
+  "regulation": "BOĞAZİÇİ ÜNİVERSİTESİ LİSANS EĞİTİM-ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260813-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=22564&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "11/6/2016 tarihli ve 29739 sayılı Resmî Gazete'de yayımlanan Boğaziçi Üniversitesi Lisans Eğitim-Öğretim Yönetmeliğinin 12 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Öğrenciler, programlarının ilk iki yarıyılında bulunan bütün dersleri ilk açıldıklarında almak zorundadır. Bu öğrenciler, programlarının ilk iki yarıyılında alınması gereken dersleri almayı erteleyemez, bırakamaz, bir yarıyıl içerisinde birden fazla dersten çekilemez ve kredisiz alınan dersler hariç fazla ders yükü alamazlar. Özel durumlarda ilgili yönetim kurulu karar almaya yetkilidir.",
+      "quote": "11/6/2016 tarihli ve 29739 sayılı Resmî Gazete'de yayımlanan Boğaziçi Üniversitesi Lisans Eğitim-Öğretim Yönetmeliğinin 12 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 19 uncu maddesinin üçüncü fıkrasında yer alan “21” ibaresi “5 ders veya 15” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "19",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "21",
+      "new": "5 ders veya 15",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin üçüncü fıkrasında yer alan “21” ibaresi “5 ders veya 15” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-13"
+   }
+  ]
+ }
+]

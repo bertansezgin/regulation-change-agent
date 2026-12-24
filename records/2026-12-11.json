@@ -1,0 +1,125 @@
+[
+ {
+  "day": "2026-12-11",
+  "file": "20261211-9.htm",
+  "issue": "33457",
+  "regulation": "ARAÇLARIN SATIŞ, DEVİR VE TESCİL HİZMETLERİNİN YÜRÜTÜLMESİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-9.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24356&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/1/2018 tarihli ve 30318 sayılı Resmî Gazete’de yayımlanan Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmeliğin 17 nci maddesinin yedinci fıkrasında yer alan “(Ek:5/L)” ibaresi “(EK-5/F)” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace_phrase",
+      "place": "yedinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "(Ek:5/L)",
+      "new": "(EK-5/F)",
+      "quote": "31/1/2018 tarihli ve 30318 sayılı Resmî Gazete’de yayımlanan Araçların Satış, Devir ve Tescil Hizmetlerinin Yürütülmesi Hakkında Yönetmeliğin 17 nci maddesinin yedinci fıkrasında yer alan “(Ek:5/L)” ibaresi “(EK-5/F)” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 33 üncü maddesinin birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "33",
+      "action": "replace",
+      "place": "birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "b) Ölçüleri:\n1) Tescil plakaları; motorlu bisiklet, motosiklet, yük motosikletlerinde 15x24 santimetre, lastik tekerlekli traktörlerde 15x24 veya 11x52 santimetre en ve boyda olur.\n2) Otomobil, kamyonet, minibüs, kamyon, çekici ve otobüslerde ön plaka 11x52, arka plaka 11x52 veya 21x32 santimetre; plaka yerlerinin bu ölçülere uymaması halinde ölçüler 15x30 santimetre, römork ve yarı römorklarda arka plaka 11x52 veya 21x32 santimetre en ve boyda olur.\n3) Harf ve rakam gruplarının plaka üzerindeki yerleri ile genişlik, yükseklik, çizgi kalınlığı ve aralıklarına ait ölçüler; EK-5, EK-5/A, EK-5/B, EK-5/B1, EK-5/B2, EK-5/B3, EK-5/B4, EK-5/B5, EK-5/B6, EK-5/C, EK-5/C1, EK-5/C2, EK-5/C3, EK-5/C4, EK-5/C5, EK-5/C6, EK-5/D, EK-5/D1, EK-5/D2, EK-5/D3, EK-5/D4, EK-5/D5, EK-5/D6, EK-5/E, EK-5/E1, EK-5/E2, EK-5/E3, EK-5/E4, EK-5/E5, EK-5/E6, EK-5/F, EK-5/G ve EK-5/H’de yer alan şekillerde gösterilmiştir.\n4) Bu Yönetmelikte santimetre cinsinden ifade edilen plaka ölçüleri, bu Yönetmelik eklerinde milimetre cinsinden gösterilmiştir.",
+      "quote": "Aynı Yönetmeliğin 33 üncü maddesinin birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 35 inci maddesinin birinci fıkrasında yer alan “(Ek-7, 7/A, 7/B, 7/C)” ibaresi “EK-7, EK-7/A, EK-7/B, EK-7/C” şeklinde ve aynı maddenin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "35",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "(Ek-7, 7/A, 7/B, 7/C)",
+      "new": "EK-7, EK-7/A, EK-7/B, EK-7/C",
+      "quote": "Aynı Yönetmeliğin 35 inci maddesinin birinci fıkrasında yer alan “(Ek-7, 7/A, 7/B, 7/C)” ibaresi “EK-7, EK-7/A, EK-7/B, EK-7/C” şeklinde ve aynı maddenin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "35",
+      "action": "replace",
+      "place": "ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Her plakada, ülkemizin uluslararası tanıtım işaretini taşıyan ve (EK-7, EK-7/A, EK-7/B, EK-7/C)’de belirlenen renge uygun nitelikleri haiz ve EK-5/B, EK-5/C, EK-5/D ve EK-5/E’de plaka üzerinde yerleri ile ölçüleri gösterilen (TR) rumuzu bulunur. (TR) rumuzu, mavi bir dikdörtgen kutu içine yerleşmiş reflektif tabakanın imalat aşamasında işlenmiş, fiziksel veya kimyasal yolla plakaya zarar vermeden çıkarılamayacak niteliktedir.\n(3) Plastik dışındaki plakalar, tabakasında 10x10 milimetrelik bir alana sığacak şekilde yatay 100 milimetre ve dikey 50 milimetre aralıkla tekrar eden kare kutucuklar içinde ay ve yıldız ve TR güvenlik işaretleri bulunan (EK-5/G) yansıtıcılı folyo ile kaplanır. Ayrıca plakaya ait bilgilerin doğrulanmasını sağlamak üzere EK-5/B, EK-5/C, EK-5/D ve EK-5/E’de plaka üzerinde yerleri belirtilen 15x15 milimetre ebadında karekod ve plakanın basıldığı yıl ile başlayan 12 puntoda 12 haneli seri numarası yer alır (EK-5/H). Güvenlik işaretleri, tescil plakalarının sahtelerinin veya kopyalarının yapılmasına engel olmak amacıyla reflektif üst tabakanın imalatı aşamasında reflektif tabakanın içinde ayrılmaz bir bütün olarak imal edilir. Güvenlik işaretleri; fiziksel ve kimyasal yollarla çıkarılamayacak fotoğraf, fotokopi, baskı, hologram ve diğer görüntü işlemleri ile benzer şekilde üretilemeyecek, güvenlik işaretleri takılı tescil plakası üzerinde aracın yaklaşık 1.8 metre önünde veya arkasında ayakta durulduğunda ve 30 derecelik bir açı ile bakıldığında görülebilir, 1 metreden fazla yaklaşıldığında ya da 4 metreden fazla uzaklaşıldığında EK-8 ve EK-8/A’da şema ile gösterildiği şekilde görülemeyecek nitelikte olmak zorundadır.",
+      "quote": "Aynı Yönetmeliğin 35 inci maddesinin birinci fıkrasında yer alan “(Ek-7, 7/A, 7/B, 7/C)” ibaresi “EK-7, EK-7/A, EK-7/B, EK-7/C” şeklinde ve aynı maddenin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 48 inci maddesinin birinci fıkrasının (b) bendinin (4) numaralı alt bendi aşağıdaki şekilde ve aynı fıkranın (ç) bendinde yer alan “ayrıntılar” ibaresi “diğer güvenlik özellikleri” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "48",
+      "action": "replace",
+      "place": "birinci fıkrasının (b) bendinin (4) numaralı alt bendi aşağıdaki şekilde ve aynı fıkranın (ç) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "4) Plaka basımında kullanılacak kalıplar; harf ve rakam gruplarının plaka üzerinde EK-5, EK-5/A, EK-5/B, EK-5/B1, EK-5/B2, EK-5/B3, EK-5/B4, EK-5/B5, EK-5/B6, EK-5/C, EK-5/C1, EK-5/C2, EK-5/C3, EK-5/C4, EK-5/C5, EK-5/C6, EK-5/D, EK-5/D1, EK-5/D2, EK-5/D3, EK-5/D4, EK-5/D5, EK-5/D6, EK-5/E, EK-5/E1, EK-5/E2, EK-5/E3, EK-5/E4, EK-5/E5, EK-5/E6, EK-5/F, EK-5/G ve EK-5/H’de belirlenen yerler ile genişlik, yükseklik, çizgi kalınlığı ve aralıklarına ait ölçülere uygun olacak şekilde Türkiye Şoförler ve Otomobilciler Federasyonu tarafından üretilir/ürettirilir ve bağlı kuruluşlarına dağıtılır. Türkiye Şoförler ve Otomobilciler Federasyonu, bağlı kuruluşlarınca geçerli kalıpların kullanımına yönelik gerekli tedbirleri alır.",
+      "quote": "Aynı Yönetmeliğin 48 inci maddesinin birinci fıkrasının (b) bendinin (4) numaralı alt bendi aşağıdaki şekilde ve aynı fıkranın (ç) bendinde yer alan “ayrıntılar” ibaresi “diğer güvenlik özellikleri” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 12",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Tescil plakaları\nGEÇİCİ MADDE 12- (1) Bu maddenin yürürlüğe girdiği tarihten önce bu maddeyi ihdas eden Yönetmeliğin 6 ncı maddesi ile yürürlükten kaldırılan eklere ve değiştirilen eklerin değişiklikten önceki hükümlerine göre basılmış olan tescil plakaları, yeniden tescil plakası basılmasını gerektiren bir işlem yapılmadığı sürece geçerliliğini korur.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin; a) Ekinde yer alan EK-5/A1, EK-5/F1, EK-5/G1, EK-5/G2, EK-5/H1, EK-5/H2, EK-5/J, EK-5/J1, EK-5/J2, EK-5/K, EK-5/K1, EK-5/K2, EK-5/L, EK-5/M, EK-5/N ve Ek-5/O yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "repeal",
+      "place": "aynı yönetmeliğin; a) ekinde yer alan ek-5/a1, ek-5/f1, ek-5/g1, ek-5/g2, ek-5/h1, ek-5/h2, ek-5/j, ek-5/j1, ek-5/j2, ek-5/k, ek-5/k1, ek-5/k2, ek-5/l, ek-5/m, ",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin; a) Ekinde yer alan EK-5/A1, EK-5/F1, EK-5/G1, EK-5/G2, EK-5/H1, EK-5/H2, EK-5/J, EK-5/J1, EK-5/J2, EK-5/K, EK-5/K1, EK-5/K2, EK-5/L, EK-5/M, EK-5/N ve Ek-5/O yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2027-01-01"
+   }
+  ]
+ }
+]

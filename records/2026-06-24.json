@@ -1,0 +1,159 @@
+[
+ {
+  "day": "2026-06-24",
+  "file": "20260624-1.htm",
+  "issue": "33290",
+  "regulation": "İSKÂN KANUNU UYGULAMA YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260624-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11748&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "2/12/2007 tarihli ve 26718 sayılı Resmî Gazete’de yayımlanan İskân Kanunu Uygulama Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (ç) bendinin ikinci cümlesinde yer alan “ailelerin” ibaresinden sonra gelmek üzere “talepte bulunmaları hâlinde ve talep tarihinden başlamak üzere” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (ç) bendinin ikinci cümlesinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "ailelerin",
+      "new": "talepte bulunmaları hâlinde ve talep tarihinden başlamak üzere",
+      "quote": "2/12/2007 tarihli ve 26718 sayılı Resmî Gazete’de yayımlanan İskân Kanunu Uygulama Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (ç) bendinin ikinci cümlesinde yer alan “ailelerin” ibaresinden sonra gelmek üzere “talepte bulunmaları hâlinde ve talep tarihinden başlamak üzere” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-24"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-24",
+  "file": "20260624-2.htm",
+  "issue": "33290",
+  "regulation": "UZMAN ERBAŞ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260624-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=9439&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "20/9/2005 tarihli ve 25942 sayılı Resmî Gazete’de yayımlanan Uzman Erbaş Yönetmeliğinin 3 üncü maddesinde yer alan “Uzman Erbaş Kanununun 19 uncu maddesi” ibaresi “Uzman Erbaş Kanunu” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Uzman Erbaş Kanununun 19 uncu maddesi",
+      "new": "Uzman Erbaş Kanunu",
+      "quote": "20/9/2005 tarihli ve 25942 sayılı Resmî Gazete’de yayımlanan Uzman Erbaş Yönetmeliğinin 3 üncü maddesinde yer alan “Uzman Erbaş Kanununun 19 uncu maddesi” ibaresi “Uzman Erbaş Kanunu” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-24"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-24",
+  "file": "20260624-3.htm",
+  "issue": "33290",
+  "regulation": "MOTORLU ARAÇLAR VE RÖMORKLARI İLE BUNLARIN AKSAM, SİSTEM VE AYRI TEKNİK ÜNİTELERİNİN TİP ONAYI VE PİYASA GÖZETİMİ VE DENETİMİ HAKKINDA YÖNETMELİK (AB/2018/858)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260624-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34455&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "19/4/2020 tarihli ve 31104 sayılı Resmî Gazete’de yayımlanan Motorlu Araçlar ve Römorkları ile Bunların Aksam, Sistem ve Ayrı Teknik Ünitelerinin Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/2018/858)’e aşağıdaki ek madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "ek 1",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Elektronik ortamdaki uygunluk belgesi uygulaması\nEK MADDE 1- (1) İmalatçılar, bu maddede belirtilen elektronik ortamdaki uygunluk belgesini Araç Sicil ve Tescil Sistemi aracılığıyla Türkiye Noterler Birliğine sunar.\n(2) İmalatçılar ile Araç Sicil ve Tescil Sistemi arasındaki veri alışverişi, 15/1/2004 tarihli ve 5070 sayılı Elektronik İmza Kanunu çerçevesinde güvence altına alınır.\n(3) Elektronik ortamdaki uygunluk belgesine ilişkin veri unsurlarının temel biçimi ve yapısı, Genişletilebilir İşaretleme Dili (XML) şema yapısı ve ilkelerine göre oluşturulur.\n(4) İmalatçılar tarafından uygunluk belgesi bilgileri elektronik ortamda veri olarak iletilirken güvenli bir yerel web bağlantısı ve Türkiye Noterler Birliği tarafından belirlenen standartlaştırılmış araç bilgisi formatı kullanılır.",
+      "quote": "19/4/2020 tarihli ve 31104 sayılı Resmî Gazete’de yayımlanan Motorlu Araçlar ve Römorkları ile Bunların Aksam, Sistem ve Ayrı Teknik Ünitelerinin Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/2018/858)’e aşağıdaki ek madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 1 inci maddesinin onuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "replace",
+      "place": "onuncu fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(10) 7/7/2026 tarihinden itibaren, yazılım güncellemesi bakımından tam araçlar halinde imal edilen M ve N kategorisi araçların bu Yönetmeliğin yazılım güncellemesi şartlarını sağlamaması halinde, bu araçların tescili, piyasaya arzı veya hizmete girmesi, O kategorisi araçların ise imali yasaklanır.",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin onuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-24"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-24",
+  "file": "20260624-5.htm",
+  "issue": "33290",
+  "regulation": "KUYUM TİCARETİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260624-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38527&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "14/4/2021 tarihli ve 31454 sayılı Resmî Gazete’de yayımlanan Kuyum Ticareti Hakkında Yönetmeliğin 11 inci maddesinin ikinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "add",
+      "place": "ikinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "e) Laboratuvar ortamında üretilen veya insan müdahalesiyle oluşturulan kıymetli taş ürünlerini “sentetik”, “laboratuvar üretimi”, “yapay üretim” veya Bakanlıkça uygun görülen benzer ibarelerden en az birine etiket, ürün sertifikası, fatura, internet sayfası, reklam ve tanıtım materyallerinde tüketicinin kolaylıkla görebileceği şekilde açıkça yer vermeksizin satışa sunamaz. Bu ürünler ile doğal kıymetli taşları tüketiciyi yanıltmayacak şekilde vitrinlerde ve satış alanlarında ayrı bölümlerde, internet ortamında ayrı kategorilerde satışa sunar.",
+      "quote": "14/4/2021 tarihli ve 31454 sayılı Resmî Gazete’de yayımlanan Kuyum Ticareti Hakkında Yönetmeliğin 11 inci maddesinin ikinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-24"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-24",
+  "file": "20260624-6.htm",
+  "issue": "33290",
+  "regulation": "PAN-AVRUPA-AKDENİZ TERCİHLİ MENŞE KURALLARINA DAİR BÖLGESEL KONVANSİYON ORTAK KOMİTESİNİN 1/2023 SAYILI KARARI KAPSAMI TERCİHLİ MENŞE KURALLARI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260624-6.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42786&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "20/12/2025 tarihli ve 33113 sayılı Resmî Gazete’de yayımlanan Pan-Avrupa-Akdeniz Tercihli Menşe Kurallarına Dair Bölgesel Konvansiyon Ortak Komitesinin 1/2023 Sayılı Kararı Kapsamı Tercihli Menşe Kuralları Hakkında Yönetmeliğin 2 nci maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "l) Türkiye Cumhuriyeti ile Arnavutluk Cumhuriyeti Arasında Serbest Ticaret Anlaşmasının ekinde yer alan Menşeli Ürünler Kavramının Tanımı ve İdari İşbirliği Yöntemlerine İlişkin Protokol II’nin,",
+      "quote": "20/12/2025 tarihli ve 33113 sayılı Resmî Gazete’de yayımlanan Pan-Avrupa-Akdeniz Tercihli Menşe Kurallarına Dair Bölgesel Konvansiyon Ortak Komitesinin 1/2023 Sayılı Kararı Kapsamı Tercihli Menşe Kuralları Hakkında Yönetmeliğin 2 nci maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-24"
+   }
+  ]
+ }
+]

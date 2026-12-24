@@ -1,0 +1,119 @@
+[
+ {
+  "day": "2026-08-21",
+  "file": "20260821-8.htm",
+  "issue": "33347",
+  "regulation": "TÜRK MÜHENDİS VE MİMAR ODALARI BİRLİĞİ BİLGİSAYAR MÜHENDİSLERİ ODASI ANA YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260821-8.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18383&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "21/5/2013 tarihli ve 28653 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Bilgisayar Mühendisleri Odası Ana Yönetmeliğinin 5 inci maddesine “bilgisayar ve yazılım” ibaresinden sonra gelmek üzere “, yapay zekâ, yapay zekâ ve veri” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add_phrase",
+      "place": "“…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "bilgisayar ve yazılım",
+      "new": ", yapay zekâ, yapay zekâ ve veri",
+      "quote": "21/5/2013 tarihli ve 28653 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Bilgisayar Mühendisleri Odası Ana Yönetmeliğinin 5 inci maddesine “bilgisayar ve yazılım” ibaresinden sonra gelmek üzere “, yapay zekâ, yapay zekâ ve veri” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-21"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (a) bendine “bilgisayar ve yazılım mühendisliği” ibaresinden sonra gelmek üzere “, yapay zekâ mühendisliği, yapay zekâ ve veri mühendisliği” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (a) bendine “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "bilgisayar ve yazılım mühendisliği",
+      "new": ", yapay zekâ mühendisliği, yapay zekâ ve veri mühendisliği",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (a) bendine “bilgisayar ve yazılım mühendisliği” ibaresinden sonra gelmek üzere “, yapay zekâ mühendisliği, yapay zekâ ve veri mühendisliği” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-21"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendinde yer alan “Oda merkezinin bulunduğu yerde bir gazetenin Türkiye baskısında” ibaresi “Oda kurumsal internet sitesinde, Birliğin ilan yeri ile Birlik kurumsal internet sitesinde” şeklinde ve aynı maddenin ikinci fıkrasında yer alan “Oda merkezinin bulunduğu yerdeki gazetenin Türkiye baskısında ve Oda yayın organlarında” ibaresi “Oda kurumsal internet sitesinde, Birliğin ilan yeri ile Birlik kurumsal internet sitesinde” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (ç) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "Oda merkezinin bulunduğu yerde bir gazetenin Türkiye baskısında",
+      "new": "Oda kurumsal internet sitesinde, Birliğin ilan yeri ile Birlik kurumsal internet sitesinde",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendinde yer alan “Oda merkezinin bulunduğu yerde bir gazetenin Türkiye baskısında” ibaresi “Oda kurumsal internet sitesinde, Birliğin ilan yeri ile Birlik kurumsal internet sitesinde” şeklinde ve aynı maddenin ikinci fıkrasında yer alan “Oda merkezinin bulunduğu yerdeki gazetenin Türkiye baskısında ve Oda yayın organlarında” ibaresi “Oda kurumsal internet sitesinde, Birliğin ilan yeri ile Birlik kurumsal internet sitesinde” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Oda merkezinin bulunduğu yerdeki gazetenin Türkiye baskısında ve Oda yayın organlarında",
+      "new": "Oda kurumsal internet sitesinde, Birliğin ilan yeri ile Birlik kurumsal internet sitesinde",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasının (ç) bendinde yer alan “Oda merkezinin bulunduğu yerde bir gazetenin Türkiye baskısında” ibaresi “Oda kurumsal internet sitesinde, Birliğin ilan yeri ile Birlik kurumsal internet sitesinde” şeklinde ve aynı maddenin ikinci fıkrasında yer alan “Oda merkezinin bulunduğu yerdeki gazetenin Türkiye baskısında ve Oda yayın organlarında” ibaresi “Oda kurumsal internet sitesinde, Birliğin ilan yeri ile Birlik kurumsal internet sitesinde” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-21"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 50 nci maddesinin birinci fıkrasının (a) bendinde yer alan “yerine” ibaresi “durumunda” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "50",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "yerine",
+      "new": "durumunda",
+      "quote": "Aynı Yönetmeliğin 50 nci maddesinin birinci fıkrasının (a) bendinde yer alan “yerine” ibaresi “durumunda” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-21"
+   }
+  ]
+ },
+ {
+  "day": "2026-08-21",
+  "file": "20260821-9.htm",
+  "issue": "33347",
+  "regulation": "YEMİNLİ MALİ MÜŞAVİRLİK TASDİK RAPORLARINA EKLENEN KARŞIT İNCELEME TUTANAKLARININ ELEKTRONİK ORTAMDA GÖNDERİLMESİ HAKKINDA TEBLİĞ (SIRA NO: 1)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260821-9.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42801&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ 1/7/2026 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "24/12/2025 tarihli ve 33117 sayılı Resmî Gazetede yayımlanan Yeminli Mali Müşavirlik Tasdik Raporlarına Eklenen Karşıt İnceleme Tutanaklarının Elektronik Ortamda Gönderilmesi Hakkında Tebliğ (Sıra No: 1)’in 7 nci maddesinin ikinci fıkrasında yer alan “1/7/2026” ibaresi “1/1/2027” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "1/7/2026",
+      "new": "1/1/2027",
+      "quote": "24/12/2025 tarihli ve 33117 sayılı Resmî Gazetede yayımlanan Yeminli Mali Müşavirlik Tasdik Raporlarına Eklenen Karşıt İnceleme Tutanaklarının Elektronik Ortamda Gönderilmesi Hakkında Tebliğ (Sıra No: 1)’in 7 nci maddesinin ikinci fıkrasında yer alan “1/7/2026” ibaresi “1/1/2027” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-01"
+   }
+  ]
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "day": "2026-10-22",
+  "file": "20261022-3.htm",
+  "issue": "33408",
+  "regulation": "HACETTEPE ÜNİVERSİTESİ ARI VE ARI ÜRÜNLERİ UYGULAMA VE ARAŞTIRMA MERKEZİ (HARÜM) YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261022-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6833&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "1/12/2002 tarihli ve 24953 sayılı Resmî Gazete'de yayımlanan Hacettepe Üniversitesi Arı ve Arı Ürünleri Uygulama ve Araştırma Merkezi (HARÜM) Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "c) Arı ve arı ürünleri alanında bilimsel araştırmalar yaparak üretici ve tüketicilere hizmet etmek; yenilikçi ürünlerin geliştirilmesine yönelik projeler üretmek ve bu projelerin çeşitli kurumlar tarafından desteklenmesini sağlamak,",
+      "quote": "1/12/2002 tarihli ve 24953 sayılı Resmî Gazete'de yayımlanan Hacettepe Üniversitesi Arı ve Arı Ürünleri Uygulama ve Araştırma Merkezi (HARÜM) Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "j) Arı hastalıklarının araştırmasını yapmak ve arı ürünleri olan bal, polen, arı ekmeği (perga), propolis, balmumu, arı sütü ile arı zehri üretimi konularında sağlıklı üretim metotları geliştirmek ve arı ürünlerinin organik/ekolojik tarım yoluyla elde edilmesine yönelik uygulama yapmak amacıyla ilgili mevzuat hükümleri kapsamında arılık tesisi kurmak.",
+      "quote": "1/12/2002 tarihli ve 24953 sayılı Resmî Gazete'de yayımlanan Hacettepe Üniversitesi Arı ve Arı Ürünleri Uygulama ve Araştırma Merkezi (HARÜM) Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-22"
+   }
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+# Everything on your own server: docker compose run --rm ask "İşini anlat" --days 7
+# The first start downloads the model (about 5 GB).
+services:
+  model:
+    image: ollama/ollama
+    volumes: [models:/root/.ollama]
+    entrypoint: ["/bin/sh", "-c", "ollama serve & sleep 5; ollama pull qwen3:8b; wait"]
+    healthcheck:
+      test: ["CMD-SHELL", "ollama list | grep -q qwen3:8b"]
+      interval: 10s
+      retries: 180
+  ask:
+    build: .
+    depends_on:
+      model: {condition: service_healthy}
+    volumes: [cache:/app/data/current]
+volumes: {models: {}, cache: {}}

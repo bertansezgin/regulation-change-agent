@@ -1,0 +1,885 @@
+[
+ {
+  "day": "2026-11-10",
+  "file": "20261110-2.htm",
+  "issue": "33426",
+  "regulation": "GENÇLİK VE SPOR BAKANLIĞI YURT HİZMETLERİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261110-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38510&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "9/4/2021 tarihli ve 31449 sayılı Resmî Gazete’de yayımlanan Gençlik ve Spor Bakanlığı Yurt Hizmetleri Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "ş) Bakanlık bilişim sistemi: Yurtların faaliyet, personel ve diğer bilgilerinin elektronik ortama aktarıldığı ve düzenlendiği sistemi,\nt) Elektronik tebligat: 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu ve bu Yönetmeliğe uygun olarak elektronik ortamda yapılan tebligatı,\nu) UETS: Ulusal Elektronik Tebligat Sistemini,",
+      "quote": "9/4/2021 tarihli ve 31449 sayılı Resmî Gazete’de yayımlanan Gençlik ve Spor Bakanlığı Yurt Hizmetleri Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin on ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace",
+      "place": "on ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(12) Normal eğitim süresi içinde öğretim kurumunda kayıt dondurulan süreler öğrencilerin yurtta barınma sürelerine eklenir. Yurtta barınmakta iken öğretim kurumunda kayıt donduran öğrenciler dönüşlerinde öncelikli olarak yurda yerleştirilirler.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin on ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 18 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(2) Öğrencinin izin kullandığı günler dahil Bakanlık tarafından belirlenen yurda giriş saatleri dışında yurt içerisinde bulunmadığı tespit edilen öğrencinin yurda giriş yapmadığının bilgisi, kendisine makul süre içerisinde ulaşılamaması halinde ortaya çıkabilecek güvenlik risklerinin önlenmesi amacıyla reşit olmayan öğrencinin velisine, reşit olan öğrencinin ise öğrenci tarafından bildirilen irtibat kişisine Bakanlık bilişim sistemi üzerinden iletilir.",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 21 inci maddesinin birinci fıkrasında yer alan “Öğrenciler;” ibaresi “Kayıtlı olarak barınan öğrenciler ile misafir olarak barınan öğrenciler,” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Öğrenciler;",
+      "new": "Kayıtlı olarak barınan öğrenciler ile misafir olarak barınan öğrenciler,",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesinin birinci fıkrasında yer alan “Öğrenciler;” ibaresi “Kayıtlı olarak barınan öğrenciler ile misafir olarak barınan öğrenciler,” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "yazılı olarak",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Uyarma cezasına ilişkin tüm işlemler Bakanlık bilişim sistemi üzerinden yürütülür ve kayıt altına alınır.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış, aynı fıkraya aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya bunları dağıtmak” ibaresi “, bunları dağıtmak veya dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (d) bendinde yer alan “veya değiştirmek” ibaresinden sonra gelmek üzere “, elektronik ortamda yapılan duyuru ve bildirimleri kasıtlı olarak silmek, değiştirmek veya başkalarının erişimini engellemek” ibaresi eklenmiş, aynı fıkranın (g) bendinde yer alan “kaçınmak” ibaresinden sonra gelmek üzere “veya elektronik ortamda yapılan çağrı, bildirim veya disiplin süreçlerine ilişkin taleplere uymamak” ibaresi eklenmiş ve aynı fıkranın (m) bendinde yer alan “hayvan beslemek” ibaresi “başkalarını rahatsız edecek şekilde hayvan beslemek ve uyarıları dikkate almamak” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "yazılı olarak",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış, aynı fıkraya aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya bunları dağıtmak” ibaresi “, bunları dağıtmak veya dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (d) bendinde yer alan “veya değiştirmek” ibaresinden sonra gelmek üzere “, elektronik ortamda yapılan duyuru ve bildirimleri kasıtlı olarak silmek, değiştirmek veya başkalarının erişimini engellemek” ibaresi eklenmiş, aynı fıkranın (g) bendinde yer alan “kaçınmak” ibaresinden sonra gelmek üzere “veya elektronik ortamda yapılan çağrı, bildirim veya disiplin süreçlerine ilişkin taleplere uymamak” ibaresi eklenmiş ve aynı fıkranın (m) bendinde yer alan “hayvan beslemek” ibaresi “başkalarını rahatsız edecek şekilde hayvan beslemek ve uyarıları dikkate almamak” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "23",
+      "action": "add",
+      "place": "aynı fıkraya aşağıdaki cümle eklenmiş",
+      "old": "",
+      "new": "Kınama cezasına ilişkin tüm işlemler Bakanlık bilişim sistemi üzerinden yürütülür ve kayıt altına alınır.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış, aynı fıkraya aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya bunları dağıtmak” ibaresi “, bunları dağıtmak veya dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (d) bendinde yer alan “veya değiştirmek” ibaresinden sonra gelmek üzere “, elektronik ortamda yapılan duyuru ve bildirimleri kasıtlı olarak silmek, değiştirmek veya başkalarının erişimini engellemek” ibaresi eklenmiş, aynı fıkranın (g) bendinde yer alan “kaçınmak” ibaresinden sonra gelmek üzere “veya elektronik ortamda yapılan çağrı, bildirim veya disiplin süreçlerine ilişkin taleplere uymamak” ibaresi eklenmiş ve aynı fıkranın (m) bendinde yer alan “hayvan beslemek” ibaresi “başkalarını rahatsız edecek şekilde hayvan beslemek ve uyarıları dikkate almamak” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "23",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının (c) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "veya bunları dağıtmak",
+      "new": ", bunları dağıtmak veya dijital ortamlar aracılığıyla yaygınlaştırmak",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış, aynı fıkraya aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya bunları dağıtmak” ibaresi “, bunları dağıtmak veya dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (d) bendinde yer alan “veya değiştirmek” ibaresinden sonra gelmek üzere “, elektronik ortamda yapılan duyuru ve bildirimleri kasıtlı olarak silmek, değiştirmek veya başkalarının erişimini engellemek” ibaresi eklenmiş, aynı fıkranın (g) bendinde yer alan “kaçınmak” ibaresinden sonra gelmek üzere “veya elektronik ortamda yapılan çağrı, bildirim veya disiplin süreçlerine ilişkin taleplere uymamak” ibaresi eklenmiş ve aynı fıkranın (m) bendinde yer alan “hayvan beslemek” ibaresi “başkalarını rahatsız edecek şekilde hayvan beslemek ve uyarıları dikkate almamak” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "23",
+      "action": "add_phrase",
+      "place": "aynı fıkranın (d) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "veya değiştirmek",
+      "new": ", elektronik ortamda yapılan duyuru ve bildirimleri kasıtlı olarak silmek, değiştirmek veya başkalarının erişimini engellemek",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış, aynı fıkraya aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya bunları dağıtmak” ibaresi “, bunları dağıtmak veya dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (d) bendinde yer alan “veya değiştirmek” ibaresinden sonra gelmek üzere “, elektronik ortamda yapılan duyuru ve bildirimleri kasıtlı olarak silmek, değiştirmek veya başkalarının erişimini engellemek” ibaresi eklenmiş, aynı fıkranın (g) bendinde yer alan “kaçınmak” ibaresinden sonra gelmek üzere “veya elektronik ortamda yapılan çağrı, bildirim veya disiplin süreçlerine ilişkin taleplere uymamak” ibaresi eklenmiş ve aynı fıkranın (m) bendinde yer alan “hayvan beslemek” ibaresi “başkalarını rahatsız edecek şekilde hayvan beslemek ve uyarıları dikkate almamak” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "23",
+      "action": "add_phrase",
+      "place": "aynı fıkranın (g) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "kaçınmak",
+      "new": "veya elektronik ortamda yapılan çağrı, bildirim veya disiplin süreçlerine ilişkin taleplere uymamak",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış, aynı fıkraya aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya bunları dağıtmak” ibaresi “, bunları dağıtmak veya dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (d) bendinde yer alan “veya değiştirmek” ibaresinden sonra gelmek üzere “, elektronik ortamda yapılan duyuru ve bildirimleri kasıtlı olarak silmek, değiştirmek veya başkalarının erişimini engellemek” ibaresi eklenmiş, aynı fıkranın (g) bendinde yer alan “kaçınmak” ibaresinden sonra gelmek üzere “veya elektronik ortamda yapılan çağrı, bildirim veya disiplin süreçlerine ilişkin taleplere uymamak” ibaresi eklenmiş ve aynı fıkranın (m) bendinde yer alan “hayvan beslemek” ibaresi “başkalarını rahatsız edecek şekilde hayvan beslemek ve uyarıları dikkate almamak” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "23",
+      "action": "replace_phrase",
+      "place": "ve aynı fıkranın (m) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "hayvan beslemek",
+      "new": "başkalarını rahatsız edecek şekilde hayvan beslemek ve uyarıları dikkate almamak",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi yürürlükten kaldırılmış, aynı fıkraya aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya bunları dağıtmak” ibaresi “, bunları dağıtmak veya dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (d) bendinde yer alan “veya değiştirmek” ibaresinden sonra gelmek üzere “, elektronik ortamda yapılan duyuru ve bildirimleri kasıtlı olarak silmek, değiştirmek veya başkalarının erişimini engellemek” ibaresi eklenmiş, aynı fıkranın (g) bendinde yer alan “kaçınmak” ibaresinden sonra gelmek üzere “veya elektronik ortamda yapılan çağrı, bildirim veya disiplin süreçlerine ilişkin taleplere uymamak” ibaresi eklenmiş ve aynı fıkranın (m) bendinde yer alan “hayvan beslemek” ibaresi “başkalarını rahatsız edecek şekilde hayvan beslemek ve uyarıları dikkate almamak” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki cümle eklenmiş",
+      "old": "",
+      "new": "Yurttan çıkarma cezasına ilişkin tüm işlemler Bakanlık bilişim sistemi üzerinden yürütülür ve kayıt altına alınır.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının (c) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "veya yazılı şekilde",
+      "new": ", yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "aynı fıkranın (ç) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "sosyal ve görsel medya yoluyla",
+      "new": "sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "add_phrase",
+      "place": "aynı fıkranın (f) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "bozucu maksatla",
+      "new": "demeç vermek veya beyanda bulunmak,",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "ve aynı bentte yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "demeç vermek, katılmak veya katılmaya zorlamak",
+      "new": "bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "add_phrase",
+      "place": "aynı fıkranın (ı) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "kullanmak,",
+      "new": "kullanımını teşvik etmek,",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "add_phrase",
+      "place": "ve aynı bentte yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "yetiştirmek",
+      "new": ", aracılık etmek",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "replace",
+      "place": "aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "n) Yetkili merciiler tarafından yasaklanan yayınları bulundurmak, dağıtmak ya da dijital ortamlar aracılığıyla yaygınlaştırmak.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "ö) Cinsel dokunulmazlığa karşı fiillerde bulunmak, cinsel taciz, cinsel saldırı veya kişilerin mahremiyetini ihlal eden davranışlar gerçekleştirmek.\np) Kişilerin özel hayatına ilişkin görüntü, ses veya verileri hukuka aykırı şekilde kaydetmek, paylaşmak, yaymak veya dijital ortamda erişime açmak.\nr) Bakanlık bilişim sistemi, mobil uygulama veya diğer dijital platformlar üzerinden yürütülen işlemlerde gerçeğe aykırı beyanda bulunmak, başkasına ait kullanıcı hesabını kullanmak veya Bakanlık bilişim sisteminin işleyişini engelleyecek davranışlarda bulunmak.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki cümle eklenmiş, ikinci fıkrasının (c) bendinde yer alan “veya yazılı şekilde” ibaresi “, yazılı, elektronik iletişim araçları veya dijital platformlar üzerinden” şeklinde değiştirilmiş, aynı fıkranın (ç) bendinde yer alan “sosyal ve görsel medya yoluyla” ibaresi “sosyal medya, dijital yayın platformları, elektronik haberleşme araçları yoluyla” şeklinde değiştirilmiş, aynı fıkranın (f) bendinde yer alan “bozucu maksatla” ibaresinden sonra gelmek üzere “demeç vermek veya beyanda bulunmak,” ibaresi eklenmiş ve aynı bentte yer alan “demeç vermek, katılmak veya katılmaya zorlamak” ibaresi “bu tür etkinliklere katılmak, katılmaya zorlamak ya da dijital ortamlar aracılığıyla yaygınlaştırmak” şeklinde değiştirilmiş, aynı fıkranın (ı) bendinde yer alan “kullanmak,” ibaresinden sonra gelmek üzere “kullanımını teşvik etmek,” ibaresi eklenmiş ve aynı bentte yer alan “yetiştirmek” ibaresinden sonra gelmek üzere “, aracılık etmek” ibaresi eklenmiş, aynı fıkranın (n) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "28",
+      "action": "replace",
+      "place": "birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Öğrenci, cezanın fiziki olarak tebliğ edildiği tarihten itibaren on gün, elektronik ortamda tebliğ edildiği tarihten itibaren beş gün içerisinde hakkında tesis edilen disiplin cezasına itiraz edebilir.",
+      "quote": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasında yer alan “eder” ibaresi “edilir ve Bakanlık bilişim sistemine yüklenir” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "29",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "eder",
+      "new": "edilir ve Bakanlık bilişim sistemine yüklenir",
+      "quote": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasında yer alan “eder” ibaresi “edilir ve Bakanlık bilişim sistemine yüklenir” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 30 uncu maddesinin ikinci fıkrasının (b) bendinde yer alan “yazılı” ibaresinden sonra gelmek üzere “veya elektronik ortamda” ibaresi eklenmiş, aynı bentte yer alan “yurtta bulunduğunda üç iş günü, yurtta bulunmaması halinde ise yedi iş günü” ibaresi “beş gün” şeklinde değiştirilmiş, aynı fıkranın (e) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (g) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "add_phrase",
+      "place": "ikinci fıkrasının (b) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "yazılı",
+      "new": "veya elektronik ortamda",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin ikinci fıkrasının (b) bendinde yer alan “yazılı” ibaresinden sonra gelmek üzere “veya elektronik ortamda” ibaresi eklenmiş, aynı bentte yer alan “yurtta bulunduğunda üç iş günü, yurtta bulunmaması halinde ise yedi iş günü” ibaresi “beş gün” şeklinde değiştirilmiş, aynı fıkranın (e) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (g) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "30",
+      "action": "replace_phrase",
+      "place": "aynı bentte yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "yurtta bulunduğunda üç iş günü, yurtta bulunmaması halinde ise yedi iş günü",
+      "new": "beş gün",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin ikinci fıkrasının (b) bendinde yer alan “yazılı” ibaresinden sonra gelmek üzere “veya elektronik ortamda” ibaresi eklenmiş, aynı bentte yer alan “yurtta bulunduğunda üç iş günü, yurtta bulunmaması halinde ise yedi iş günü” ibaresi “beş gün” şeklinde değiştirilmiş, aynı fıkranın (e) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (g) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "30",
+      "action": "replace",
+      "place": "aynı fıkranın (e) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "e) Öğrencinin savunması disiplin kurulunda yer alan başkan veya üyelerden biri tarafından alınır. Öğrenci tebliğ tarihinden itibaren beş gün içinde yazılı veya elektronik ortamda savunma vermediği takdirde savunma hakkından vazgeçmiş sayılır.",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin ikinci fıkrasının (b) bendinde yer alan “yazılı” ibaresinden sonra gelmek üzere “veya elektronik ortamda” ibaresi eklenmiş, aynı bentte yer alan “yurtta bulunduğunda üç iş günü, yurtta bulunmaması halinde ise yedi iş günü” ibaresi “beş gün” şeklinde değiştirilmiş, aynı fıkranın (e) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (g) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "30",
+      "action": "add",
+      "place": "aynı fıkranın (g) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş",
+      "old": "",
+      "new": "ğ) Karar tarihini takip eden ilk iş günü kararın onay mercilerine intikali için gerekli işlemler tamamlanır.",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin ikinci fıkrasının (b) bendinde yer alan “yazılı” ibaresinden sonra gelmek üzere “veya elektronik ortamda” ibaresi eklenmiş, aynı bentte yer alan “yurtta bulunduğunda üç iş günü, yurtta bulunmaması halinde ise yedi iş günü” ibaresi “beş gün” şeklinde değiştirilmiş, aynı fıkranın (e) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (g) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "30",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(3) Disiplin işlemlerine ait her türlü bilgi ve belge dijital platforma yüklenerek işlemler Bakanlık bilişim sistemi üzerinden yürütülür. Bakanlık bilişim sisteminde teknik aksaklık yaşanması halinde disiplin işlemlerine ilişkin iş ve işlemler fiziki ortamda yürütülür.",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin ikinci fıkrasının (b) bendinde yer alan “yazılı” ibaresinden sonra gelmek üzere “veya elektronik ortamda” ibaresi eklenmiş, aynı bentte yer alan “yurtta bulunduğunda üç iş günü, yurtta bulunmaması halinde ise yedi iş günü” ibaresi “beş gün” şeklinde değiştirilmiş, aynı fıkranın (e) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (g) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 31 inci maddesinin birinci, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş, ikinci fıkrası yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "31",
+      "action": "replace",
+      "place": "birinci, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Disiplin işlemlerine ait her türlü tebligat, öğrenciye imza karşılığı veya UETS aracılığıyla 7201 sayılı Kanun hükümlerine göre yapılır. Öğrenci imza karşılığı yapılan tebligatı almaktan imtina ederse durum bir tutanakla tespit edilir ve tebligat kendisine yapılmış sayılır. Öğrenciye elektronik yolla yapılan tebligatta öğrencinin elektronik adresine ulaştığı tarihi izleyen beşinci günün sonunda tebligat yapılmış sayılır.",
+      "quote": "Aynı Yönetmeliğin 31 inci maddesinin birinci, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş, ikinci fıkrası yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "31",
+      "action": "repeal",
+      "place": "ikinci fıkrası yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 31 inci maddesinin birinci, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş, ikinci fıkrası yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "31",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(4) Disiplin cezalarına ilişkin veriler, Bakanlık bilişim sistemine kaydedilir.\n(5) Reşit olmayan öğrencilere verilen tüm disiplin cezaları öğrencilerin velisine/vasisine bildirilir.",
+      "quote": "Aynı Yönetmeliğin 31 inci maddesinin birinci, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş, ikinci fıkrası yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   }
+  ]
+ },
+ {
+  "day": "2026-11-10",
+  "file": "20261110-3.htm",
+  "issue": "33426",
+  "regulation": "İLLER BANKASI ANONİM ŞİRKETİ İNSAN KAYNAKLARI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261110-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38376&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "5/3/2021 tarihli ve 31414 sayılı Resmî Gazete’de yayımlanan İller Bankası Anonim Şirketi İnsan Kaynakları Yönetmeliğinin 23 üncü maddesinin ikinci fıkrasında yer alan “mezun olup,” ibaresinden sonra gelmek üzere “bu yükseköğretim mezuniyet tarihinden itibaren sosyal güvenlik kurumlarına prim ödenmek suretiyle geçirilen” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "add_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "mezun olup,",
+      "new": "bu yükseköğretim mezuniyet tarihinden itibaren sosyal güvenlik kurumlarına prim ödenmek suretiyle geçirilen",
+      "quote": "5/3/2021 tarihli ve 31414 sayılı Resmî Gazete’de yayımlanan İller Bankası Anonim Şirketi İnsan Kaynakları Yönetmeliğinin 23 üncü maddesinin ikinci fıkrasında yer alan “mezun olup,” ibaresinden sonra gelmek üzere “bu yükseköğretim mezuniyet tarihinden itibaren sosyal güvenlik kurumlarına prim ödenmek suretiyle geçirilen” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 25 inci maddesi başlığı ile beraber aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "25",
+      "action": "replace",
+      "place": "başlığı ile beraber aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Başvuru ve başvuruların incelenmesi\nMADDE 25- (1) Sınava girmek isteyenler, son başvuru tarihi mesai bitimine kadar duyuruda belirtilen yöntemle ve istenilecek belgelerle başvurularını yaparlar.\n(2) Başvurular, İnsan Kaynakları Dairesi Başkanlığınca sınava girebilmek için gerekli şartların mevcut olup olmadığı açısından incelenir. Şartları uygun olmayanlar sınava alınmazlar.",
+      "quote": "Aynı Yönetmeliğin 25 inci maddesi başlığı ile beraber aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 30 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 30- (1) Ataması yapılacaklardan aşağıdaki belgeler istenir:\na) T.C. kimlik numarası yazılı beyanı.\nb) Adli sicil kaydını gösterir e-Devletten alınan kare kodlu belge.\nc) Öğrenim belgesinin aslı ya da e-Devletten alınan kare kodlu mezun belgesi.\nç) Görevini yapmasına engel herhangi bir sağlık sorunu olmadığına dair yazılı beyanı.\nd) e-Devletten alınan kare kodlu askerlik durum belgesi.\ne) Başka kurum veya kuruluşlarda çalışmış olanlardan hizmet belgesi.\nf) Pozisyonun özelliklerine uygun olarak Bankaca istenilen diğer belgeler.",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 32 nci maddesinin birinci fıkrasında yer alan “görüp görmediğini” ibaresi “görmüyor ise” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "32",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "görüp görmediğini",
+      "new": "görmüyor ise",
+      "quote": "Aynı Yönetmeliğin 32 nci maddesinin birinci fıkrasında yer alan “görüp görmediğini” ibaresi “görmüyor ise” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 39 uncu maddesinin üçüncü fıkrasında yer alan “6 yılı geçmemek üzere” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "39",
+      "action": "repeal_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "6 yılı geçmemek üzere",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 39 uncu maddesinin üçüncü fıkrasında yer alan “6 yılı geçmemek üzere” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 40 ıncı maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "40",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Çalıştığı birim ya da bölgede çalışma ahengini bozucu ya da verimliliği düşürücü tutum ve davranışları somut bilgi ve belgeye dayalı olarak tespit edilen personel, birim amirince yazılı olarak uyarılmasına rağmen aynı tutum ve davranışlarını tekrarlaması halinde, birim amiri söz konusu personelin başka bir birim veya bölgeye naklini talep edebilir. Gerekli inceleme ve değerlendirme sonucunda uygun görülürse söz konusu personel başka bir bölge veya birime atanabilir.",
+      "quote": "Aynı Yönetmeliğin 40 ıncı maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 41 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "41",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Yer değiştirme suretiyle yeni bir göreve atananlar, görev yeri aynı il sınırları içinde ise atama onayının tebliğini izleyen iş günü, başka il sınırları içinde ise tebliğ tarihinden itibaren en geç beş iş günü sonunda yeni görevlerine başlamak zorundadır.",
+      "quote": "Aynı Yönetmeliğin 41 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 50 nci maddesinin birinci fıkrasında yer alan “görev istek formu ve” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "50",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "görev istek formu ve",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 50 nci maddesinin birinci fıkrasında yer alan “görev istek formu ve” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 61 inci maddesinin birinci fıkrasında yer alan “Genel Müdür” ibaresi “izin vermeye yetkili amir” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "61",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Genel Müdür",
+      "new": "izin vermeye yetkili amir",
+      "quote": "Aynı Yönetmeliğin 61 inci maddesinin birinci fıkrasında yer alan “Genel Müdür” ibaresi “izin vermeye yetkili amir” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 62 nci maddesi aşağıdaki şekilde yeniden düzenlenmiştir.",
+    "changes": [
+     {
+      "article": "62",
+      "action": "replace",
+      "place": "aşağıdaki şekilde yeniden düzenlenmiştir",
+      "old": "",
+      "new": "MADDE 62- (1) Personele; en az yüzde 70 oranında engelli ya da süreğen hastalığı olan çocuğunun (çocuğun evli olması durumunda eşinin de en az yüzde 70 oranında engelli olması kaydıyla) hastalanması hâlinde hastalık raporuna dayalı olarak ana veya babadan sadece biri tarafından kullanılması kaydıyla bir yıl içinde toptan veya bölümler hâlinde on güne kadar mazeret izni verilir.\n(2) Doğum sonrası analık izni süresi sonunda kadın personel, isteği hâlinde çocuğun hayatta olması kaydıyla analık izni bitiminde başlamak üzere ayrıca süt izni verilmeksizin birinci doğumda iki ay, ikinci doğumda dört ay, sonraki doğumlarda ise altı ay süreyle günlük çalışma süresinin yarısı kadar çalışabilir. Çoğul doğumlarda bu sürelere birer ay ilave edilir. Çocuğun engelli doğması veya doğumdan sonraki on iki ay içinde çocuğun engellilik durumunun tespiti hâllerinde bu süreler on iki ay olarak uygulanır. Üç yaşını doldurmamış bir çocuğu eşiyle birlikte veya münferit olarak evlat edinen personel ile Banka çalışanı olmayan eşin münferit olarak evlat edinmesi hâlinde personel olan eşleri de istekleri üzerine 65 inci maddenin birinci fıkrası uyarınca verilen sekiz haftalık iznin bitiminden itibaren bu haktan aynı esaslar çerçevesinde yararlanır. Personelin çalışacağı süreler Genel Müdür tarafından belirlenir.\n(3) Personele, geçerli özrünün varlığı halinde izin vermeye yetkili amir tarafından mazeret izni verilebilir. Bu izin hiçbir şekilde bir yıl içinde on günü geçemez.\n(4) Mazeret izinleri sırasında personelin ücret ve özlük hakları korunur.\n(5) Bu maddede düzenlenen izin haklarının kullanımına ilişkin usul ve esasları düzenlemeye Yönetim Kurulu yetkilidir.",
+      "quote": "Aynı Yönetmeliğin 62 nci maddesi aşağıdaki şekilde yeniden düzenlenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe 62 nci maddesinden sonra gelmek üzere aşağıdaki madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "62/a",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Doğum sonrası yarım zamanlı çalışma\nMADDE 62/A- (1) Doğum yapan personel doğum sonrası analık izninin veya 62 nci maddenin ikinci fıkrası uyarınca kullanılan iznin, eşi doğum yapan personel ise sosyal izninin bitiminden, ilgili mevzuatı uyarınca çocuğun mecburi ilköğretim çağının başladığı tarihi takip eden ay başına kadar olan dönemde, ayrıca süt izni verilmeksizin haftalık çalışma saatlerinin normal çalışma süresinin yarısı olarak düzenlenmesini talep edebilirler. Bu kapsamda yarım zamanlı çalışmaya başlayan personel, aynı çocuk için bir daha bu haktan yararlanmamak kaydıyla başvuru tarihini izleyen ay başından geçerli olmak üzere normal zamanlı çalışmaya dönebilir. Bu fıkra hükmünden yararlanan personele, yarım zamanlı çalışmaya başladığı tarihi izleyen ay başından itibaren, mali haklar ile sosyal yardımlarına ilişkin her bir ödeme unsurunun yarısı esas alınarak ödeme yapılır. Bunların fiili çalışmaya bağlı ödemeleri hakkında ise ilgili mevzuat hükümleri uygulanmaya devam olunur. 8/6/1949 tarihli ve 5434 sayılı Türkiye Cumhuriyeti Emekli Sandığı Kanunu ile ilgi devamı sağlanan personel için derece yükselmesi ile kademe ilerlemesi için aranan süreler açısından bu şekilde çalışılan dönemdeki hizmet süreleri yarım olarak dikkate alınır. Bu kapsamdaki personelin çalışma saatleri Genel Müdür tarafından belirlenir. Bir çocuğu eşiyle birlikte veya münferit olarak evlat edinen personel ile Banka personeli olmayan eşin münferit olarak evlat edinmesi hâlinde personel olan eşleri de istekleri üzerine çocuğun fiilen teslim edildiği tarihten veya 65 inci maddenin birinci fıkrası uyarınca sekiz haftalık izin verilmesi ya da 62 nci maddenin ikinci fıkrası uyarınca izin kullanılması hâlinde bu izinlerin bitiminden itibaren bu fıkra hükümlerinden yararlanır.\n(2) Yarım zamanlı çalışma hakkının kullanımına ilişkin usul ve esaslar ile bu haktan yararlanamayacak personeli belirlemeye Yönetim Kurulu yetkilidir.",
+      "quote": "Aynı Yönetmeliğe 62 nci maddesinden sonra gelmek üzere aşağıdaki madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 65 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "65",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Doğum yapacak personele doğum yapmasından önce sekiz hafta ve doğum yaptığı tarihten itibaren on altı hafta olmak üzere toplam yirmi dört hafta süre ile ücretli doğum izni verilir. Çoğul gebelik halinde, doğumdan önceki sekiz haftalık süreye iki hafta süre eklenir. Ancak sağlık durumu uygun olduğu takdirde, tabibin onayı ile personel isterse doğumdan önceki iki haftaya kadar çalışabilir. Bu durumda, personelin çalıştığı süreler, doğum sonrası doğum izni süresine eklenir. Doğumun erken gerçekleşmesi sebebiyle, doğum öncesi sekiz haftalık doğum izninin kullanılamayan bölümü de doğum sonrası doğum izni süresine ilave edilir. Doğumda veya doğum sonrasında doğum izni kullanılırken annenin ölümü hâlinde, isteği üzerine Banka personeli olan babaya anne için öngörülen süre kadar izin verilir. Doğum izni sebebiyle Sosyal Güvenlik Kurumunca ödenen geçici iş göremezlik ödeneği ilgilinin ücretinden düşülür. Üç yaşını doldurmamış bir çocuğu eşiyle birlikte veya münferit olarak evlat edinen personel ile Banka personeli olmayan eşin münferit olarak evlat edinmesi hâlinde personel olan eşlerine, çocuğun teslim edildiği tarihten itibaren sekiz hafta süre ile izin verilir. Bu izin evlatlık kararı verilmeden önce çocuğun fiilen teslim edildiği durumlarda da uygulanır.",
+      "quote": "Aynı Yönetmeliğin 65 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "65",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(3) Bir veya daha fazla çocuğa eşiyle birlikte veya münferit olarak koruyucu aile olan personele çocuğun koruyucu aile yanına teslim edildiği tarihten sonra isteği üzerine on gün izin verilir.",
+      "quote": "Aynı Yönetmeliğin 65 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 66 ncı maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "66",
+      "action": "replace",
+      "place": "birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "c) Kendi imkânları ile veya mecburi hizmet karşılığı olmamak kaydıyla özel burs sağlayarak yurt dışında mesleki öğrenim yapacaklara iki yıla kadar ücretsiz izin verilebilir.",
+      "quote": "Aynı Yönetmeliğin 66 ncı maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 73 üncü maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "73",
+      "action": "replace",
+      "place": "birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Uyarma ve kınama cezaları disiplin amirleri tarafından verilir.\n(2) Ücretten kesme ve yıllık ücret artışından yararlandırılmama cezaları, Disiplin Kurulunun kararı alındıktan sonra, atamaya yetkili makam tarafından verilir.",
+      "quote": "Aynı Yönetmeliğin 73 üncü maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 74 üncü maddesinin ikinci fıkrasının (a) ve (b) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "74",
+      "action": "replace",
+      "place": "ikinci fıkrasının (a) ve (b) bentleri aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) Disiplin Kurulu; bir Genel Müdür Yardımcısının veya Grup Başkanının başkanlığında, Teftiş Kurulu Başkanlığında görevli bir Başmüfettiş veya Müfettiş, Genel Müdür tarafından belirlenen Hukuk Müşaviri, İnsan Kaynakları Dairesi Başkanlığında görevli bir müdür ve diğer daire başkanlıklarında görevli bir müdürden oluşur.\nb) Yüksek Disiplin Kurulu; Genel Müdürün başkanlığında, bir Genel Müdür Yardımcısı veya Grup Başkanı, Teftiş Kurulu Başkanı, Hukuk İşleri Dairesi Başkanı ve İnsan Kaynakları Dairesi Başkanından oluşur.",
+      "quote": "Aynı Yönetmeliğin 74 üncü maddesinin ikinci fıkrasının (a) ve (b) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 77 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "77",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Kurullarda raportörlük görevi İnsan Kaynakları Dairesi Başkanlığı tarafından yürütülür.",
+      "quote": "Aynı Yönetmeliğin 77 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 89 uncu maddesinin birinci fıkrasının ilk cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "89",
+      "action": "replace",
+      "place": "birinci fıkrasının ilk cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Disiplin amirleri tarafından verilen uyarma ve kınama cezalarına karşı Disiplin Kuruluna, ücretten kesme ve yıllık ücret artışından yararlandırılmama cezalarına karşı Yüksek Disiplin Kuruluna itiraz edilebilir.",
+      "quote": "Aynı Yönetmeliğin 89 uncu maddesinin birinci fıkrasının ilk cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 91 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü ve dördüncü fıkraları yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "91",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(2) Personele verilen uyarma ve kınama cezaları uygulandığı tarihten itibaren beş yıl, ücretten kesme ve yıllık ücret artışından yararlandırılmama cezaları ise uygulandığı tarihten itibaren on yıl sonra başka bir işleme gerek kalmaksızın özlük dosyasından çıkartılır.",
+      "quote": "Aynı Yönetmeliğin 91 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü ve dördüncü fıkraları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "91",
+      "action": "repeal",
+      "place": "üçüncü ve dördüncü fıkraları yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 91 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü ve dördüncü fıkraları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 105 inci maddesinin birinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "105",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Bu fıkra hükmü, 3 sayılı Üst Kademe Kamu Yöneticilerinin Atanmalarına İlişkin Usûl ve Esaslar ile Kamu Kurum ve Kuruluşlarında Atama Usûlleri Hakkında Cumhurbaşkanlığı Kararnamesi kapsamında ataması yapılanlar hakkında uygulanmaz.",
+      "quote": "Aynı Yönetmeliğin 105 inci maddesinin birinci fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 106 ncı maddesinin birinci fıkrasında yer alan “(b),” ibaresi yürürlükten kaldırılmış, aynı maddenin ikinci fıkrasında yer alan “(a)” ibaresinden sonra gelmek üzere “, (b)” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "106",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "(b),",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 106 ncı maddesinin birinci fıkrasında yer alan “(b),” ibaresi yürürlükten kaldırılmış, aynı maddenin ikinci fıkrasında yer alan “(a)” ibaresinden sonra gelmek üzere “, (b)” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "106",
+      "action": "add_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "(a)",
+      "new": ", (b)",
+      "quote": "Aynı Yönetmeliğin 106 ncı maddesinin birinci fıkrasında yer alan “(b),” ibaresi yürürlükten kaldırılmış, aynı maddenin ikinci fıkrasında yer alan “(a)” ibaresinden sonra gelmek üzere “, (b)” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 1 inci ve geçici 2 nci maddeleri yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci ve geçici 2 nci maddeleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "waiting"
+     },
+     {
+      "article": "geçici 2",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci ve geçici 2 nci maddeleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin EK-1 ve EK-2’si ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-11-10",
+  "file": "20261110-4.htm",
+  "issue": "33426",
+  "regulation": "TÜRKİYE SAĞLIK ENSTİTÜLERİ BAŞKANLIĞI BÜNYESİNDE OLUŞTURULACAK BİLİM KURULLARI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261110-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21287&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "18/12/2015 tarihli ve 29566 sayılı Resmî Gazete’de yayımlanan Türkiye Sağlık Enstitüleri Başkanlığı Bünyesinde Oluşturulacak Bilim Kurulları Hakkında Yönetmeliğin 1 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 1- (1) Bu Yönetmeliğin amacı, Türkiye Sağlık Enstitüleri Başkanlığı bünyesindeki enstitülerde oluşturulacak bilim kurullarında görev alacak kişilerin niteliklerine, görevlendirilme usullerine ve sürelerine ilişkin usul ve esasların belirlenmesidir.",
+      "quote": "18/12/2015 tarihli ve 29566 sayılı Resmî Gazete’de yayımlanan Türkiye Sağlık Enstitüleri Başkanlığı Bünyesinde Oluşturulacak Bilim Kurulları Hakkında Yönetmeliğin 1 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "repeal",
+      "place": "birinci fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci ve yedinci fıkraları yürürlükten kaldırılmış ve aynı maddenin üçüncü, dördüncü, beşinci ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "repeal",
+      "place": "birinci ve yedinci fıkraları yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci ve yedinci fıkraları yürürlükten kaldırılmış ve aynı maddenin üçüncü, dördüncü, beşinci ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "üçüncü, dördüncü, beşinci ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Bir toplantıya bağlı olarak, kurul üyelerince mahallinde yapılan incelemeler, birim faaliyet sayılmaz ve kurul üyelerine herhangi bir ödeme yapılmaz.\n(4) Kurul üyelerinin yol ve konaklama giderleri, 10/2/1954 tarihli ve 6245 sayılı Harcırah Kanunu kapsamında Başkanlıkça karşılanır.\n(5) Kurul toplantılarına fiilen katılan asıl ve yedek üyeler dışında kalanlar ile kurulların sekretarya hizmetlerini yürüten personele ödeme yapılmaz.\n(6) Başkanlık personelinden, kurullarda görev alanlara yapılacak ödemelerde, bu personel için mali ve sosyal hakların düzenlendiği ilgili mevzuatında belirtilen üst sınırlar geçilemez.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci ve yedinci fıkraları yürürlükten kaldırılmış ve aynı maddenin üçüncü, dördüncü, beşinci ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-10"
+   }
+  ]
+ }
+]

@@ -1,0 +1,203 @@
+[
+ {
+  "day": "2026-07-21",
+  "file": "20260721-1.htm",
+  "issue": "33316",
+  "regulation": "İŞYERLERİNDE İŞİN DURDURULMASINA DAİR YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260721-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=17253&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmeliğin; a) 2 nci maddesiyle değiştirilen Ek-1’in birinci maddesinin (c) bendi 30/6/2027 tarihinde, b) Diğer hükümleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "30/3/2013 tarihli ve 28603 sayılı Resmî Gazete’de yayımlanan İşyerlerinde İşin Durdurulmasına Dair Yönetmeliğin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "j) Ana havalandırma fanı: Yeraltı maden işyerlerinde havalandırmayı sağlamak amacı ile kullanılan ana vantilatörü ya da ana aspiratörü,\nk) Tali havalandırma fanı: Ana havalandırma akışı ile bağlantısı bulunan hazırlık ve kurtarma çalışmalarının yapıldığı yerlerde kullanılan fanı,\nl) Yedek güç sistemi: Ana elektrik şebekesinden ve diğer dış besleme hatlarından bağımsız olarak çalışan, ana enerjinin kesilmesi halinde bağlı bulunduğu sistemleri besleyebilecek kapasitede tasarlanmış jeneratör veya jeneratör benzeri güç sistemlerini,\nm) Yedek havalandırma fanı: Ana havalandırma fanının devre dışı kalması durumunda kullanılan vantilatörü ya da aspiratörü,",
+      "quote": "30/3/2013 tarihli ve 28603 sayılı Resmî Gazete’de yayımlanan İşyerlerinde İşin Durdurulmasına Dair Yönetmeliğin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-21"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin Ek-1’inin 1 inci maddesinin (a) ve (c) bentleri aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace",
+      "place": "(a) ve (c) bentleri aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "a) Yeraltı kömür madenlerinde ana havalandırma fanının durması halinde, havalandırmanın sürekliliğini sağlayacak şekilde derhal çalışacak yedek havalandırma fanının bulunmaması.",
+      "quote": "Aynı Yönetmeliğin Ek-1’inin 1 inci maddesinin (a) ve (c) bentleri aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "annex",
+      "action": "add",
+      "place": "aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "c) Yeraltı kömür madenlerinde ana havalandırma fanının ve yedek havalandırma fanının, enerjinin herhangi bir nedenle kesilmesi halinde derhal ve otomatik olarak devreye girecek şekilde yedek güç sistemine bağlı durumda olmaması.",
+      "quote": "Aynı Yönetmeliğin Ek-1’inin 1 inci maddesinin (a) ve (c) bentleri aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-06-30"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-21",
+  "file": "20260721-2.htm",
+  "issue": "33316",
+  "regulation": "MADEN İŞYERLERİNDE İŞ SAĞLIĞI VE GÜVENLİĞİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260721-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18858&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "19/9/2013 tarihli ve 28770 sayılı Resmî Gazete’de yayımlanan Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "t) Ana havalandırma fanı: Yeraltı maden işyerlerinde havalandırmayı sağlamak amacı ile kullanılan ana vantilatör ya da ana aspiratörü,\nu) Tali havalandırma fanı: Ana havalandırma akışı ile bağlantısı bulunan hazırlık ve kurtarma çalışmalarının yapıldığı yerlerde kullanılan fanı,\nü) Yedek güç sistemi: Ana elektrik şebekesinden ve diğer dış besleme hatlarından bağımsız olarak çalışan, ana enerjinin kesilmesi halinde bağlı bulunduğu sistemleri besleyebilecek kapasitede tasarlanmış jeneratör veya jeneratör benzeri güç sistemlerini,\nv) Yedek havalandırma fanı: Ana havalandırma fanının devre dışı kalması durumunda kullanılan vantilatörü ya da aspiratörü,",
+      "quote": "19/9/2013 tarihli ve 28770 sayılı Resmî Gazete’de yayımlanan Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-21"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin Ek-3’ünün 8.8 inci bendinin birinci cümlesi aşağıdaki şekilde değiştirilmiş, 8.11 inci bendinde yer alan “hazırlanan” ibaresi yürürlükten kaldırılmış ve aynı bende aşağıdaki alt bent eklenmiş, 10.7 nci ve 10.13 üncü bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace",
+      "place": "aynı yönetmeliğin ek-3’ünün 8 inci bendinin birinci cümlesi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Ana havalandırma fanı ana enerji sistemi dışında yedek güç sistemine de bağlı durumda olur.",
+      "quote": "Aynı Yönetmeliğin Ek-3’ünün 8.8 inci bendinin birinci cümlesi aşağıdaki şekilde değiştirilmiş, 8.11 inci bendinde yer alan “hazırlanan” ibaresi yürürlükten kaldırılmış ve aynı bende aşağıdaki alt bent eklenmiş, 10.7 nci ve 10.13 üncü bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-21"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-21",
+  "file": "20260721-3.htm",
+  "issue": "33316",
+  "regulation": "HAYVANSAL GIDALAR İÇİN ÖZEL HİJYEN KURALLARI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260721-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15664&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "27/12/2011 tarihli ve 28155 sayılı Resmî Gazete'de yayımlanan Hayvansal Gıdalar İçin Özel Hijyen Kuralları Yönetmeliğinin 12 nci maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "h) Kesimhaneler, kesimi yapılan hayvanların dijital olarak takibinin yapılabilmesi için gerekli alt yapıya sahip olur ve bu konuda Bakanlıkça belirlenen usul ve esaslar dikkate alınır.\nı) Kesimhanelerde; canlı hayvanlar, karkaslar, yan ürünler ile personel hareketlerinin izlenmesine yönelik olarak hayvan bekleme ve kesim yeri ile muamelenin yapıldığı alanda geniş açıdan görüntü alma özelliğine sahip, çözünürlüğü yüksek ve en az bir ay süreyle kayıt yapabilen görüntüleme sistemleri kurulur ve bu sistemler il/ilçe tarım ve orman müdürlüğünün erişimine açık olur.\ni) Kesimhanelerde, sabitleme yöntemi olarak sadece hayvanların ayaklarının mekanik olarak kelepçelenmesi yöntemi kullanılamaz ve hayvanlar bilinçli haldeyken ayaklarından asılamaz veya kaldırılamaz. Kesimhaneler; sabitleme esnasında hayvana aşırı basınç uygulamayan, zemini kaygan olmayan, sessiz çalışan ve ani hareket etmeyen, hayvanlara zarar verebilecek keskin kenarları olmayan, uygun konumlandırılmış sabitleme ve kesimin yapılabildiği ekipmana sahip olur.",
+      "quote": "27/12/2011 tarihli ve 28155 sayılı Resmî Gazete'de yayımlanan Hayvansal Gıdalar İçin Özel Hijyen Kuralları Yönetmeliğinin 12 nci maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "19",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "g) Kesimhanelerde; canlı hayvanlar, karkaslar, yan ürünler ile personel hareketlerinin izlenmesine yönelik olarak hayvan bekleme, canlı hayvan askılama, kesimhane, iç organ çıkarma ile soğutma, parçalama ve paketleme alanı dâhil muamelenin yapıldığı tüm alanlarda geniş açıdan görüntü alma özelliğine sahip, çözünürlüğü yüksek ve en az bir ay süreyle kayıt yapabilen görüntüleme sistemleri kurulur ve bu sistemler il/ilçe tarım ve orman müdürlüğünün erişimine açık olur.\nğ) Kesilen kanatlı hayvan sayısının takibinin yapılacağı bir sistem kurulur.",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-21",
+  "file": "20260721-5.htm",
+  "issue": "33316",
+  "regulation": "TÜRKİYE BİYOTEKNOLOJİ ENSTİTÜSÜNÜN YAPILANMASI VE FAALİYETLERİNİN YÜRÜTÜLMESİNE DAİR YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260721-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24124&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "1/12/2017 tarihli ve 30257 sayılı Resmî Gazete’de yayımlanan Türkiye Biyoteknoloji Enstitüsünün Yapılanması ve Faaliyetlerinin Yürütülmesine Dair Yönetmeliğin 7 nci maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) Bilim Kurulları, Enstitü Başkanı ve en fazla 10, en az 6 üyeden oluşur. Genom ve Biyoenformatik Bilim Kurulu Enstitü Başkanı ve en fazla 40, en az 6 üyeden; Tıbbi Cihaz ve Tanı Kiti Bilim Kurulu Enstitü Başkanı ve en fazla 14, en az 6 üyeden oluşur. Enstitü Başkanı Bilim Kurullarının da başkanlığını yürütür. Enstitü Başkanının olmadığı durumlarda, Kurullara Enstitü Başkanının görevlendireceği bir üye başkanlık yapar.",
+      "quote": "1/12/2017 tarihli ve 30257 sayılı Resmî Gazete’de yayımlanan Türkiye Biyoteknoloji Enstitüsünün Yapılanması ve Faaliyetlerinin Yürütülmesine Dair Yönetmeliğin 7 nci maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-21"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-21",
+  "file": "20260721-6.htm",
+  "issue": "33316",
+  "regulation": "TÜRKİYE SAĞLIK POLİTİKALARI ENSTİTÜSÜNÜN YAPILANMASI VE FAALİYETLERİNİN YÜRÜTÜLMESİNE DAİR YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260721-6.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24491&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "29/3/2018 tarihli ve 30375 sayılı Resmî Gazete’de yayımlanan Türkiye Sağlık Politikaları Enstitüsünün Yapılanması ve Faaliyetlerinin Yürütülmesine Dair Yönetmeliğin 8 inci maddesinin üçüncü fıkrasında yer alan “on” ibaresi “on yedi” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "on",
+      "new": "on yedi",
+      "quote": "29/3/2018 tarihli ve 30375 sayılı Resmî Gazete’de yayımlanan Türkiye Sağlık Politikaları Enstitüsünün Yapılanması ve Faaliyetlerinin Yürütülmesine Dair Yönetmeliğin 8 inci maddesinin üçüncü fıkrasında yer alan “on” ibaresi “on yedi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-21"
+   }
+  ]
+ }
+]

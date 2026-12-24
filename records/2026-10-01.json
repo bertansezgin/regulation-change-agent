@@ -1,0 +1,75 @@
+[
+ {
+  "day": "2026-10-01",
+  "file": "20261001-1.htm",
+  "issue": "33387",
+  "regulation": "JANDARMA GENEL KOMUTANLIĞI VARDİYA YATAKHANELERİ, GAZİNOLAR, SOSYAL TESİSLER VE EĞİTİM MERKEZLERİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38828&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "6/8/2021 tarihli ve 31560 sayılı Resmî Gazete’de yayımlanan Jandarma Genel Komutanlığı Vardiya Yatakhaneleri, Gazinolar, Sosyal Tesisler ve Eğitim Merkezleri Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (cc) bendinde yer alan “%10’unu” ibaresi “%15’ini” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (cc) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "%10’unu",
+      "new": "%15’ini",
+      "quote": "6/8/2021 tarihli ve 31560 sayılı Resmî Gazete’de yayımlanan Jandarma Genel Komutanlığı Vardiya Yatakhaneleri, Gazinolar, Sosyal Tesisler ve Eğitim Merkezleri Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (cc) bendinde yer alan “%10’unu” ibaresi “%15’ini” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-01"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-01",
+  "file": "20261001-1-1.htm",
+  "issue": "33387",
+  "regulation": "TAŞINMAZ TİCARETİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261001-1-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24645&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "5/6/2018 tarihli ve 30442 sayılı Resmî Gazete’de yayımlanan Taşınmaz Ticareti Hakkında Yönetmeliğin ek 1 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "ek 1",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Güvenli ödeme sisteminin kurulması, etkin şekilde işletilmesi ve geliştirilmesi ile istatistiki veri ve raporlar üretilmesi amacıyla Bakanlıkça bir entegratör yetkilendirilir. Ödeme sistemi, Bakanlık ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığının ilgili birimleri ile entegratör arasında imzalanan protokole göre kurulur ve işletilir. Ödeme sistemine dahil edilmeyecek taşınmaz satışları, pilot uygulama gereksinimi, bu uygulamanın kapsam ve esasları, ödeme sistemi kullanım bedeli, bu bedelin paylaşım usulü ve dördüncü fıkrada belirtilen komisyonun kuruluş ve faaliyetleri ile hak ve yükümlülükleri bu protokolle belirlenir.",
+      "quote": "5/6/2018 tarihli ve 30442 sayılı Resmî Gazete’de yayımlanan Taşınmaz Ticareti Hakkında Yönetmeliğin ek 1 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 1 inci maddesinin onuncu fıkrasında yer alan “1/7/2026” ibaresi “1/12/2026” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "replace_phrase",
+      "place": "onuncu fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "1/7/2026",
+      "new": "1/12/2026",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin onuncu fıkrasında yer alan “1/7/2026” ibaresi “1/12/2026” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-01"
+   }
+  ]
+ }
+]

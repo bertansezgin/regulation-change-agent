@@ -1,0 +1,152 @@
+[
+ {
+  "day": "2026-09-04",
+  "file": "20260904-1.htm",
+  "issue": "33360",
+  "regulation": "ÖDEME HİZMETLERİ VE ELEKTRONİK PARA İHRACI İLE ÖDEME HİZMETİ SAĞLAYICILARI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260904-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39080&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "1/12/2021 tarihli ve 31676 sayılı Resmî Gazete’de yayımlanan Ödeme Hizmetleri ve Elektronik Para İhracı ile Ödeme Hizmeti Sağlayıcıları Hakkında Yönetmeliğin 41 inci maddesinin dördüncü fıkrasının ikinci cümlesinde yer alan “Uzaktan iletişim aracı ile müşterinin” ibaresinden sonra gelmek üzere “biyometrik yöntemlerle veya elektronik kimlik doğrulama kabiliyetini haiz kimlik belgeleriyle” ibareleri eklenmiştir.",
+    "changes": [
+     {
+      "article": "41",
+      "action": "add_phrase",
+      "place": "dördüncü fıkrasının ikinci cümlesinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibareleri eklenmiştir",
+      "old": "Uzaktan iletişim aracı ile müşterinin",
+      "new": "biyometrik yöntemlerle veya elektronik kimlik doğrulama kabiliyetini haiz kimlik belgeleriyle",
+      "quote": "1/12/2021 tarihli ve 31676 sayılı Resmî Gazete’de yayımlanan Ödeme Hizmetleri ve Elektronik Para İhracı ile Ödeme Hizmeti Sağlayıcıları Hakkında Yönetmeliğin 41 inci maddesinin dördüncü fıkrasının ikinci cümlesinde yer alan “Uzaktan iletişim aracı ile müşterinin” ibaresinden sonra gelmek üzere “biyometrik yöntemlerle veya elektronik kimlik doğrulama kabiliyetini haiz kimlik belgeleriyle” ibareleri eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-04"
+   }
+  ]
+ },
+ {
+  "day": "2026-09-04",
+  "file": "20260904-2.htm",
+  "issue": "33360",
+  "regulation": "ÖDEME VE ELEKTRONİK PARA KURULUŞLARININ BİLGİ SİSTEMLERİ İLE ÖDEME HİZMETİ SAĞLAYICILARININ ÖDEME HİZMETLERİ ALANINDAKİ VERİ PAYLAŞIM SERVİSLERİNE İLİŞKİN TEBLİĞ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260904-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39081&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "1/12/2021 tarihli ve 31676 sayılı Resmî Gazete’de yayımlanan Ödeme ve Elektronik Para Kuruluşlarının Bilgi Sistemleri ile Ödeme Hizmeti Sağlayıcılarının Ödeme Hizmetleri Alanındaki Veri Paylaşım Servislerine İlişkin Tebliğin 3 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "bbbb) Kimlik belgesi: 3/12/2019 tarihli ve 30967 sayılı Resmî Gazete’de yayımlanan Türkiye Cumhuriyeti Kimlik Kartı Yönetmeliğinde tanımlanan kimlik kartını,",
+      "quote": "1/12/2021 tarihli ve 31676 sayılı Resmî Gazete’de yayımlanan Ödeme ve Elektronik Para Kuruluşlarının Bilgi Sistemleri ile Ödeme Hizmeti Sağlayıcılarının Ödeme Hizmetleri Alanındaki Veri Paylaşım Servislerine İlişkin Tebliğin 3 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 10 uncu maddesinin sekizinci fıkrasında yer alan “T.C. Kimlik Kartının” ibaresi “kimlik belgesinin” şeklinde değiştirilmiş ve on altıncı fıkrasında yer alan “resmi” ibareleri yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "sekizinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "T.C. Kimlik Kartının",
+      "new": "kimlik belgesinin",
+      "quote": "Aynı Tebliğin 10 uncu maddesinin sekizinci fıkrasında yer alan “T.C. Kimlik Kartının” ibaresi “kimlik belgesinin” şeklinde değiştirilmiş ve on altıncı fıkrasında yer alan “resmi” ibareleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "repeal_phrase",
+      "place": "ve on altıncı fıkrasında yer alan “…” ibareleri yürürlükten kaldırılmıştır",
+      "old": "resmi",
+      "new": "",
+      "quote": "Aynı Tebliğin 10 uncu maddesinin sekizinci fıkrasında yer alan “T.C. Kimlik Kartının” ibaresi “kimlik belgesinin” şeklinde değiştirilmiş ve on altıncı fıkrasında yer alan “resmi” ibareleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-04"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 22 nci maddesinin birinci fıkrasında yer alan “ve kimliği tespit edilecek kişinin” ibaresinden sonra gelmek üzere “biyometrik verilerinin” ibaresi eklenmiş, birinci fıkrasının (a), (b) ve (c) bentleri ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiş, yedinci fıkrasında yer alan “belgeler, bu belgelerin” ibaresi “kimlik belgesi, kimlik belgesinin” şeklinde değiştirilmiş, dokuzuncu fıkrasının (c) ve (ç) bentlerinde yer alan “belgenin” ibareleri “kimlik belgesinin” şeklinde değiştirilmiş, on dördüncü fıkrasında yer alan “30/4/2021 tarihli ve 31470 sayılı Resmî Gazete’de yayımlanan” ibaresi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "ve kimliği tespit edilecek kişinin",
+      "new": "biyometrik verilerinin",
+      "quote": "Aynı Tebliğin 22 nci maddesinin birinci fıkrasında yer alan “ve kimliği tespit edilecek kişinin” ibaresinden sonra gelmek üzere “biyometrik verilerinin” ibaresi eklenmiş, birinci fıkrasının (a), (b) ve (c) bentleri ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiş, yedinci fıkrasında yer alan “belgeler, bu belgelerin” ibaresi “kimlik belgesi, kimlik belgesinin” şeklinde değiştirilmiş, dokuzuncu fıkrasının (c) ve (ç) bentlerinde yer alan “belgenin” ibareleri “kimlik belgesinin” şeklinde değiştirilmiş, on dördüncü fıkrasında yer alan “30/4/2021 tarihli ve 31470 sayılı Resmî Gazete’de yayımlanan” ibaresi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "birinci fıkrasının (a), (b) ve (c) bentleri ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "a) Kimlik tespitinin yapılabilmesi için kimliği tespit edilecek kişiden alınması gerekli bilgilerin ve kimlik belgesinin temin edilmesi.\nb) Uzaktan kimlik tespiti için temin edilen kimlik belgesinin ve kimlik belgesinde bulunan veri ve bilgilerin doğruluğunun esas olarak yakın alan iletişimi kullanılarak kontrol edilmesi, beyaz ışık altında görsel olarak ayırt edilebilen güvenlik ögeleri, fotoğraf ve imza başta olmak üzere kimlik belgesinin ve kimlik belgesinde bulunan veri ve bilgilerin orijinallik, bütünlük, yıpranma ile tahrif edilme durumlarına ilişkin testlerinin yapılması ve kimlik belgesinin ön ve arka yüzünün görsel ögeler yönünden kontrolü sürecinin kesintisiz bir şekilde kayıt altına alınması.\nc) (b) bendi uyarınca yakın alan iletişimi kullanılarak doğrulamanın herhangi bir nedenle yapılamaması halinde, kimlik belgesinin ve kimlik belgesinde bulunan veri ve bilgilerin doğruluğunun optik karakter tanıma, kart okuyucu veya MASAK’ın görüşü alınarak Banka tarafından belirlenen diğer yöntemlerden en az birisi kullanılarak kontrol edilmesi, beyaz ışık altında görsel olarak ayırt edilebilen ve en az 30/4/2021 tarihli ve 31470 sayılı Resmî Gazete’de yayımlanan Mali Suçları Araştırma Kurulu Genel Tebliği (Sıra No: 19)’nde uygun görülen tür ve sayıdaki güvenlik unsurlarının, kimlik belgesinin ve kimlik belgesinde bulunan veri ve bilgilerin orijinallik, bütünlük, yıpranma ile tahrif edilme durumlarına ilişkin testlerin yapılması ve kimlik belgesinin ön ve arka yüzünün görsel ögeler yönünden kontrolü sürecinin kesintisiz bir şekilde kayıt altına alınması.",
+      "quote": "Aynı Tebliğin 22 nci maddesinin birinci fıkrasında yer alan “ve kimliği tespit edilecek kişinin” ibaresinden sonra gelmek üzere “biyometrik verilerinin” ibaresi eklenmiş, birinci fıkrasının (a), (b) ve (c) bentleri ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiş, yedinci fıkrasında yer alan “belgeler, bu belgelerin” ibaresi “kimlik belgesi, kimlik belgesinin” şeklinde değiştirilmiş, dokuzuncu fıkrasının (c) ve (ç) bentlerinde yer alan “belgenin” ibareleri “kimlik belgesinin” şeklinde değiştirilmiş, on dördüncü fıkrasında yer alan “30/4/2021 tarihli ve 31470 sayılı Resmî Gazete’de yayımlanan” ibaresi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "yedinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "belgeler, bu belgelerin",
+      "new": "kimlik belgesi, kimlik belgesinin",
+      "quote": "Aynı Tebliğin 22 nci maddesinin birinci fıkrasında yer alan “ve kimliği tespit edilecek kişinin” ibaresinden sonra gelmek üzere “biyometrik verilerinin” ibaresi eklenmiş, birinci fıkrasının (a), (b) ve (c) bentleri ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiş, yedinci fıkrasında yer alan “belgeler, bu belgelerin” ibaresi “kimlik belgesi, kimlik belgesinin” şeklinde değiştirilmiş, dokuzuncu fıkrasının (c) ve (ç) bentlerinde yer alan “belgenin” ibareleri “kimlik belgesinin” şeklinde değiştirilmiş, on dördüncü fıkrasında yer alan “30/4/2021 tarihli ve 31470 sayılı Resmî Gazete’de yayımlanan” ibaresi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "dokuzuncu fıkrasının (c) ve (ç) bentlerinde yer alan “…” ibareleri “…” şeklinde değiştirilmiş",
+      "old": "belgenin",
+      "new": "kimlik belgesinin",
+      "quote": "Aynı Tebliğin 22 nci maddesinin birinci fıkrasında yer alan “ve kimliği tespit edilecek kişinin” ibaresinden sonra gelmek üzere “biyometrik verilerinin” ibaresi eklenmiş, birinci fıkrasının (a), (b) ve (c) bentleri ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiş, yedinci fıkrasında yer alan “belgeler, bu belgelerin” ibaresi “kimlik belgesi, kimlik belgesinin” şeklinde değiştirilmiş, dokuzuncu fıkrasının (c) ve (ç) bentlerinde yer alan “belgenin” ibareleri “kimlik belgesinin” şeklinde değiştirilmiş, on dördüncü fıkrasında yer alan “30/4/2021 tarihli ve 31470 sayılı Resmî Gazete’de yayımlanan” ibaresi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "repeal_phrase",
+      "place": "on dördüncü fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "30/4/2021 tarihli ve 31470 sayılı Resmî Gazete’de yayımlanan",
+      "new": "",
+      "quote": "Aynı Tebliğin 22 nci maddesinin birinci fıkrasında yer alan “ve kimliği tespit edilecek kişinin” ibaresinden sonra gelmek üzere “biyometrik verilerinin” ibaresi eklenmiş, birinci fıkrasının (a), (b) ve (c) bentleri ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiş, yedinci fıkrasında yer alan “belgeler, bu belgelerin” ibaresi “kimlik belgesi, kimlik belgesinin” şeklinde değiştirilmiş, dokuzuncu fıkrasının (c) ve (ç) bentlerinde yer alan “belgenin” ibareleri “kimlik belgesinin” şeklinde değiştirilmiş, on dördüncü fıkrasında yer alan “30/4/2021 tarihli ve 31470 sayılı Resmî Gazete’de yayımlanan” ibaresi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(3) Anonim ön ödemeli araçlar, 5549 sayılı Kanun ve ilgili mevzuat hükümleri kapsamında kimlik tespiti yapılması zorunlu olmayan ve sürekli iş ilişkisi kapsamına girmeyen tek seferlik ödeme işlemleri ile Mali Suçları Araştırma Kurulu Genel Tebliği (Sıra No: 5)’nin 2.2.11 inci maddesinin birinci paragrafında belirtilen elektronik para ihracı ve ödeme işlemleri için gerekli bilgi, sözleşme, dekont ve benzeri belgelere ilişkin süreçlerin işletilmesi esnasında uzaktan iletişim aracı kullanılması halinde birinci fıkra hükümlerinin uygulanması zorunlu değildir.",
+      "quote": "Aynı Tebliğin 22 nci maddesinin birinci fıkrasında yer alan “ve kimliği tespit edilecek kişinin” ibaresinden sonra gelmek üzere “biyometrik verilerinin” ibaresi eklenmiş, birinci fıkrasının (a), (b) ve (c) bentleri ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiş, yedinci fıkrasında yer alan “belgeler, bu belgelerin” ibaresi “kimlik belgesi, kimlik belgesinin” şeklinde değiştirilmiş, dokuzuncu fıkrasının (c) ve (ç) bentlerinde yer alan “belgenin” ibareleri “kimlik belgesinin” şeklinde değiştirilmiş, on dördüncü fıkrasında yer alan “30/4/2021 tarihli ve 31470 sayılı Resmî Gazete’de yayımlanan” ibaresi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-04"
+   }
+  ]
+ }
+]

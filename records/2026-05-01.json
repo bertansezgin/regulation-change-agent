@@ -1,0 +1,30 @@
+[
+ {
+  "day": "2026-05-01",
+  "file": "20260501-20.htm",
+  "issue": "33240",
+  "regulation": "FİRMALARIN YURT DIŞI KAYNAKLI DÖVİZLERİNİN TÜRK LİRASINA DÖNÜŞÜMÜNÜN DESTEKLENMESİ HAKKINDA TEBLİĞ (SAYI: 2023/5)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260501-20.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40039&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "26/1/2023 tarihli ve 32085 sayılı Resmî Gazete’de yayımlanan Firmaların Yurt Dışı Kaynaklı Dövizlerinin Türk Lirasına Dönüşümünün Desteklenmesi Hakkında Tebliğ (Sayı: 2023/5)’in geçici 1 inci maddesinin birinci fıkrasında yer alan “30/4/2026” ibaresi “31/7/2026” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "30/4/2026",
+      "new": "31/7/2026",
+      "quote": "26/1/2023 tarihli ve 32085 sayılı Resmî Gazete’de yayımlanan Firmaların Yurt Dışı Kaynaklı Dövizlerinin Türk Lirasına Dönüşümünün Desteklenmesi Hakkında Tebliğ (Sayı: 2023/5)’in geçici 1 inci maddesinin birinci fıkrasında yer alan “30/4/2026” ibaresi “31/7/2026” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-05-01"
+   }
+  ]
+ }
+]

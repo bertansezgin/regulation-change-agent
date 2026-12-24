@@ -1,0 +1,456 @@
+[
+ {
+  "day": "2026-10-03",
+  "file": "20261003-1.htm",
+  "issue": "33389",
+  "regulation": "RÜZGAR KAYNAĞINA DAYALI ELEKTRİK ÜRETİMİ BAŞVURULARININ TEKNİK DEĞERLENDİRMESİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261003-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21189&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "20/10/2015 tarihli ve 29508 sayılı Resmî Gazete’de yayımlanan Rüzgar Kaynağına Dayalı Elektrik Üretimi Başvurularının Teknik Değerlendirmesi Hakkında Yönetmeliğin 3 üncü maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) Bağdaşmaz alan: Genel Müdürlük tarafından teknik değerlendirmesi uygun bulunan ve geçerliliği devam eden arazi uygulamalı rüzgâr, güneş, biyokütle veya jeotermal kaynaklara dayalı santral sahaları, bu kaynaklara dayalı önlisans veya üretim lisansı alınmış başvurulara ait santral sahaları ve YEKA Yönetmeliği kapsamında ilan edilen aday yenilenebilir enerji kaynak alanları/yenilenebilir enerji kaynak alanlarını,",
+      "quote": "20/10/2015 tarihli ve 29508 sayılı Resmî Gazete’de yayımlanan Rüzgar Kaynağına Dayalı Elektrik Üretimi Başvurularının Teknik Değerlendirmesi Hakkında Yönetmeliğin 3 üncü maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin ikinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "ikinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) EK-3’te yer alan bilgilerin eksik veya hatalı olması, bilgi formunun belirtildiği şekilde düzenlenmemesi veya başvuruda belirtilen rüzgâr türbinine ait teknik değerlerin ilgili türbin tip sertifikası ve ekleriyle uyumlu olmadığının tespit edilmesi.",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin ikinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrası ile üçüncü fıkrasının (c) bendi ve dördüncü fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "birinci fıkrası ile üçüncü fıkrasının (c) bendi ve dördüncü fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Önlisans veya üretim lisansında yer alan ünite sayısı, ünite güçleri, ünite koordinatları, santral sahası köşe koordinatları, toplam kurulu güç, ünitelere ait kule yükseklikleri, rüzgâr türbini rotor kanat çapları ve/veya elektrik depolama ünite/tesislerine ait koordinat bilgilerinin değiştirilmesi yönündeki tadil talepleri kapsamında yapılan başvuruların değerlendirilebilmesi için EK-3’te yer alan bilgi formu eksiksiz, hatasız, formatına uygun ve rüzgâr türbinine ait teknik değerlerin ilgili türbin tip sertifikası ve ekleriyle uyumlu olacak şekilde düzenlenir. Bilgi formu, başvuruya konu tesisin mevcut önlisans veya üretim lisansının özel hükümlerinde yer alan bilgiler ile birlikte EPDK tarafından Genel Müdürlüğe gönderilir.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrası ile üçüncü fıkrasının (c) bendi ve dördüncü fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "ikinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(2) LÜY kapsamında yapılan başvuru için YEPDİS’e girilen bilgi ve belgelerin değerlendirilmesi sonucunda aşağıda belirtilen durumlardan herhangi birinin tespit edilmesi halinde başvurunun teknik değerlendirmesi uygun bulunmaz:\na) Bakanlık resmî internet sayfasında duyurulan bilgi ve belgelerden herhangi birinin YEPDİS’e eksik, hatalı veya belirtildiği şekilde düzenlenmeden girilmiş olması veya başvuruda belirtilen rüzgâr türbinine ait teknik değerlerin ilgili türbin tip sertifikası ve ekleriyle uyumlu olmadığının tespit edilmesi.\nb) Başvuruda belirtilen santral sahasının kullanılamaz alan, YEKA Yönetmeliği kapsamında ilan edilen aday YEKA/YEKA veya farklı kişilere ait uygun bulunmuş arazi uygulamalı lisanssız üretim tesisine ait santral sahası ile kesişmesi veya çakışması.\nc) Başvuruda belirtilen santral sahalarının EK-1’de yer alan Yöntem-2’ye uygun olarak düzenlenmemiş olması.\nç) Başvuruda belirtilen rüzgâr türbinlerinin farklı gerçek veya tüzel kişilere ait ve geçerliliği devam eden herhangi bir TDR’de yer alan rüzgâr türbininin rüzgârını EK-5’te yer alan yönteme göre etkilemesi.\nd) Başvuruda belirtilen santral sahası veya ünite alanlarının tamamı veya bir kısmının ilgili şebeke işletmecisi tarafından YEPDİS’e girilen ve ilgisine göre sekizinci ile dokuzuncu fıkralar kapsamında düzenlenen onaylı koordinatlı aplikasyon krokisi, onaylı koordinatlı genel vaziyet planı veya maden işletme ruhsatında belirtilen sınırların dışında olması.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "(5) Rüzgâr kaynağına dayalı olarak yapılan LÜY kapsamındaki başvurular için Genel Müdürlük tarafından uygun bulunarak ilgili şebeke işletmecisine gönderilen TDR’lerde yer alan ünite gücü, ünite koordinatı, rotor kanat çapı, kule yüksekliği, santral sahası köşe koordinatı ve benzeri bilgilerin değiştirilmesine yönelik talepler, bu Yönetmelik ve eklerinde belirtilen ilgili usul ve esaslara göre uygun bulunması şartıyla revize edilir.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin EK-1’i, EK-2/Lahika-1’i, EK-2/Lahika-2’si ve EK-3’ü ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-10-03",
+  "file": "20261003-2.htm",
+  "issue": "33389",
+  "regulation": "TARIM ÜRÜNLERİ LİSANSLI DEPOCULUK YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261003-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=17274&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/4/2013 tarihli ve 28616 sayılı Resmî Gazete’de yayımlanan Tarım Ürünleri Lisanslı Depoculuk Yönetmeliğinin 15 inci maddesinin altıncı fıkrasına “ortaya çıkması” ibaresinden sonra gelmek üzere “veya poliçede yer alan teminatlara ilişkin sigorta bedellerinde değişiklik olması” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "add_phrase",
+      "place": "altıncı fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "ortaya çıkması",
+      "new": "veya poliçede yer alan teminatlara ilişkin sigorta bedellerinde değişiklik olması",
+      "quote": "12/4/2013 tarihli ve 28616 sayılı Resmî Gazete’de yayımlanan Tarım Ürünleri Lisanslı Depoculuk Yönetmeliğinin 15 inci maddesinin altıncı fıkrasına “ortaya çıkması” ibaresinden sonra gelmek üzere “veya poliçede yer alan teminatlara ilişkin sigorta bedellerinde değişiklik olması” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 39 uncu maddesinin birinci fıkrasının üçüncü cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "39",
+      "action": "replace",
+      "place": "birinci fıkrasının üçüncü cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Bakanlık bu oranı yarısına kadar azaltmaya, ücret tarifelerinde yer alan depo giriş ve çıkış ücretleri ile faaliyet konusu hububat, baklagiller ve yağlı tohumlar dışında olan lisanslı depo işletmelerinin ücret tarifelerini piyasa koşullarını ve yöresel ticari ihtiyaçları dikkate alarak yılda iki defadan fazla olmamak üzere farklı tarihlerde ve oranda güncellemeye yetkilidir.",
+      "quote": "Aynı Yönetmeliğin 39 uncu maddesinin birinci fıkrasının üçüncü cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-03",
+  "file": "20261003-3.htm",
+  "issue": "33389",
+  "regulation": "SOSYAL GÜVENLİK KURUMU İLAÇ GERİ ÖDEME YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261003-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39683&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "25/8/2022 tarihli ve 31934 mükerrer sayılı Resmî Gazete’de yayımlanan Sosyal Güvenlik Kurumu İlaç Geri Ödeme Yönetmeliğinin 3 üncü maddesinin birinci fıkrasının (a), (i) ve (p) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "birinci fıkrasının (a), (i) ve (p) bentleri aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) Ödenebilecek birim bedel aralığı: Kamu kurum iskontoları ile hesaplanan kamu fiyatı üzerinden iç referans grup/eşdeğer gruptaki ilaçların ortak en küçük birimi başına düşen “indirimli birim bedeller” karşılaştırılarak bulunan en ucuz birim bedele Sağlık Hizmetleri Fiyatlandırma Komisyonu tarafından tespit edilen oranın ilave edilmesiyle belirlenen ödenebilecek aralığı,",
+      "quote": "25/8/2022 tarihli ve 31934 mükerrer sayılı Resmî Gazete’de yayımlanan Sosyal Güvenlik Kurumu İlaç Geri Ödeme Yönetmeliğinin 3 üncü maddesinin birinci fıkrasının (a), (i) ve (p) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (d) bendinde yer alan “pazar paylarını” ibaresi “Medula verilerini” şeklinde ve (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (d) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "pazar paylarını",
+      "new": "Medula verilerini",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (d) bendinde yer alan “pazar paylarını” ibaresi “Medula verilerini” şeklinde ve (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "ve (e) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "e) Kurumca finansmanı sağlanan ilaçlar ile finansmanının sağlanılması talebinde bulunulan ilaçların akılcı ilaç kullanımı çerçevesinde iç referans grup/eşdeğer grup oluşturulması yönünde karar almak.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (d) bendinde yer alan “pazar paylarını” ibaresi “Medula verilerini” şeklinde ve (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (ç) bendinde yer alan “Listede” ibaresinden sonra gelmek üzere “iç referans grup/eşdeğer” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (ç) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "Listede",
+      "new": "iç referans grup/eşdeğer",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (ç) bendinde yer alan “Listede” ibaresinden sonra gelmek üzere “iç referans grup/eşdeğer” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (a) bendinin (6) numaralı alt bendinde yer alan “Araştırmacı İlaç Firmaları Derneği” ibaresinden sonra gelmek üzere “, İlaç, Eczacılık, Sağlık Bilim ve Teknolojileri Vakfı” ibaresi eklenmiş, aynı bentte yer alan “4” ibaresi “5” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (a) bendinin (6) numaralı alt bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "Araştırmacı İlaç Firmaları Derneği",
+      "new": ", İlaç, Eczacılık, Sağlık Bilim ve Teknolojileri Vakfı",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (a) bendinin (6) numaralı alt bendinde yer alan “Araştırmacı İlaç Firmaları Derneği” ibaresinden sonra gelmek üzere “, İlaç, Eczacılık, Sağlık Bilim ve Teknolojileri Vakfı” ibaresi eklenmiş, aynı bentte yer alan “4” ibaresi “5” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "aynı bentte yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "4",
+      "new": "5",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (a) bendinin (6) numaralı alt bendinde yer alan “Araştırmacı İlaç Firmaları Derneği” ibaresinden sonra gelmek üzere “, İlaç, Eczacılık, Sağlık Bilim ve Teknolojileri Vakfı” ibaresi eklenmiş, aynı bentte yer alan “4” ibaresi “5” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (d) bendinde yer alan “pazar payları” ibaresi “Medula verileri” şeklinde değiştirilmiş, (g) bendi aşağıdaki şekilde değiştirilmiş ve (ı) bendinde yer alan “İlacın, aynı” ibaresinden sonra gelmek üzere “iç referans grup/eşdeğer” ibaresi eklenmiş, (ı) ve (i) bentlerinde yer alan “bant” ibareleri “ödenebilecek birim bedel” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (d) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "pazar payları",
+      "new": "Medula verileri",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (d) bendinde yer alan “pazar payları” ibaresi “Medula verileri” şeklinde değiştirilmiş, (g) bendi aşağıdaki şekilde değiştirilmiş ve (ı) bendinde yer alan “İlacın, aynı” ibaresinden sonra gelmek üzere “iç referans grup/eşdeğer” ibaresi eklenmiş, (ı) ve (i) bentlerinde yer alan “bant” ibareleri “ödenebilecek birim bedel” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "(g) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "g) Kurumca finansmanı sağlanan ilaçlar ile finansmanının sağlanılması talebinde bulunulan ilaçların, akılcı ilaç kullanımı çerçevesinde iç referans grup/eşdeğer grup oluşturulması hakkında görüş oluşturmak.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (d) bendinde yer alan “pazar payları” ibaresi “Medula verileri” şeklinde değiştirilmiş, (g) bendi aşağıdaki şekilde değiştirilmiş ve (ı) bendinde yer alan “İlacın, aynı” ibaresinden sonra gelmek üzere “iç referans grup/eşdeğer” ibaresi eklenmiş, (ı) ve (i) bentlerinde yer alan “bant” ibareleri “ödenebilecek birim bedel” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "9",
+      "action": "add_phrase",
+      "place": "ve (ı) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "İlacın, aynı",
+      "new": "iç referans grup/eşdeğer",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (d) bendinde yer alan “pazar payları” ibaresi “Medula verileri” şeklinde değiştirilmiş, (g) bendi aşağıdaki şekilde değiştirilmiş ve (ı) bendinde yer alan “İlacın, aynı” ibaresinden sonra gelmek üzere “iç referans grup/eşdeğer” ibaresi eklenmiş, (ı) ve (i) bentlerinde yer alan “bant” ibareleri “ödenebilecek birim bedel” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "9",
+      "action": "replace_phrase",
+      "place": "(ı) ve (i) bentlerinde yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "bant",
+      "new": "ödenebilecek birim bedel",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (d) bendinde yer alan “pazar payları” ibaresi “Medula verileri” şeklinde değiştirilmiş, (g) bendi aşağıdaki şekilde değiştirilmiş ve (ı) bendinde yer alan “İlacın, aynı” ibaresinden sonra gelmek üzere “iç referans grup/eşdeğer” ibaresi eklenmiş, (ı) ve (i) bentlerinde yer alan “bant” ibareleri “ödenebilecek birim bedel” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrasının (d) bendinde yer alan “Listede” ibaresinden sonra gelmek üzere “iç referans grup/eşdeğer” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (d) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "Listede",
+      "new": "iç referans grup/eşdeğer",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrasının (d) bendinde yer alan “Listede” ibaresinden sonra gelmek üzere “iç referans grup/eşdeğer” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) ve (ç) bentlerinde yer alan “Dahil olacağı” ibarelerinden sonra gelmek üzere “iç referans grup/eşdeğer” ibareleri eklenmiş, aynı fıkranın son paragrafının ikinci cümlesi ile aynı maddenin üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, altıncı fıkrasında yer alan “söz konusu endikasyonun bu” ibaresinden sonra gelmek üzere “eşdeğer” ibaresi eklenmiş, sekizinci ve onuncu fıkralarında yer alan “İTS'de” ibareleri “Güncel Piyasa Durumu-” şeklinde, aynı fıkralarda yer alan “kodlanan” ibareleri “belirtilen” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "add_phrase",
+      "place": "ikinci fıkrasının (a) ve (ç) bentlerinde yer alan “…” ibarelerinden sonra gelmek üzere “…” ibareleri eklenmiş",
+      "old": "Dahil olacağı",
+      "new": "iç referans grup/eşdeğer",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) ve (ç) bentlerinde yer alan “Dahil olacağı” ibarelerinden sonra gelmek üzere “iç referans grup/eşdeğer” ibareleri eklenmiş, aynı fıkranın son paragrafının ikinci cümlesi ile aynı maddenin üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, altıncı fıkrasında yer alan “söz konusu endikasyonun bu” ibaresinden sonra gelmek üzere “eşdeğer” ibaresi eklenmiş, sekizinci ve onuncu fıkralarında yer alan “İTS'de” ibareleri “Güncel Piyasa Durumu-” şeklinde, aynı fıkralarda yer alan “kodlanan” ibareleri “belirtilen” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Bu maddeler kapsamında yapılan ilaç başvuruları sırasında dağıtım belgesinin Kuruma ibraz edilmesi gerekir.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) ve (ç) bentlerinde yer alan “Dahil olacağı” ibarelerinden sonra gelmek üzere “iç referans grup/eşdeğer” ibareleri eklenmiş, aynı fıkranın son paragrafının ikinci cümlesi ile aynı maddenin üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, altıncı fıkrasında yer alan “söz konusu endikasyonun bu” ibaresinden sonra gelmek üzere “eşdeğer” ibaresi eklenmiş, sekizinci ve onuncu fıkralarında yer alan “İTS'de” ibareleri “Güncel Piyasa Durumu-” şeklinde, aynı fıkralarda yer alan “kodlanan” ibareleri “belirtilen” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "add_phrase",
+      "place": "altıncı fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "söz konusu endikasyonun bu",
+      "new": "eşdeğer",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) ve (ç) bentlerinde yer alan “Dahil olacağı” ibarelerinden sonra gelmek üzere “iç referans grup/eşdeğer” ibareleri eklenmiş, aynı fıkranın son paragrafının ikinci cümlesi ile aynı maddenin üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, altıncı fıkrasında yer alan “söz konusu endikasyonun bu” ibaresinden sonra gelmek üzere “eşdeğer” ibaresi eklenmiş, sekizinci ve onuncu fıkralarında yer alan “İTS'de” ibareleri “Güncel Piyasa Durumu-” şeklinde, aynı fıkralarda yer alan “kodlanan” ibareleri “belirtilen” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "sekizinci ve onuncu fıkralarında yer alan “…” ibareleri “…” şeklinde",
+      "old": "İTS'de",
+      "new": "Güncel Piyasa Durumu-",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) ve (ç) bentlerinde yer alan “Dahil olacağı” ibarelerinden sonra gelmek üzere “iç referans grup/eşdeğer” ibareleri eklenmiş, aynı fıkranın son paragrafının ikinci cümlesi ile aynı maddenin üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, altıncı fıkrasında yer alan “söz konusu endikasyonun bu” ibaresinden sonra gelmek üzere “eşdeğer” ibaresi eklenmiş, sekizinci ve onuncu fıkralarında yer alan “İTS'de” ibareleri “Güncel Piyasa Durumu-” şeklinde, aynı fıkralarda yer alan “kodlanan” ibareleri “belirtilen” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "aynı fıkralarda yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "kodlanan",
+      "new": "belirtilen",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) ve (ç) bentlerinde yer alan “Dahil olacağı” ibarelerinden sonra gelmek üzere “iç referans grup/eşdeğer” ibareleri eklenmiş, aynı fıkranın son paragrafının ikinci cümlesi ile aynı maddenin üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, altıncı fıkrasında yer alan “söz konusu endikasyonun bu” ibaresinden sonra gelmek üzere “eşdeğer” ibaresi eklenmiş, sekizinci ve onuncu fıkralarında yer alan “İTS'de” ibareleri “Güncel Piyasa Durumu-” şeklinde, aynı fıkralarda yer alan “kodlanan” ibareleri “belirtilen” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-03",
+  "file": "20261003-4.htm",
+  "issue": "33389",
+  "regulation": "KOSGEB İNSAN KAYNAKLARI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261003-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42366&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "17/4/2025 tarihli ve 32873 sayılı Resmî Gazete’de yayımlanan KOSGEB İnsan Kaynakları Yönetmeliğinin 41 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "41",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(4) Bu Yönetmelik kapsamındaki personelin disiplin amirleri EK-1 sayılı Cetvelde gösterilmiştir.",
+      "quote": "17/4/2025 tarihli ve 32873 sayılı Resmî Gazete’de yayımlanan KOSGEB İnsan Kaynakları Yönetmeliğinin 41 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğe ekte yer alan EK-1 eklenmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-10-03",
+  "file": "20261003-6.htm",
+  "issue": "33389",
+  "regulation": "TÜRK MÜHENDİS VE MİMAR ODALARI BİRLİĞİ ŞEHİR PLANCILARI ODASI ANA YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261003-6.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8032&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "17/7/2002 tarihli ve 24818 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Şehir Plancıları Odası Ana Yönetmeliğinin 6 ncı maddesinin birinci fıkrasının (a) bendinde yer alan “planlaması” ibaresi “planlama” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "planlaması",
+      "new": "planlama",
+      "quote": "17/7/2002 tarihli ve 24818 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Şehir Plancıları Odası Ana Yönetmeliğinin 6 ncı maddesinin birinci fıkrasının (a) bendinde yer alan “planlaması” ibaresi “planlama” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 25 inci maddesinin birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "25",
+      "action": "replace",
+      "place": "birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "e) Oda Genel Sekreterinin ücretli çalışmasına ilişkin karar vermek,",
+      "quote": "Aynı Yönetmeliğin 25 inci maddesinin birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 33 üncü maddesinin birinci fıkrasının (z) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "33",
+      "action": "replace",
+      "place": "birinci fıkrasının (z) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "z) Oda merkezinde, şubelerde ve temsilciliklerde görev alacak geçici ve sürekli personel ile Şube Sekreter Üyelerinin görev tanımlarını, kadroları, ücretleri ve sosyal yardımları belirlemek. Oda tarafından verilen hizmetlere ve düzenlenen belgelere, yayınlara ilişkin ücretleri belirlemek,",
+      "quote": "Aynı Yönetmeliğin 33 üncü maddesinin birinci fıkrasının (z) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-03"
+   }
+  ]
+ }
+]

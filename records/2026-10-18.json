@@ -1,0 +1,247 @@
+[
+ {
+  "day": "2026-10-18",
+  "file": "20261018-4.htm",
+  "issue": "33404",
+  "regulation": "EGE ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261018-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40401&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "5/11/2023 tarihli ve 32360 sayılı Resmî Gazete’de yayımlanan Ege Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinin 4 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(5) Üniversitede lisans eğitimi sürecindeyken yüksek lisans eğitimine başvurmak isteyen öğrencilerin başvuru, kabul ve sonrasında yapılacak işlemleri için Üniversite tarafından çıkarılan yönerge hükümleri uygulanır.",
+      "quote": "5/11/2023 tarihli ve 32360 sayılı Resmî Gazete’de yayımlanan Ege Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinin 4 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "repeal",
+      "place": "üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin dördüncü fıkrasının sonuna aşağıdaki cümleler eklenmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "add",
+      "place": "dördüncü fıkrasının sonuna aşağıdaki cümleler eklenmiştir",
+      "old": "",
+      "new": "Öğrencilerin tezlerinde üretken yapay zeka kullanımında YÖK tarafından yayımlanan konu ile ilgili etik rehber kuralları geçerlidir. Öğrencilerin tez teslimi sırasında tezlerindeki üretken yapay zeka kullanımlarının durumuna dair beyanda bulunmaları gereklidir.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin dördüncü fıkrasının sonuna aşağıdaki cümleler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) Üniversite enstitüleri bünyesinde tezli yüksek lisans programı öğrencilerinin mezun olabilmeleri için enstitüye tezin ilk teslimiyle birlikte tez konusuyla ilgili Üniversite adresli olarak ulusal veya uluslararası hakemli dergilerde öğrencinin başlıca yazar olduğu bir makalesinin yayımlanmış veya yayına kabul edilmiş olması veya hakemli ulusal veya uluslararası bilimsel toplantılarda sunulan, eleştiriden geçmiş, tartışılmış ve bildiriler kitabında tam metinli veya özeti yayınlanmış öğrencinin ilk yazar olduğu bildirisinin olması zorunludur. Uluslararası kurum ve kuruluşlarla protokoller temelinde yürütülen yüksek lisans programlarındaki öğrenciler aksi belirtilmediği sürece bu madde dışında değerlendirilecektir. Belirtilen asgari şartların sağlanmasının yanı sıra konuyla ilişkili ek koşullar ilgili anabilim/anasanat dalı kurulunun önerisi, enstitü yönetim kurulu kararıyla Senato tarafından belirlenir. Bu şartı sağlamayan öğrenci tez savunma sınavına alınmaz ve geçen zaman tez süresinden sayılır.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 14 üncü maddesinin üçüncü fıkrasında yer alan “atanan üç öğretim üyesinden” ibaresi “atanan danışman dahil üç öğretim üyesinden” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "atanan üç öğretim üyesinden",
+      "new": "atanan danışman dahil üç öğretim üyesinden",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin üçüncü fıkrasında yer alan “atanan üç öğretim üyesinden” ibaresi “atanan danışman dahil üç öğretim üyesinden” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) Tezsiz yüksek lisans diploması üzerinde öğrencinin kayıtlı olduğu enstitü anabilim/anasanat dalındaki programın YÖK tarafından onaylanmış adı bulunur. Mezuniyet tarihi, öğrencinin mezuniyetinin onaylandığı enstitü yönetim kurulu tarihidir.",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin üçüncü fıkrasında yer alan “atanan üç öğretim üyesinden” ibaresi “atanan danışman dahil üç öğretim üyesinden” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 18 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Yeterlilik öncesi tez başlığı ve konusu önerisinin alınması/alınmaması hususu ilgili enstitü yönetim kurulu kararı ile belirlenir. Alınacak olması halinde danışman, öğrencisi ile birlikte belirleyeceği tez başlığı ve konusu önerisini üçüncü yarıyılın başında ilgili enstitüye teklif eder. Bu teklif, enstitü yönetim kurulu tarafından onaylanır. İlgili tez başlığı ve konu önerisi, öğrencinin yeterlik sınavını başarı ile tamamladıktan sonra tez izleme komitesine sunacağı tez önerisi için yapacağı çalışmalara temel oluşturur.",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 21 inci maddesinin birinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace",
+      "place": "birinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Doktora yeterlik sınavını başarı ile tamamlayan bir öğrenci; en geç altı ay içinde, yapacağı araştırmanın amacını, yöntemini ve çalışma planını kapsayan tez önerisi hazırlar ve tez izleme komitesi önünde sözlü olarak savunur. Tez önerisi savunması yüz yüze veya uzaktan erişim aracılığıyla da yapılabilir. Öğrencinin tez önerisini savunma tarihinden en az on beş gün önce yazılı olarak tez izleme komitesi üyelerine iletmiş olması gerekir.",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesinin birinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin üçüncü fıkrasının sonuna aşağıdaki cümleler eklenmiş ve aynı maddenin dokuzuncu fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "add",
+      "place": "üçüncü fıkrasının sonuna aşağıdaki cümleler eklenmiş",
+      "old": "",
+      "new": "Öğrencilerin tezlerinde üretken yapay zeka kullanımında YÖK tarafından yayımlanan konu ile ilgili etik rehber kuralları geçerlidir. Öğrencilerin tez teslimi sırasında tezlerindeki üretken yapay zeka kullanımlarının durumuna dair beyanda bulunmaları gereklidir.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin üçüncü fıkrasının sonuna aşağıdaki cümleler eklenmiş ve aynı maddenin dokuzuncu fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "repeal",
+      "place": "dokuzuncu fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin üçüncü fıkrasının sonuna aşağıdaki cümleler eklenmiş ve aynı maddenin dokuzuncu fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesinin yedinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "replace",
+      "place": "yedinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(7) Doktora programlarından mezun olabilmek için öğrencilerin, ilgili programa kaydolma tarihinden sonra olmak şartıyla, tezin ilk teslimi ile birlikte, doktora tez konusuyla ilgili danışmanıyla veya danışmanın onayı ile başlıca yazar olarak, Ege Üniversitesi adresli belirli yayın şartlarını sağlaması gerekmektedir. Bu yayın şartları Eğitim Bilimleri, Fen Bilimleri, Sağlık Bilimleri ve Sosyal Bilimler Enstitülerine göre aşağıda tanımlanmaktadır. Belirtilen asgari şartların sağlanmasının yanı sıra konuyla ilişkili ek koşullar var ise ilgili anabilim dalı kurulunun önerisi ile Enstitü Yönetim Kurulu kararıyla ve Senato onayıyla ek koşullar belirlenir. Öğrencilerin tez savunma sınavına girebilmeleri için, tezin ilk teslimi ile birlikte söz konusu yayınlara ilişkin kanıtlayıcı belgeleri Enstitüye ibraz etmeleri zorunludur. İbraz edilen yayınların ve kanıtlayıcı belgelerin ilgili şartları sağladığına Enstitü Yönetim Kurulu tarafından karar verildikten sonra öğrenci tez savunma sınavına alınır. Bu şartı sağlamayan öğrenci tez savunma sınavına alınmaz.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin yedinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "23",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "(8) Eğitim Bilimleri Enstitüsünde öğrenim gören doktora program öğrencilerinin; SCI-E, SSCI, AHCI, ESCI, Scopus, diğer uluslararası indekslerde taranan dergiler veya TR Dizin kapsamındaki dergilerde yayımlanmış/yayımlanmak üzere kabul edilmiş bir makaleye dair kanıtlayıcı bir belgeyi ya da BKCI kapsamındaki veya ÜAK tarafından uluslararası yayınevi statüsünde kabul edilen, yayınlanmış/yayınlanmak üzere kabul edilmiş bir araştırma kitabı veya kitap bölümüne dair kanıtlayıcı bir belgeyi ya da Web of Science veya Scopus veri tabanları tarafından endekslenen uluslararası kongre, konferans ve sempozyum kitabında yayımlanmış/yayıma kabul edilmiş tam metin bildiriye ilişkin bir belgeyi ya da teziyle ilişkili ulusal/uluslararası patent/faydalı model tescili için başvuru belgesini enstitüye ibraz etmeleri gerekir.\n(9) Sosyal Bilimler Enstitüsünde öğrenim gören doktora programı öğrencilerinin; AHCI, SCI-E, SSCI, Scopus, ESCI, diğer uluslararası hakemli dergiler veya TR Dizin dergilerde yayımlanmış/yayımlanmak üzere kabul edilmiş bir makaleye dair kanıtlayıcı bir belgeyi ya da BKCI’da taranan veya ÜAK tarafından uluslararası yayınevi statüsünde kabul edilen, yayımlanmış/yayımlanmak üzere kabul edilmiş bir araştırma kitabı veya kitap bölümüne dair kanıtlayıcı bir belgeyi ya da Web of Science veya Scopus veri tabanları tarafından endekslenen uluslararası kongre, konferans ve sempozyum kitabında yayımlanmış/yayıma kabul edilmiş tam metin bildiriye ilişkin bir belgeyi ya da teziyle ilişkili ulusal/uluslararası patent/faydalı model tescili için başvuru belgesini enstitüye ibraz etmeleri gerekir.\n(10) Fen Bilimleri Enstitüsünde öğrenim gören doktora programı öğrencilerinin SCI, SCI-E veya SSCI indekslerinin Q1 çeyreğinde taranan dergilerde yayımlanmış veya yayımlanmak üzere kabul edilmiş bir araştırma makalesinin olması veya aşağıda belirtilen yayın şartlarına uygunluk sağlamaları ve bunlara ilişkin kanıtlayıcı belgeleri enstitüye ibraz etmeleri gerekir:\na) SCI, SCI-E veya SSCI indekslerinde taranan dergilerde yayımlanmış veya yayımlanmak üzere kabul edilmiş bir araştırma makalesi olması gerekir.\nb) Aşağıdaki bilimsel çalışmalardan en az bir tanesini sağlamış olması gerekir:\n1) SCI, SCI-E, SSCI, ESCI, AHCI, Scopus veya TR Dizin kapsamındaki dergilerde yayımlanmış veya yayımlanmak üzere kabul edilmiş bir araştırma makalesi olması.\n2) Web of Science veya Scopus veri tabanları tarafından indekslenen veya düzenleme komitesinde, kurum/tüzel kişilik/karar organı tarafından resmi olarak görevlendirilmiş üniversite/enstitü/bilimsel kurum/branş derneği akademisyen temsilcisi bulunan uluslararası kongre, konferans veya sempozyum kitabında yayımlanmış/yayıma kabul edilmiş tam metin bildirisi olması.\n3) Teziyle ilişkili ulusal/uluslararası patent/faydalı model tesciline ilişkin başvurusu veya kabul belgesi olması.\nc) Öğrencilerin (a) ve (b) bentlerinde belirtilen yayın şartlarından en az ikisini sağlamaları gerekir.\nç) Öğrencilerin (b) bendi kapsamındaki çalışmalarından en az birinin (a) bendindeki şartı sağlaması gerekir.\n(11) Sağlık Bilimleri Enstitüsünde öğrenim gören doktora programı öğrencilerinin aşağıda özellikleri belirtilmiş olan tez konusu ile ilişkili en az iki tanesi araştırma makalesi olmak üzere toplam üç adet yayın koşulunu sağlamış olması gerekmektedir. Yayın koşulunun sağlanabilmesi için gerekli olan üç adet yayının taşıması gereken özellikler şunlardır:\na) Yayınlardan en az bir tanesinin doktora öğrencisinin ilk isim olduğu SCI-E, SSCI veya AHCI kapsamındaki bir dergide yayınlanmış ya da yayına kabul edilmiş tez konusu ile ilişkili araştırma makalesi olması gerekir.\nb) İkinci yayının doktora öğrencisinin tercihen birinci isim olarak yer aldığı SCI-E, SSCI veya AHCI kapsamında veya bunların dışındaki uluslararası alan indekslerinde veya ULAKBİM TR dizininde taranan bir dergide yayınlanmış ya da yayına kabul edilmiş tez konusu ile ilişkili bir yayın olması gerekir.\nc) Üçüncü yayının doktora öğrencisinin tercihen birinci isim olarak yer aldığı SCI-E, SSCI veya AHCI kapsamında veya bunların dışındaki uluslararası alan indekslerinde veya ULAKBİM TR dizininde taranan bir dergiye gönderilmiş ve inceleme aşamasında olan tez konusu ile ilişkili yayın olması gerekir.\nç) Doktora öğrencisinin tez savunma sınavında sunacağı ve birinci isim olduğu yayınların Q1 ve Q2 kategorisinde yer alan dergilerde olması durumunda aşağıdaki koşullar geçerli olur:\n1) Doktora öğrencisinin ilk isim olduğu araştırma makalesi Q1 kategorisinde yer alan bir dergide yayınlanmış veya kabul yazısı almış ise başka yayına gerek kalmaksızın yayın koşulu sağlanmış olur.\n2) Doktora öğrencisinin ilk isim olduğu araştırma makalesi Q2 kategorisinde yer alan bir dergide yayınlanmış veya kabul yazısı almış ise buna ilave ikinci bir yayın ile yayın koşulu sağlanmış olur.\nd) Doktora öğrencisinin tezi ile ilişkili bir patent/faydalı model tescili için başvuru yapması ve yapılan başvurunun onaylanması durumunda (a) bendinde belirtilen yayın koşulu sağlanmış olur.\ne) Söz konusu dergilerin hangi çeyrekte olduğu WoS tarafından kullanılan veri tabanı \"Journal Citation Report\" 'a ve/veya \"Scopus\" tarafından kullanılan veri tabanı \"Scimago\"ya göre belirlenir.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin yedinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 27 nci maddenin üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "27",
+      "action": "repeal",
+      "place": "üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 27 nci maddenin üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 37 nci maddesinin birinci fıkrasının (b) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "37",
+      "action": "replace",
+      "place": "birinci fıkrasının (b) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "b) Tezli yüksek lisans programına başvuran adaylardan ilgili anabilim dalı yabancı dil yeterliği koşulu arıyor ise YÖK tarafından kabul edilen merkezi yabancı dil sınavlarından en az 50 puan ya da ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından ilgili puana eşdeğer bir puan veya Yabancı Diller Yüksekokulu tarafından yapılan yüksek lisans yabancı dil yeterlik sınavından 60 puan almış olmaları gerekir. Tezli yüksek lisans programına başvuracak adaylardan, son üç yıl içerisinde tümüyle YÖK ve ÖSYM tarafından eşdeğerliği kabul edilen dillerden birinde eğitim veren bir yükseköğretim kurumundan veya programından mezun olduğunu belgeleyenlerden yabancı dil belgesi aranmaz. Türk Cumhuriyetlerinden yüksek lisansa başvuran adaylardan (a) bendinde belirtilen Türkiye Türkçesi dil yeterlik belgesi ibraz edenlerden başka bir yabancı dil koşulu aranmaz. Doktora programları için ana dilleri dışında YÖK tarafından kabul edilen merkezi yabancı dil sınavlarından en az 55 puan ya da ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından ilgili puana eşdeğer bir puan almış olmaları gerekir.",
+      "quote": "Aynı Yönetmeliğin 37 nci maddesinin birinci fıkrasının (b) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 2",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Geçiş hükümleri\nGEÇİCİ MADDE 2- (1) Bu maddeyi ihdas eden Yönetmeliğin 9 uncu maddesiyle;\na) 23 üncü maddenin yedinci fıkrasında yapılan değişiklikler, maddenin yayımlandığı tarihten önce,\nb) 23 üncü maddeye eklenen on birinci fıkra hükümleri, Sağlık Bilimleri Enstitüsü bünyesindeki doktora programlarına 2023-2024 eğitim-öğretim yılı güz yarıyılından önce,\nc) 23 üncü maddeye eklenen sekizinci, dokuzuncu ve onuncu fıkra hükümleri, Eğitim Bilimleri, Fen Bilimleri ve Sosyal Bilimler Enstitüleri bünyesindeki doktora programlarına maddenin yayımlandığı tarihten önce,\nkayıt yaptırmış öğrencilere uygulanmaz.\n(2) Bu öğrenciler hakkında kayıt yaptırdıkları tarihte yürürlükte olan hükümler uygulanmaya devam olunur.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-18"
+   }
+  ]
+ }
+]

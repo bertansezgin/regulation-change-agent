@@ -1,0 +1,263 @@
+[
+ {
+  "day": "2026-06-06",
+  "file": "20260606-17.htm",
+  "issue": "33272",
+  "regulation": "PAMUKKALE ÜNİVERSİTESİ YABANCI DİLLER YÜKSEKOKULU ÖN LİSANS VE LİSANS YABANCI DİL HAZIRLIK VE YABANCI DİL EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260606-17.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=14161&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "30/7/2010 tarihli ve 27657 sayılı Resmî Gazete’de yayımlanan Pamukkale Üniversitesi Yabancı Diller Yüksekokulu Ön Lisans ve Lisans Yabancı Dil Hazırlık ve Yabancı Dil Eğitim ve Öğretim Yönetmeliğinin 3 üncü maddesinin birinci fıkrasının (c), (o), (p), (r), (ş), (t) ve (u) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "birinci fıkrasının (c), (o), (p), (r), (ş), (t) ve (u) bentleri aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "c) Düzey belirleme sınavı: Yabancı dil hazırlık programı bulunan bölümlere ilk kez kayıt yaptıran öğrenciler ile daha önceki yıllardan başarısız olan öğrencilerin yabancı dil düzeylerini ve sınıflarını belirlemeye yönelik sınavı,",
+      "quote": "30/7/2010 tarihli ve 27657 sayılı Resmî Gazete’de yayımlanan Pamukkale Üniversitesi Yabancı Diller Yüksekokulu Ön Lisans ve Lisans Yabancı Dil Hazırlık ve Yabancı Dil Eğitim ve Öğretim Yönetmeliğinin 3 üncü maddesinin birinci fıkrasının (c), (o), (p), (r), (ş), (t) ve (u) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasında yer alan “ve lisansüstü” ibaresi yürürlükten kaldırılmış, aynı fıkrada yer alan “yeterliliklerini” ibaresi “yeterliklerini” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "ve lisansüstü",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasında yer alan “ve lisansüstü” ibaresi yürürlükten kaldırılmış, aynı fıkrada yer alan “yeterliliklerini” ibaresi “yeterliklerini” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "aynı fıkrada yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "yeterliliklerini",
+      "new": "yeterliklerini",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasında yer alan “ve lisansüstü” ibaresi yürürlükten kaldırılmış, aynı fıkrada yer alan “yeterliliklerini” ibaresi “yeterliklerini” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) İngilizce Öğretmenliği ve İngiliz Dili ve Edebiyatı bölümleri için B2, İngilizce eğitim verilen diğer zorunlu ve isteğe bağlı hazırlık programları için B1+, Fransızca eğitim verilen zorunlu ve isteğe bağlı hazırlık programları için ise B1 düzeyinde yabancı dil eğitimi verilir.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasında yer alan “ve lisansüstü” ibaresi yürürlükten kaldırılmış, aynı fıkrada yer alan “yeterliliklerini” ibaresi “yeterliklerini” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasına “iki dönemden oluşan” ibaresinden sonra gelmek üzere “en az” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "add_phrase",
+      "place": "birinci fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "iki dönemden oluşan",
+      "new": "en az",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasına “iki dönemden oluşan” ibaresinden sonra gelmek üzere “en az” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasında yer alan “düzey ya da orta üst düzey dil seviyelerinden” ibaresi “ya da orta düzey dil düzeylerinden” şeklinde değiştirilmiş, aynı fıkranın dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, aynı maddenin üçüncü fıkrasında yer alan “başlangıç düzeyinden” ibaresi “temel düzeyden” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "düzey ya da orta üst düzey dil seviyelerinden",
+      "new": "ya da orta düzey dil düzeylerinden",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasında yer alan “düzey ya da orta üst düzey dil seviyelerinden” ibaresi “ya da orta düzey dil düzeylerinden” şeklinde değiştirilmiş, aynı fıkranın dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, aynı maddenin üçüncü fıkrasında yer alan “başlangıç düzeyinden” ibaresi “temel düzeyden” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "11",
+      "action": "replace",
+      "place": "aynı fıkranın dördüncü cümlesi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Sınav sonuçlarına göre öğrencilerin yerleştirildiği düzey ve sınıf bilgileri ilgili yerlerde ve Yüksekokulun internet sitesinde duyurulur.",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasında yer alan “düzey ya da orta üst düzey dil seviyelerinden” ibaresi “ya da orta düzey dil düzeylerinden” şeklinde değiştirilmiş, aynı fıkranın dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, aynı maddenin üçüncü fıkrasında yer alan “başlangıç düzeyinden” ibaresi “temel düzeyden” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "11",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "başlangıç düzeyinden",
+      "new": "temel düzeyden",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasında yer alan “düzey ya da orta üst düzey dil seviyelerinden” ibaresi “ya da orta düzey dil düzeylerinden” şeklinde değiştirilmiş, aynı fıkranın dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, aynı maddenin üçüncü fıkrasında yer alan “başlangıç düzeyinden” ibaresi “temel düzeyden” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "11",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Düzey belirleme ve/veya yeterlik sınavına girmeme suretiyle temel düzeyden başlayan öğrenciler eğitim öğretim başlangıç tarihinden itibaren üç hafta içerisinde mazeretini bildiren dilekçe ile Yüksekokula başvurduğu takdirde ders öğretim elemanı/elemanlarının görüşü ve Yönetim Kurulu kararı ile bir üst düzeye yerleştirilebilir.",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasında yer alan “düzey ya da orta üst düzey dil seviyelerinden” ibaresi “ya da orta düzey dil düzeylerinden” şeklinde değiştirilmiş, aynı fıkranın dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, aynı maddenin üçüncü fıkrasında yer alan “başlangıç düzeyinden” ibaresi “temel düzeyden” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (b) bendi ve aynı maddenin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "b) Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavlarından İngilizce Öğretmenliği ve İngiliz Dili ve Edebiyatı bölümleri için 80 ve üzeri, İngilizce eğitim verilen diğer hazırlık programları için 70 ve üzeri; Fransızca eğitim verilen hazırlık programları için 70 ve üzeri puan veya Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığının Yabancı Dil Sınavları Eşdeğerlik Yönergesi ve Eşdeğerlik Tablosunda belirtilen sınavlardan bu puan eşdeğeri puan aldığını belgeleyenler,",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (b) bendi ve aynı maddenin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasının dördüncü cümlesinde yer alan “yıl sonu” ibaresi “dönem bitirme” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının dördüncü cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "yıl sonu",
+      "new": "dönem bitirme",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasının dördüncü cümlesinde yer alan “yıl sonu” ibaresi “dönem bitirme” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasının birinci cümlesinde yer alan “kısa süreli sınavlar” ibaresi “kısa sınavlar” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının birinci cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "kısa süreli sınavlar",
+      "new": "kısa sınavlar",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasının birinci cümlesinde yer alan “kısa süreli sınavlar” ibaresi “kısa sınavlar” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin birinci fıkrasının birinci cümlesinde yer alan “yılsonu” ibaresi “dönem sonu”; aynı fıkranın ikinci cümlesinde yer alan “seviye belirleme” ibaresi “düzey belirleme”, “yıl sonu bilgi yoklama” ibaresi ise “dönem sonu” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının birinci cümlesinde yer alan “…” ibaresi “…” ; aynı fıkranın ikinci cümlesinde yer alan “…” ibaresi “…” , “…” ibaresi ise “…” şeklinde değişti",
+      "old": "yılsonu",
+      "new": "dönem sonu",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin birinci fıkrasının birinci cümlesinde yer alan “yılsonu” ibaresi “dönem sonu”; aynı fıkranın ikinci cümlesinde yer alan “seviye belirleme” ibaresi “düzey belirleme”, “yıl sonu bilgi yoklama” ibaresi ise “dönem sonu” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "17",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının birinci cümlesinde yer alan “…” ibaresi “…” ; aynı fıkranın ikinci cümlesinde yer alan “…” ibaresi “…” , “…” ibaresi ise “…” şeklinde değişti",
+      "old": "seviye belirleme",
+      "new": "düzey belirleme",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin birinci fıkrasının birinci cümlesinde yer alan “yılsonu” ibaresi “dönem sonu”; aynı fıkranın ikinci cümlesinde yer alan “seviye belirleme” ibaresi “düzey belirleme”, “yıl sonu bilgi yoklama” ibaresi ise “dönem sonu” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "17",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının birinci cümlesinde yer alan “…” ibaresi “…” ; aynı fıkranın ikinci cümlesinde yer alan “…” ibaresi “…” , “…” ibaresi ise “…” şeklinde değişti",
+      "old": "yıl sonu bilgi yoklama",
+      "new": "dönem sonu",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin birinci fıkrasının birinci cümlesinde yer alan “yılsonu” ibaresi “dönem sonu”; aynı fıkranın ikinci cümlesinde yer alan “seviye belirleme” ibaresi “düzey belirleme”, “yıl sonu bilgi yoklama” ibaresi ise “dönem sonu” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin beşinci fıkrasının (b) bendinin birinci cümlesinde yer alan “yeterlilik” ibaresi “yeterlik” şeklinde, aynı cümlede yer alan “ön lisans, lisans veya lisansüstü programlara” ibaresi “Üniversitenin programlarına” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace_phrase",
+      "place": "beşinci fıkrasının (b) bendinin birinci cümlesinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "yeterlilik",
+      "new": "yeterlik",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin beşinci fıkrasının (b) bendinin birinci cümlesinde yer alan “yeterlilik” ibaresi “yeterlik” şeklinde, aynı cümlede yer alan “ön lisans, lisans veya lisansüstü programlara” ibaresi “Üniversitenin programlarına” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "replace_phrase",
+      "place": "aynı cümlede yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "ön lisans, lisans veya lisansüstü programlara",
+      "new": "Üniversitenin programlarına",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin beşinci fıkrasının (b) bendinin birinci cümlesinde yer alan “yeterlilik” ibaresi “yeterlik” şeklinde, aynı cümlede yer alan “ön lisans, lisans veya lisansüstü programlara” ibaresi “Üniversitenin programlarına” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 22- (1) Fakülte/Yüksekokul/Meslek Yüksekokullarda mesleki yabancı dil derslerinin açılmasına, ilgili mevzuat hükümleri kapsamında ilgili akademik birimin önerisi üzerine Senato tarafından karar verilir. Açılacak derslerin kapsamı, kredileri ve hangi birimlere yönelik olduğu her yıl haziran ayında ilan edilir.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-06"
+   }
+  ]
+ }
+]

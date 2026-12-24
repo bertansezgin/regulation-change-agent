@@ -1,0 +1,142 @@
+[
+ {
+  "day": "2026-07-31",
+  "file": "20260731-8.htm",
+  "issue": "33326",
+  "regulation": "BELEDİYE VE BAĞLI KURULUŞLARI İLE MAHALLİ İDARE BİRLİKLERİ NORM KADRO İLKE VE STANDARTLARINA DAİR YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-8.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11125&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "22/2/2007 tarihli ve 26442 sayılı Resmî Gazete’de yayımlanan Belediye ve Bağlı Kuruluşları ile Mahalli İdare Birlikleri Norm Kadro İlke ve Standartlarına Dair Yönetmeliğin 5 inci maddesinin birinci fıkrasında yer alan “2023” ibaresi “2025” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "2023",
+      "new": "2025",
+      "quote": "22/2/2007 tarihli ve 26442 sayılı Resmî Gazete’de yayımlanan Belediye ve Bağlı Kuruluşları ile Mahalli İdare Birlikleri Norm Kadro İlke ve Standartlarına Dair Yönetmeliğin 5 inci maddesinin birinci fıkrasında yer alan “2023” ibaresi “2025” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasında yer alan “teftiş kurulu” ibareleri “rehberlik ve teftiş kurulu” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "teftiş kurulu",
+      "new": "rehberlik ve teftiş kurulu",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasında yer alan “teftiş kurulu” ibareleri “rehberlik ve teftiş kurulu” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki ek madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "ek 8",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Norm fazlası müdür kadroları\nEK MADDE 8- (1) Bu Yönetmelik kapsamında, Ek-4 Belediye ve Bağlı Kuruluşları ile Mahalli İdare Birlikleri Kadro Kütüklerinden (I) sayılı Belediye ve Belediye Bağlı Kuruluşları ile Mahalli İdare Birlikleri Memur Kadro Kütüğünden çıkarılan müdür kadro unvanlarından dolu olanlar dondurulmuş sayılır.\n(2) Dondurulan müdür kadro unvanlarının herhangi bir şekilde münhal hale gelmesi durumunda, söz konusu kadrolar bu Yönetmelik hükümlerine uygun olarak belediye meclisi kararı ile iptal edilir.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki ek madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-31"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin ekinde yer alan EK-1, EK-2, EK-3 ve EK-4 ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-07-31",
+  "file": "20260731-9.htm",
+  "issue": "33326",
+  "regulation": "MADEN YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-9.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39873&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "11/12/2022 tarihli ve 32040 sayılı Resmî Gazete’de yayımlanan Maden Yönetmeliğinin 5 inci maddesinin üçüncü fıkrasına “karbondioksit (CO2) gazı,” ibaresinden sonra gelmek üzere “hidrojen (H₂) gazı,” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add_phrase",
+      "place": "üçüncü fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "karbondioksit (CO2) gazı,",
+      "new": "hidrojen (H₂) gazı,",
+      "quote": "11/12/2022 tarihli ve 32040 sayılı Resmî Gazete’de yayımlanan Maden Yönetmeliğinin 5 inci maddesinin üçüncü fıkrasına “karbondioksit (CO2) gazı,” ibaresinden sonra gelmek üzere “hidrojen (H₂) gazı,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 101 inci maddesinin sekizinci fırkasında yer alan “kesinleşmiş bir” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "101",
+      "action": "repeal_phrase",
+      "place": "sekizinci fırkasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "kesinleşmiş bir",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 101 inci maddesinin sekizinci fırkasında yer alan “kesinleşmiş bir” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-31"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-31",
+  "file": "20260731-10.htm",
+  "issue": "33326",
+  "regulation": "VERGİ USUL KANUNU GENEL TEBLİĞİ (SIRA NO: 531)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-10.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38887&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "2/9/2021 tarihli ve 31586 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 531)’nin 5 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) İkinci fıkranın (b) bendi kapsamında verilmesi gereken teminat;\na) Teminatın verileceği tarihin içinde bulunduğu yılda verilmesi gereken ve bir önceki yıla ait olan gelir veya kurumlar vergisi beyannamesinde, 193 sayılı Kanunun mükerrer 121 inci maddesindeki şartları taşımasına bağlı olarak, uyumlu mükelleflere vergi indirimi uygulamasından yararlanma hakkı bulunan mükellefler tarafından beşte bir oranında verilir.\nb) Hakkında sahte veya muhteviyatı itibarıyla yanıltıcı belge düzenleme veya kullanma yönünden vergi inceleme raporu düzenlenen mükellefler tarafından; vergi inceleme raporlarının vergi dairesi kayıtlarına girdiği tarih ile bu raporlarda yer alan hususların kesinleşme tarihi arasındaki sürede beş katı kadar verilir. Söz konusu raporların vergi dairesi kayıtlarına girdiği tarihten sonra mükelleflere tebliğ edilecek bir yazı ile teminatlarını 30 gün içinde tamamlaması istenir.",
+      "quote": "2/9/2021 tarihli ve 31586 sayılı Resmî Gazete’de yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 531)’nin 5 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-31"
+   }
+  ]
+ }
+]

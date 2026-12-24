@@ -1,0 +1,57 @@
+[
+ {
+  "day": "2026-08-24",
+  "file": "20260824-2.htm",
+  "issue": "33350",
+  "regulation": "TÜRK MÜHENDİS VE MİMAR ODALARI BİRLİĞİ ŞEHİR PLANCILARI ODASI SERBEST ŞEHİRCİLİK HİZMETLERİ, BÜRO TESCİL, MESLEKİ DENETİM VE EN AZ ÜCRET YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260824-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15114&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "29/5/2002 tarihli ve 24769 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Şehir Plancıları Odası Serbest Şehircilik Hizmetleri, Büro Tescil, Mesleki Denetim ve En Az Ücret Yönetmeliğinin 8 inci maddesinin birinci fıkrasında yer alan “Ocak” ibaresi “Aralık” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Ocak",
+      "new": "Aralık",
+      "quote": "29/5/2002 tarihli ve 24769 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Şehir Plancıları Odası Serbest Şehircilik Hizmetleri, Büro Tescil, Mesleki Denetim ve En Az Ücret Yönetmeliğinin 8 inci maddesinin birinci fıkrasında yer alan “Ocak” ibaresi “Aralık” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasında yer alan “ve En Az Ücret Tablosuna uygun olarak” ibaresinden önce gelmek üzere “; taraflar arasında imzalanmış sözleşme” ibaresi eklenmiş, aynı fıkraya aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden önce gelmek üzere “…” ibaresi eklenmiş",
+      "old": "ve En Az Ücret Tablosuna uygun olarak",
+      "new": "; taraflar arasında imzalanmış sözleşme",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasında yer alan “ve En Az Ücret Tablosuna uygun olarak” ibaresinden önce gelmek üzere “; taraflar arasında imzalanmış sözleşme” ibaresi eklenmiş, aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "15",
+      "action": "add",
+      "place": "aynı fıkraya aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Mesleki denetim başvurularında, işveren ile Serbest Şehircilik Bürosu arasında akdedilen sözleşmenin bir nüshasının Odaya sunulması zorunludur.",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasında yer alan “ve En Az Ücret Tablosuna uygun olarak” ibaresinden önce gelmek üzere “; taraflar arasında imzalanmış sözleşme” ibaresi eklenmiş, aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-24"
+   }
+  ]
+ }
+]

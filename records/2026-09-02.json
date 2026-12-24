@@ -1,0 +1,277 @@
+[
+ {
+  "day": "2026-09-02",
+  "file": "20260902-1.htm",
+  "issue": "33358",
+  "regulation": "MALTEPE ÜNİVERSİTESİ ÖN LİSANS-LİSANS EĞİTİM ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260902-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=46225&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "28/7/2026 tarihli ve 33323 sayılı Resmî Gazete’de yayımlanan Maltepe Üniversitesi Ön Lisans-Lisans Eğitim Öğretim Yönetmeliğinin 6 ncı maddesi başlığıyla birlikte aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "başlığıyla birlikte aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Burslar ve indirimler\nMADDE 6- (1) Üniversiteye girişte veya eğitime devam ederken sağlanacak öğrenim ücreti burslarının ve diğer indirimlerin kapsam, koşul ve sürelerine ilişkin usul ve esaslar YÖK’ün ve Mütevelli Heyetinin almış olduğu ilgili kararlar doğrultusunda yürütülür.",
+      "quote": "28/7/2026 tarihli ve 33323 sayılı Resmî Gazete’de yayımlanan Maltepe Üniversitesi Ön Lisans-Lisans Eğitim Öğretim Yönetmeliğinin 6 ncı maddesi başlığıyla birlikte aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasında yer alan “(F)” ibaresi “(FF)” şeklinde ve üçüncü fıkrasında yer alan “46 ncı” ibaresi “44 üncü” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "(F)",
+      "new": "(FF)",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasında yer alan “(F)” ibaresi “(FF)” şeklinde ve üçüncü fıkrasında yer alan “46 ncı” ibaresi “44 üncü” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "ve üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "46 ncı",
+      "new": "44 üncü",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasında yer alan “(F)” ibaresi “(FF)” şeklinde ve üçüncü fıkrasında yer alan “46 ncı” ibaresi “44 üncü” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 42 nci maddesinin birinci fıkrasında yer alan “42 nci maddede sayılan” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "42",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "42 nci maddede sayılan",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 42 nci maddesinin birinci fıkrasında yer alan “42 nci maddede sayılan” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “51 inci” ibaresi “50 nci” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "51 inci",
+      "new": "50 nci",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “51 inci” ibaresi “50 nci” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-02"
+   }
+  ]
+ },
+ {
+  "day": "2026-09-02",
+  "file": "20260902-2.htm",
+  "issue": "33358",
+  "regulation": "OSTİM TEKNİK ÜNİVERSİTESİ ÖN LİSANS VE LİSANS EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260902-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=32685&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "28/7/2019 tarihli ve 30845 sayılı Resmî Gazete’de yayımlanan Ostim Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 24 üncü maddesinin dokuzuncu fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace",
+      "place": "dokuzuncu fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) Hastalık sebebi ile Senato tarafından belirlenen esaslara uygun olarak alınmış sağlık raporları ve geçerli bir nedenle yarıyıl ara sınavına giremeyen öğrenci için mazeret sınavı yapılır. Yarıyıl sonu sınavına geçerli bir mazeret nedeniyle giremeyen öğrenci için ayrıca mazeret sınavı yapılmaz bu öğrenci bütünleme sınavına katılır.",
+      "quote": "28/7/2019 tarihli ve 30845 sayılı Resmî Gazete’de yayımlanan Ostim Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 24 üncü maddesinin dokuzuncu fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-02"
+   }
+  ]
+ },
+ {
+  "day": "2026-09-02",
+  "file": "20260902-3.htm",
+  "issue": "33358",
+  "regulation": "Toros Üniversitesi Yenilenebilir Enerji Teknolojileri Eğitimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260902-3.htm",
+  "official": null,
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "19/7/2017 tarihli ve 30128 sayılı Resmî Gazete’de yayımlanan Toros Üniversitesi Yenilenebilir Enerji Teknolojileri Eğitimi Uygulama ve Araştırma Merkezi Yönetmeliğinin adı “Toros Üniversitesi Sürdürülebilirlik Uygulama ve Araştırma Merkezi Yönetmeliği” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "title",
+      "action": "replace",
+      "place": "19/7/2017 tarihli ve 30128 sayılı resmî gazete’de yayımlanan yönetmeliğinin adı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Toros Üniversitesi Sürdürülebilirlik Uygulama ve Araştırma Merkezi Yönetmeliği",
+      "quote": "19/7/2017 tarihli ve 30128 sayılı Resmî Gazete’de yayımlanan Toros Üniversitesi Yenilenebilir Enerji Teknolojileri Eğitimi Uygulama ve Araştırma Merkezi Yönetmeliğinin adı “Toros Üniversitesi Sürdürülebilirlik Uygulama ve Araştırma Merkezi Yönetmeliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-09-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 1 inci maddesinde yer alan “Yenilenebilir Enerji Teknolojileri Eğitimi” ibaresi “Sürdürülebilirlik” olarak değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” olarak değiştirilmiştir",
+      "old": "Yenilenebilir Enerji Teknolojileri Eğitimi",
+      "new": "Sürdürülebilirlik",
+      "quote": "Aynı Yönetmeliğin 1 inci maddesinde yer alan “Yenilenebilir Enerji Teknolojileri Eğitimi” ibaresi “Sürdürülebilirlik” olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-09-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 2 nci maddesinde yer alan “Yenilenebilir Enerji Teknolojileri Eğitimi” ibaresi “Sürdürülebilirlik” olarak değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” olarak değiştirilmiştir",
+      "old": "Yenilenebilir Enerji Teknolojileri Eğitimi",
+      "new": "Sürdürülebilirlik",
+      "quote": "Aynı Yönetmeliğin 2 nci maddesinde yer alan “Yenilenebilir Enerji Teknolojileri Eğitimi” ibaresi “Sürdürülebilirlik” olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-09-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "b) Merkez (SÜRAM) Toros Üniversitesi Sürdürülebilirlik Uygulama ve Araştırma Merkezini,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-09-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 5- (1) Merkezin amaçları şunlardır:\na) Mikro ve makro düzeyde sürdürülebilir büyüme, kalkınma, ekonomik, sosyal ve ekolojik sürdürülebilirlik gibi alanlarda bilgi üretmek, araştırma ve uygulama yapmak.\nb) Sürdürülebilirliğin bir bilim olarak gelişmesi ve uygulamada yaygınlaşmasını sağlama amacıyla faaliyette bulunmak.\nc) Sürdürülebilirlikle ilgili konularda Üniversitede mevcut bilgi ve deneyimlerden yararlanarak teknoloji üretme, geliştirme, mal ve hizmet üretme yoluyla Türkiye’nin bilimsel, teknolojik, kültürel alt yapısının güçlendirilmesine katkı sağlamak.\nç) İlgili mevzuat hükümleri kapsamında sürdürülebilirlikle ilgili konularda eğitim, öğretim vermek, sertifika programları açmak ve yürütmek, danışmanlık hizmeti vermek, derecelendirme ve akreditasyon yapmak, analiz, Ar-Ge ve proje desteği sağlamak ve benzeri yollarla Üniversiteye kaynak yaratmak.\nd) Sürdürülebilirlikle ilgili konularda hem ulusal hem de uluslararası düzeyde araştırmalar ve projeler yapmak, yapılmasını teşvik etmek, kolaylaştırmak.\ne) Toplumun bütün kesimlerinde çevresel, ekonomik ve sosyal sürdürülebilirlik konusunda farkındalık oluşturmak, sürdürebilirlik bilincinin yükselmesi, benimsenmesi ve uygulamaya yansımasına hizmet edecek faaliyetlerde bulunmak.\nf) Sürdürebilirlikle ilgili konularda hem ulusal hem de uluslararası kurum, kuruluş ve araştırmacılar ile iş birliği yapmak.\ng) Merkezin olanakları, vizyonu, stratejileri ve amacı çerçevesinde sosyal sorumluluk projeleri gerçekleştirmek.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-09-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 6- (1) Merkezin faaliyet alanları şunlardır:\na) İlgili mevzuat hükümleri kapsamında ulusal ve uluslararası düzeyde sürdürülebilirlik ile ilgili konuları ve sorunları incelemek, araştırma, proje ve atölye çalışmaları yapmak, konferans, çalıştay, seminer, sempozyum, kongre ve benzeri bilimsel faaliyetleri düzenlemek, tasarım/model oluşturmak, ölçek, değerlendirme ve derecelendirme kriterleri geliştirmek, uygulamak ve akreditasyon yapmak, danışmanlık hizmeti vermek, analiz, Ar-Ge hizmeti ve proje desteği sağlamak.\nb) İlgili mevzuat hükümleri kapsamında sürdürülebilirlikle ilgili konularda, uzmanların katkısıyla, kısa ve/veya uzun dönemli ulusal ve/veya uluslararası düzeyde eğitim faaliyetleri düzenlemek, yürütmek, yürütülmesini sağlamak ve mevcut eğitim programlarına destek vermek, sertifika programları açmak ve devam ettirmek.\nc) Sürdürülebilirlikle ilgili konulardaki çalışmalara ve ilgili kuruluşlar arasındaki koordinasyona yardımcı olmak, sürdürülebilirlikle ilişkili her türlü kurum, kuruluş, kişi topluluğu ve bireyler arasında karşılıklı bilgi ve deneyim paylaşımı sağlamak.\nç) Çevresel, sosyal ve ekonomik sürdürülebilirlik alanlarındaki sorunları gidermeye hizmet edebilecek araştırma ve projelerin yapılmasını, bunların devamının yaşama geçirilmesini özendirmek, bu amaca hizmet eden yarışmalar düzenlemek ve ödüller vermek.\nd) Merkezin faaliyet alanları ile ilgili konularda yayım yapmak.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-09-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Danışma Kurulu; Merkezin faaliyet alanları ile ilgili çalışmaları bulunan kamu ve özel sektör kurum ve kuruluş temsilcileri ve uzmanlar arasından istekleri halinde, Yönetim Kurulunun önerisi üzerine Rektör tarafından üç yıllık süre ile görevlendirilen en fazla on üyeden oluşur. Bu üyelerin görev süreleri ve yeniden görevlendirilmeleri, Yönetim Kurulu üyeleri ile aynı şekilde olur. Danışma Kurulu Müdürün çağrısı üzerine toplanır.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-09-02"
+   }
+  ]
+ },
+ {
+  "day": "2026-09-02",
+  "file": "20260902-4.htm",
+  "issue": "33358",
+  "regulation": "UŞAK ÜNİVERSİTESİ DİŞ HEKİMLİĞİ FAKÜLTESİ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260902-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21526&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "5/5/2016 tarihli ve 29703 sayılı Resmî Gazete’de yayımlanan Uşak Üniversitesi Diş Hekimliği Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinin 19 uncu maddesinin on dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "19",
+      "action": "replace",
+      "place": "on dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(14) Öğretim elemanları sınav sonuçlarını sınavların bittiği en son tarihten itibaren; ara sınavda yedi, yarıyıl/yılsonu sınavında üç, bütünleme sınavında iki takvim günü içinde ilan etmek ve sınav evrakını on beş takvim günü için ilgili birime teslim etmek zorundadırlar. Sınavlara ilişkin belge ve tutanaklar ilgili birimce en az iki yıl saklanır.",
+      "quote": "5/5/2016 tarihli ve 29703 sayılı Resmî Gazete’de yayımlanan Uşak Üniversitesi Diş Hekimliği Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinin 19 uncu maddesinin on dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-02"
+   }
+  ]
+ }
+]

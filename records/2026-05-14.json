@@ -1,0 +1,46 @@
+[
+ {
+  "day": "2026-05-14",
+  "file": "20260514-1.htm",
+  "issue": "33253",
+  "regulation": "YAPI MÜTEAHHİTLERİNİN SINIFLANDIRILMASI VE KAYITLARININ TUTULMASI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260514-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=31301&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "2/3/2019 tarihli ve 30702 sayılı Resmî Gazete’de yayımlanan Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmeliğin geçici 6 ncı maddesinde yer alan “30/11/2025” ibaresi “31/12/2026” olarak değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 6",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” olarak değiştirilmiştir",
+      "old": "30/11/2025",
+      "new": "31/12/2026",
+      "quote": "2/3/2019 tarihli ve 30702 sayılı Resmî Gazete’de yayımlanan Yapı Müteahhitlerinin Sınıflandırılması ve Kayıtlarının Tutulması Hakkında Yönetmeliğin geçici 6 ncı maddesinde yer alan “30/11/2025” ibaresi “31/12/2026” olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-14"
+   }
+  ]
+ },
+ {
+  "day": "2026-05-14",
+  "file": "20260514-3.htm",
+  "issue": "33253",
+  "regulation": "YÜKSEK SEÇİM KURULU MEMUR SINAV, ATAMA, YER DEĞİŞTİRME VE NAKİL YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260514-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24399&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "18/2/2018 tarihli ve 30336 sayılı Resmî Gazete’de yayımlanan Yüksek Seçim Kurulu Memur Sınav, Atama, Yer Değiştirme ve Nakil Yönetmeliğinin Ekinde yer alan listenin Bursa, Eskişehir, Kırşehir ve Yalova bölümlerine sırasıyla aşağıdaki sıralar eklenmiştir.",
+    "changes": []
+   }
+  ]
+ }
+]

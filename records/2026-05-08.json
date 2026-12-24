@@ -1,0 +1,496 @@
+[
+ {
+  "day": "2026-05-08",
+  "file": "20260508-14.htm",
+  "issue": "33247",
+  "regulation": "TEKNOLOJİ HAMLESİ PROGRAMI UYGULAMA USUL VE ESASLARI TEBLİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260508-14.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=33795&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "18/9/2019 tarihli ve 30892 sayılı Resmî Gazete’de yayımlanan Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliğinin 3 üncü maddesinin birinci fıkrasının (cc) ve (çç) bentleri aşağıdaki şekilde değiştirilmiş, aynı fıkranın (dd) bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "birinci fıkrasının (cc) ve (çç) bentleri aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "cc) Üretime yönelik yatırım süreci: Teşvik belgesi kapsamında yatırım olarak değerlendirilen faaliyetleri ve/veya KOSGEB’in ilgili programı kapsamında sağladığı proje desteklerine konu olan faaliyetleri içeren yatırım projesi sürecini,\nçç) Yatırım projesi: Öncelikli Ürün Listesindeki ürünlere ilişkin; teşvik belgesi kapsamında yatırım olarak değerlendirilen faaliyetleri ve/veya TÜBİTAK ile KOSGEB’in ilgili programları kapsamında sağladığı proje desteklerine konu olan faaliyetleri içeren projeyi,",
+      "quote": "18/9/2019 tarihli ve 30892 sayılı Resmî Gazete’de yayımlanan Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliğinin 3 üncü maddesinin birinci fıkrasının (cc) ve (çç) bentleri aşağıdaki şekilde değiştirilmiş, aynı fıkranın (dd) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "3",
+      "action": "repeal",
+      "place": "aynı fıkranın (dd) bendi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "18/9/2019 tarihli ve 30892 sayılı Resmî Gazete’de yayımlanan Teknoloji Hamlesi Programı Uygulama Usul ve Esasları Tebliğinin 3 üncü maddesinin birinci fıkrasının (cc) ve (çç) bentleri aşağıdaki şekilde değiştirilmiş, aynı fıkranın (dd) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin üçüncü bölümünün başlığı “Komite, Program Yönetimi, Proje Komisyonu, Proje Paydaşı, Ar-Ge Yüklenicisi ve Proje Grubu” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "section heading",
+      "action": "replace",
+      "place": "aynı tebliğin üçüncü bölümünün başlığı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Komite, Program Yönetimi, Proje Komisyonu, Proje Paydaşı, Ar-Ge Yüklenicisi ve Proje Grubu",
+      "quote": "Aynı Tebliğin üçüncü bölümünün başlığı “Komite, Program Yönetimi, Proje Komisyonu, Proje Paydaşı, Ar-Ge Yüklenicisi ve Proje Grubu” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 6 ncı maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Komite tarafından destek başvurusunun kabulüne ya da reddine ilişkin kararlar, 13/C maddesinde belirtilen kriterler üzerinden puanlama yöntemiyle alınır. Karar verilecek diğer hususlar için oy çokluğu aranır. Oyların eşitliği durumunda ise Komite Başkanının oyu yönünde çoğunluk sağlanmış sayılır.",
+      "quote": "Aynı Tebliğin 6 ncı maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 8 inci maddesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Tebliğin 8 inci maddesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 8/A maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8/a",
+      "action": "replace",
+      "place": "birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Program kapsamında kesin başvurusu tamamlanan projeler için Komite tarafından beş üyeden oluşan proje komisyonları oluşturulur. Proje komisyonları, başvuruların nitelik ve niceliğine bağlı olarak sektör, proje ölçeği, proje sayısı gibi kıstaslara göre ihtiyaç adedince teşekkül ettirilir. Proje komisyonu üyeleri bir tanesi başkan olacak şekilde asıl görevlerini devam ettirmek kaydıyla en az birer temsilci TÜBİTAK, KOSGEB ve TUYSGM tarafından olmak üzere Bakanlık ve/veya bağlı/ilgili kuruluşların çalışanları arasından ve ihtiyaç görülmesi halinde bağımsız değerlendiriciler arasından belirlenir.\n(2) Proje komisyonu üyeleri, görevlendirildikleri projeye/projelere ilişkin ön değerlendirme kararını oluşturur ve Program Portaline yükler. Ön değerlendirme kararlarına itiraz edilmesi veya Komitenin talep etmesi halinde proje komisyonu, projelere ilişkin ön değerlendirme kararlarını Komiteye sunar. Proje komisyonu üyeleri, ön değerlendirme aşamasını geçmiş olan projeler için proje değerlendirme sürecinde Komite değerlendirmesi öncesinde, üyelerin değerlendirme ve görüşlerini içeren komisyon raporunu oluşturur ve Program Portaline yükler. Proje komisyonunun sekretarya hizmetleri proje koordinatörü tarafından sağlanır. Proje komisyonunun rapor oluşturma sürecine dayanak teşkil eden ve doğrudan proje komisyonu tarafından talep edilmiş veya edinilmiş ek bilgi ve belgelerin de proje koordinatörü vasıtasıyla Program Portaline ve proje dosyasına eklenmesi zorunludur. Bakanlık veya KOSGEB personeli ile bağımsız değerlendiriciler arasından Komite tarafından görevlendirilen proje komisyonu üyeleri, komisyonlarının görev alanına giren ve Ar-Ge desteği talebi olan projeler için ilgili projenin Ar-Ge bileşeninin ekonomik yarara dönüşme potansiyelinin değerlendirilmesi amacıyla TÜBİTAK tarafından görevlendirilebilir.",
+      "quote": "Aynı Tebliğin 8/A maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 9 uncu maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Başvuru sahibi ile proje paydaşı arasındaki iş birliği 13/C maddesinin birinci fıkrasının (j) bendi kapsamında Komitenin değerlendirmesinde bir puanlama kriteri olarak dikkate alınır. Komite, projenin paydaş eşliğinde yürütülmesi koşulu ile destek kararı verebilir. Bu durumda, başvuru sahibinin proje kapsamında belirlediği paydaş(lar) ile aralarındaki iş birliğine dair uzlaşı protokolü ve paydaş beyan formu sunması gerekir.",
+      "quote": "Aynı Tebliğin 9 uncu maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 10 uncu maddesinin dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(9) Başvuruda, Bakanlığa sunulan bilgi, belge ve raporlar TÜBİTAK ve KOSGEB değerlendirme süreçlerinde de kullanılabilir. Projelerin Komite değerlendirmesine sunulması öncesinde yapılan detaylı incelemelerde, bu Tebliğde ve/veya çağrı planında yer alan koşulları sağlayamadığı tespit edilen başvurular, Genel Müdürlük tarafından Program Portali ve KEP adresi aracılığıyla değerlendirme dışı bırakılır. Genel Müdürlük tarafından bu madde hükümlerine göre yatırım projesi değerlendirme dışı bırakılan başvuru sahipleri, kararın kendilerine tebliğinden itibaren on beş iş günü içerisinde Genel Müdürlüğe itirazda bulunabilir. Bu kapsamda yapılan itirazlar, Genel Müdürlük tarafından değerlendirilerek karara bağlanır.",
+      "quote": "Aynı Tebliğin 10 uncu maddesinin dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 13 üncü maddesinin birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Program kapsamında kesin başvurusu tamamlanan projelerin her biri için proje komisyonu tarafından, sunulan proje içeriği dikkate alınarak aşağıdaki kriterlere göre ön değerlendirme kararı verilir:\na) Projenin sektördeki emsal ürün özellikleri ve iyi uygulama örnekleri dikkate alınarak hazırlanmış olması.\nb) Projenin belirlenen formata ve proje sistematiğine uygun ve tutarlı hazırlanmış olması.\nc) Proje kapsamında üretilmesi hedeflenen ürünün ve proje içeriğinin çağrı planıyla uyumlu olması.\nç) Aynı proje konusunda yatırımcıya ait başvuru tarihi itibarıyla açık teşvik belgesi bulunma durumu.\n(2) Proje komisyonu tarafından projenin bütçe ve kapsamı değişmeksizin proje önerisindeki açıklamaların detaylandırılması veya eksik belgelerin tamamlatılması amacıyla fizibilite dokümanlarının belirtilen eksiklikler doğrultusunda güncellenmesine yönelik revizyon kararı alınabilir. Revizyon kararı alınması durumunda talep edilen revizyonların yerine getirilmesi için yatırımcıya 5 günden az olmamak kaydıyla 15 güne kadar süre verilebilir.",
+      "quote": "Aynı Tebliğin 13 üncü maddesinin birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 13/B maddesinin yedinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "13/b",
+      "action": "replace",
+      "place": "yedinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(7) Proje komisyonları, projelerin Tebliğ hükümlerine uygunluğunu esas alacak şekilde bu maddede belirtilen inceleme ve değerlendirmeler ışığında komisyon raporlarını oluşturur. Komisyon üyeleri yürüttükleri görevler açısından komisyon başkanına, komisyon başkanı ise Komiteye karşı sorumludur.",
+      "quote": "Aynı Tebliğin 13/B maddesinin yedinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 18 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Yatırım sürecinde teşvik belgeli yatırımcıların izleme ekspertizi yılda bir kez TUYSGM tarafından yapılır veya 9903 sayılı Karar kapsamında tamamlama ekspertizi için görevlendirilen kurum ve kuruluşlara yaptırılır. İlgili projeden sorumlu olan proje koordinatörü de izleme döneminde izleme ekspertizi çalışmalarında yer alabilir. 9903 sayılı Karar kapsamında yatırım ilerleme raporunun sunulmuş olması bu Tebliğ kapsamındaki izleme gerekliliklerini ortadan kaldırmaz. Ancak ilgili izleme döneminde ibraz edilmiş olan yatırım ilerleme raporu da hazırlanan izleme belgesi ile birlikte TUYSGM tarafından Genel Müdürlüğe iletilir.",
+      "quote": "Aynı Tebliğin 18 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 21 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Yatırım projesi kapsamında öngörülen üretime yönelik yatırım süresinin bitiminden sonra yatırımcı, üç ay içerisinde projenin tamamlanma durumu konusunda karar alınması talebiyle Program Portali üzerinden başvuruda bulunur. Yatırımcının bu süre zarfında başvuruda bulunmaması halinde, Genel Müdürlük tarafından resen tamamlama süreci başlatılır. Desteklere konu olan ilgili yatırım unsurlarının hedeflere uygun olarak tamamlanma durumu, sorumlu bulunulan desteklere göre TUYSGM ve/veya KOSGEB tarafından yerinde inceleme yapılarak tespit edilir. İlgili projeden sorumlu olan proje koordinatörü tamamlama ekspertizine katılabilir. Program kapsamında teşvik belgesi düzenlenmemiş olan projeler için Komite kararında belirlenen kapasitenin sağlanma durumuna ilişkin tespit yeminli mali müşavir raporuna istinaden Genel Müdürlük tarafından yapılır. TUYSGM veya TUYSGM tarafından 9903 sayılı Karar kapsamında görevlendirilecek birim, kurum ve kuruluşlar ile yeminli mali müşavir raporuna istinaden Genel Müdürlük tarafından başarısızlıkla tamamlandığı tespit edilen projeler, Program kapsamından çıkarılır. Bu projeler arasından teşvik belgesi bulunanlar için, TUYSGM tarafından değerlendirme yapılarak diğer teşvik uygulamalarından yatırımın niteliklerine göre en uygun görülen program kapsamında teşvik belgesi düzenlenebilir. Bu durumda olan projeler için, tabi oldukları yeni teşvik uygulamasına kıyasla Program kapsamında fazladan sağlanmış olan destek unsurları ilgili mevzuat hükümlerine göre geri alınır. Yeni bir teşvik uygulamasına geçirilmeyerek belgesi sonlandırılan yatırımlar için ise ilgili mevzuat hükümleri çerçevesinde sağlanan destekler geri alınır.",
+      "quote": "Aynı Tebliğin 21 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   }
+  ]
+ },
+ {
+  "day": "2026-05-08",
+  "file": "20260508-15.htm",
+  "issue": "33247",
+  "regulation": "YEŞİL DÖNÜŞÜM PROGRAMI UYGULAMA USUL VE ESASLARI TEBLİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260508-15.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40880&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "26/7/2024 tarihli ve 32613 sayılı Resmî Gazete’de yayımlanan Yeşil Dönüşüm Programı Uygulama Usul ve Esasları Tebliğinin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 3- (1) Bu Tebliğde geçen;\na) Bakanlık: Sanayi ve Teknoloji Bakanlığını,\nb) Başvuru Değerlendirme Raporu: Proje hedefleri ile yeşil dönüşüm uygulamaları arasındaki uygunluk ile yatırım unsurlarının proje hedeflerine katkısının değerlendirilmesini içeren ve değerlendirici tarafından program portali üzerinden oluşturulan raporu,\nc) Çağrı: Bakanlık tarafından belirlenen plan çerçevesinde çağrı koşullarını, başvuru ve değerlendirme süreçlerine ilişkin bilgileri ve çağrı takvimini içeren duyuruyu,\nç) Değerlendirici: Değerlendirici Listesinden, projeye ilişkin değerlendirme, izleme, revizyon ve nihai durum ölçümü aşamalarında görevlendirilen kurumu,\nd) Değerlendirici Listesi: Yeşil dönüşüm uygulamalarında yetkin, akredite veya yetkilendirilmiş kurumlar ile TÜBİTAK MAM ve TSE arasından seçilmek üzere değerlendirici olarak görevlendirilebilecek kurumların yer aldığı, Genel Müdürlükçe oluşturularak program portalinde yayımlanan listeyi,\ne) E-TUYS: Elektronik Teşvik Uygulama ve Yabancı Sermaye Bilgi Sistemini,\nf) Gelişme raporu: Projenin ilerleme durumunun izlenmesinde kullanılmak üzere yatırımcı tarafından Genel Müdürlüğün belirleyeceği formatta hazırlanacak raporu,\ng) Genel Müdürlük: Stratejik Araştırmalar ve Verimlilik Genel Müdürlüğünü,\nğ) Karar: 29/5/2025 tarihli ve 9903 sayılı Cumhurbaşkanı Kararıyla yürürlüğe konulan Yatırımlarda Devlet Yardımları Hakkında Kararı,\nh) Kullanıcı: Yatırımcı tarafından Yatırım Teşvik Belgesi işlemlerinin elektronik ortamda yürütülmesine ilişkin mevzuat hükümleri çerçevesinde yetkilendirilmiş gerçek kişiyi,\nı) Program: Yeşil Dönüşüm Programını,\ni) Program portali: Programa ilişkin tüm süreçlerin yürütülmesi ile bilgilendirme ve raporlamaların yapılmasını sağlamak amacıyla Bakanlık tarafından geliştirilen internet tabanlı uygulamayı,\nj) Proje: İmalat sanayinde faaliyet gösteren üretim tesisi ve yardımcı birimlerle sınırlı kalmak kaydıyla, belirlenen proje hedeflerine ulaşmak üzere yeşil dönüşüm yol haritasında yer verilen beş yıllık yeşil dönüşüm uygulamalarını içeren projeyi,\nk) TSE: Türk Standardları Enstitüsünü,\nl) TUYSGM: Teşvik Uygulama ve Yabancı Sermaye Genel Müdürlüğünü,\nm) TÜBİTAK MAM: Türkiye Bilimsel ve Teknolojik Araştırma Kurumu Marmara Araştırma Merkezini,\nn) Yatırım Teşvik Belgesi: Karar kapsamında verilen teşvik belgesini,\no) Yatırımcı: Programa başvuran Türkiye’de yerleşik sermaye şirketini,\nö) Yeşil dönüşüm ekibi: Yeşil dönüşüm yol haritasının hazırlanması, uygulanması ve izlenmesi süreçlerinde rol almak üzere yatırımcı tarafından oluşturulan en az üç kişiden oluşan ekibi,\np) Yeşil dönüşüm lideri: Yeşil dönüşüm ekibinin süreçlerini koordine edecek ve tesis bünyesinde yeşil dönüşüm kültürünün yerleşmesini sağlayacak, yatırımcının bordrolu çalışanı, ortağı veya Yönetim Kurulu üyesi olan ve yatırımcı tarafından yetkilendirilen gerçek kişiyi,\nr) Yeşil Dönüşüm Merkezi Belgesi: Program kapsamında proje başvurusu uygun bulunarak Yatırım Teşvik Belgesi düzenlenen tesislere yeşil dönüşüm yol haritası süresince geçerli olmak üzere Bakanlık tarafından verilen belgeyi,\ns) Yeşil dönüşüm uygulamaları: Belirlenen proje hedefine ulaşmaya yönelik olarak yatırımcı tarafından gerçekleştirilen uygulamaları,\nifade eder.",
+      "quote": "26/7/2024 tarihli ve 32613 sayılı Resmî Gazete’de yayımlanan Yeşil Dönüşüm Programı Uygulama Usul ve Esasları Tebliğinin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin ikinci bölümünün başlığı “Yeşil Dönüşüm Yol Haritası ve Proje Hedefi” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "section heading",
+      "action": "replace",
+      "place": "aynı tebliğin ikinci bölümünün başlığı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Yeşil Dönüşüm Yol Haritası ve Proje Hedefi",
+      "quote": "Aynı Tebliğin ikinci bölümünün başlığı “Yeşil Dönüşüm Yol Haritası ve Proje Hedefi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 4 üncü maddesi başlığıyla birlikte aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "başlığıyla birlikte aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Yeşil dönüşüm yol haritası\nMADDE 4- (1) Yatırımcı yeşil dönüşüm stratejisi çerçevesinde tesis bazında yürüteceği yeşil dönüşüm uygulamalarını içeren beş yıllık yeşil dönüşüm yol haritasını başvuru esnasında program portali üzerinden iletir. Yeşil dönüşüm yol haritası şablonu, Bakanlık tarafından çağrıda ilan edilir.\n(2) Yeşil dönüşüm yol haritası yatırımcının beş yıllık süre içerisinde hayata geçirmeyi planladığı yeşil dönüşüm uygulamalarını içermelidir.\n(3) Yeşil dönüşüm yol haritasının uygulanması ve ilgili süreçlerin koordinasyonunun sağlanması sorumluluğu yeşil dönüşüm ekibindedir. Yatırımcı tarafından yeşil dönüşüm ekibi içerisinden bir yeşil dönüşüm lideri seçilir. Genel Müdürlükçe programa ilişkin olarak gerçekleştirilecek bilgilendirmeler kullanıcı ve yeşil dönüşüm liderine yapılır. Yeşil dönüşüm ekibini oluşturan kişilerin bilgileri yatırımcı tarafından portale yüklenir. Yatırımcının talep etmesi halinde yeşil dönüşüm lideri Genel Müdürlük onayı ile değiştirilebilir.",
+      "quote": "Aynı Tebliğin 4 üncü maddesi başlığıyla birlikte aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 5 inci maddesinin birinci, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "birinci, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Yatırımcı yeşil dönüşüm yol haritasında, başvuruda bulunduğu proje için miktarsal veya oransal olarak somut ve ölçülebilir iyileştirmeler içeren proje hedeflerini belirler.",
+      "quote": "Aynı Tebliğin 5 inci maddesinin birinci, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 6 ncı maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Program kapsamında başvuruların alınması, projelerin değerlendirilmesi, izleme ve revizyon süreçleri ile projelere ilişkin karar alınması iş ve işlemleri, bilgi akışı ve iletişim, program portali aracılığıyla Genel Müdürlük tarafından yürütülür.",
+      "quote": "Aynı Tebliğin 6 ncı maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 7 nci maddesinin beşinci ve altıncı fıkraları yürürlükten kaldırılmış, yedinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "repeal",
+      "place": "beşinci ve altıncı fıkraları yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Tebliğin 7 nci maddesinin beşinci ve altıncı fıkraları yürürlükten kaldırılmış, yedinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "7",
+      "action": "replace",
+      "place": "yedinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(7) Program kapsamında yatırımcı adına başvuru kullanıcı tarafından yapılır.",
+      "quote": "Aynı Tebliğin 7 nci maddesinin beşinci ve altıncı fıkraları yürürlükten kaldırılmış, yedinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 8 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Proje başvurularının değerlendirme sürecinde Genel Müdürlük tarafından oluşturularak program portalinde yayımlanan Değerlendirici Listesinde yer alan değerlendiriciler görev alır.",
+      "quote": "Aynı Tebliğin 8 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 9 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 9- (1) Desteklenecek projelerde; program amaçlarına hizmet etme, ölçülebilir proje hedefleri içerme, yeşil dönüşüm uygulamalarından oluşma ve çağrıda yer alan şartları karşılama koşulu aranır.\n(2) Proje başvurusunun Genel Müdürlük tarafından şekil yönünden incelenmesi neticesinde, şayet varsa projede tespit edilen eksikliklerin giderilmesi için yatırımcıya program portali üzerinden bilgilendirme yapılarak beş iş gününden az ve yirmi iş gününden fazla olmamak kaydıyla düzeltme süresi verilir. Eksiklikleri bildirilen süre içerisinde tamamlanmayan başvurular, program portali aracılığıyla değerlendirme dışı bırakılır.\n(3) Düzeltme süresi içerisinde tamamlanan başvurularda şekil yönünden eksiklikler olduğu tespit edilmişse yeniden düzeltme verilebilir. Yapılan inceleme sonucunda halen programın koşullarına uygun olmadığı tespit edilen projeler program portali aracılığıyla değerlendirme dışı bırakılır.\n(4) Program portali üzerinden başvurusu onaylanan projeler için Genel Müdürlükçe belirlenen değerlendirici tarafından program portali üzerinden Başvuru Değerlendirme Raporu hazırlanır. Değerlendirici, kendisine proje atandığı tarihten itibaren yirmi iş günü içerisinde Başvuru Değerlendirme Raporunu tamamlar.\n(5) Değerlendirme, aşağıdaki kriterler doğrultusunda yapılır:\na) Proje kapsamında gerçekleştirilecek yeşil dönüşüm uygulamalarının bu alandaki ulusal ve uluslararası mevzuat ile iyi uygulamalar dikkate alınarak oluşturulması.\nb) Projenin sektördeki öncelikler, yenilikçi uygulama örnekleri ve yeni geliştirilmiş teknolojileri içermesi.\nc) Proje hedeflerinin, ilgili alanda gerçekleştirilebilecek potansiyel iyileştirme alanları dikkate alındığında belirgin, ölçülebilir, kıyaslanabilir ve gerçekçi olarak belirlenmiş olması.\nç) Proje hedeflerinin, gerçekleştirilmesi öngörülen yeşil dönüşüm uygulamaları ve destek kapsamına alınması talep edilen yatırım unsurlarıyla uyumu.\nd) Proje hedeflerine ulaşmak üzere gerçekleştirilen yeşil dönüşüm uygulamalarının diğer performans göstergelerinde olumsuz etkiye neden olmaması.\ne) Yatırımcı tarafından belirtilen performans göstergelerine yönelik ölçümün yöntemi ve raporlamasına ilişkin unsurların doğruluk ve yeterlilik düzeyi.\n(6) Genel Müdürlük, Başvuru Değerlendirme Raporunu göz önünde bulundurarak projelere ilişkin değerlendirme kararını oluşturur ve program portali üzerinden yatırımcıya iletir. Revizyon yönünde değerlendirme yapılan başvurulara ilişkin yatırımcıya, bildirilen eksiklik ya da uygunsuzlukların giderilmesi için yirmi iş günü süre verilir. Bildirim tarihinden itibaren Genel Müdürlük tarafından verilen süre içerisinde revizyonu gerçekleştirmeyen yatırımcının başvurusu reddedilir.\n(7) Revizyon yönünde değerlendirme yapılan başvurular, Başvuru Değerlendirme Raporunu hazırlayan değerlendiricilere yönlendirilir. Değerlendirici, projenin kendisine atandığı tarihten itibaren on iş günü içerisinde program portali üzerinden değerlendirmesini tamamlar.\n(8) Reddedilen projeler için programa aynı içerikle bir yıl içinde tekrar başvuru yapılamaz.\n(9) Projesi reddedilen başvuru sahipleri, kararın kendilerine tebliğinden itibaren on beş iş günü içerisinde Genel Müdürlüğe itirazda bulunabilir. Bu kapsamda yapılan itirazlar, Genel Müdürlük tarafından yirmi iş günü içerisinde değerlendirilerek karara bağlanır.\n(10) Genel Müdürlük tarafından uygun bulunan proje başvuruları Yatırım Teşvik Mevzuatı kapsamında değerlendirilmek üzere TUYSGM’ye iletilir.\n(11) TUYSGM tarafından Yatırım Teşvik Belgesi düzenlenen tesislere, Belgenin düzenlendiği tarihten itibaren beş yıl süreyle geçerli olmak üzere, program portali üzerinden Yeşil Dönüşüm Merkezi Belgesi verilir.\n(12) Yatırım Teşvik Belgesi alan projeler için başlangıç tarihi, yatırımcının program portali üzerinden başvuru yaptığı tarihtir. Başvuru tarihi ile Yatırım Teşvik Belgesinin düzenlenme tarihi arasında geçen süre, beş yıllık yeşil dönüşüm yol haritası süresine ilave edilerek Yatırım Teşvik Belgesinin süresi belirlenir.",
+      "quote": "Aynı Tebliğin 9 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 10 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 10- (1) Desteklenecek projeler, imalat sanayinde faaliyet gösteren üretim tesisi ve yardımcı birimlerle sınırlı kalmak kaydıyla proje hedeflerini gerçekleştirmeye yönelik modernizasyon veya entegrasyon yatırımı kapsamında yapılacak arazi-arsa alımı, bina-inşaat harcaması, makine ve teçhizat alımı ile diğer harcamaları içerebilir. Meskûn mahalde yer alıp programın amaçlarına hizmet eden yeşil dönüşüm iyileştirmeleri sağlayacak şekilde meskûn mahal dışına taşınacak tesisler için de programa başvuru yapılabilir.\n(2) Program kapsamında yeşil dönüşüm sürecinde kullanılacak teknoloji ve ürünlerin geliştirilmesi veya üretilmesine yönelik Ar-Ge veya yatırım faaliyetleri için destek sağlanmaz. Kararın 9 uncu maddesinin birinci fıkrasının (e) bendi kapsamında yapılacak olan güneş veya rüzgâr enerjisine dayalı elektrik üretim tesisi yatırımlarına program kapsamında düzenlenecek Yatırım Teşvik Belgesinde yer verilemez.",
+      "quote": "Aynı Tebliğin 10 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 11 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 11- (1) Program kapsamında Yatırım Teşvik Belgesi düzenlenen projeler için Karar kapsamında tanımlanan destekler sağlanır.\n(2) Asgari sabit yatırım tutarının öncelikli yatırımlar teşvik sistemi kapsamında yapılacak başvurular için Kararın 5 inci maddesinin ikinci fıkrasında belirtilen; stratejik hamle programı kapsamında yapılacak başvurular için Kararın 8 inci maddesinin sekizinci fıkrasında belirtilen ve Kararın 5 inci maddesinin onuncu fıkrasına göre güncellenmiş tutarda olması gerekir.\n(3) 9 uncu madde kapsamında Genel Müdürlük tarafından uygun bulunan proje başvuruları için yeşil dönüşüm açısından ayrı bir değerlendirme yapılmaksızın TUYSGM tarafından Karar hükümleriyle uyumlu olacak şekilde Yatırım Teşvik Belgesi düzenlenir. Yatırım Teşvik Belgesi kapsamında sağlanacak devlet yardımlarına ilişkin iş ve işlemler, ilgili mevzuat çerçevesinde TUYSGM tarafından yürütülür.",
+      "quote": "Aynı Tebliğin 11 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 12 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 12- (1) Yatırımcı her bir takvim yılında gerçekleştirdiği yeşil dönüşüm uygulamalarına ilişkin gelişme raporunu, takip eden takvim yılının ocak ayının sonuna kadar Portal üzerinden Genel Müdürlüğe bildirmekle yükümlüdür.\n(2) Genel Müdürlük gerekli gördüğünde, yatırımcının yeşil dönüşüm uygulamalarını yerinde incelemek üzere değerlendirici görevlendirebilir. Şayet varsa Karar kapsamında sunulan ve TUYSGM tarafından Genel Müdürlüğe iletilen yatırım ilerleme raporu izleme sürecinde değerlendirici tarafından dikkate alınır.",
+      "quote": "Aynı Tebliğin 12 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 13 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 13- (1) Program kapsamında düzenlenmiş olan Yatırım Teşvik Belgesine yönelik revizyon talepleri E-TUYS üzerinden yapılır ve sistem aracılığıyla program portaline aktarılır. Genel Müdürlük tarafından yatırımcının belirlemiş olduğu proje hedefleri ile bu hedeflere ulaşmak için gerçekleştirmeyi öngördüğü yeşil dönüşüm uygulamalarına etki edecek mahiyette olmadığı değerlendirilen revizyon talepleri Karar hükümleri doğrultusunda işlem yapmak üzere TUYSGM’ye iletilir.\n(2) Proje hedefleri ve yeşil dönüşüm uygulamalarına etki edecek mahiyette olduğu değerlendirilen revizyon taleplerine ilişkin olarak Genel Müdürlükçe belirlenen değerlendiriciden görüş alınır. Değerlendirici, revizyon taleplerine ilişkin görüşlerini Genel Müdürlük tarafından kendisine verilen süre içerisinde program portali üzerinden iletir.",
+      "quote": "Aynı Tebliğin 13 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 14 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 14- (1) Proje kapsamında öngörülen yatırım süresinin bitiminden itibaren otuz iş günü içerisinde; Genel Müdürlük tarafından belirlenen değerlendirici tarafından nihai durum ölçümü yapılarak değerlendirici tarafından program portaline yüklenir ve yatırımcı tarafından onaylanır. Bu süre içerisinde nihai durum ölçümü sonuçları iletilmeyen projeler program kapsamından çıkarılır.\n(2) Her bir proje hedefi bazında, öngörülen proje hedeflerinde en az yüzde yetmiş beş oranında gerçekleşme sağlanması ve varsa başvuru anında yürürlükteki ilgili ulusal mevzuat gereği erişilmesi zorunlu olan eşik değerlerin ötesine geçilmesi esastır.\n(3) Belirlenen proje hedeflerine ulaşılıp ulaşılmadığı, mevcut durum ile nihai durum ölçüm bilgileri karşılaştırılarak ve değerlendirici görüşü de dikkate alınarak Genel Müdürlük tarafından belirlenir ve TUYSGM’ye bildirilir.\n(4) Belirlenen hedeflere ulaşan projelerin tamamlama işlemleri, 21/6/2025 tarihli ve 32933 sayılı Resmî Gazete’de yayımlanan Yatırımlarda Devlet Yardımları Hakkında Kararın Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2025/1) hükümleri uyarınca TUYSGM tarafından yürütülür.\n(5) Belirlenen hedeflere ulaşamayan projeler, program kapsamından çıkarılır. Program kapsamından çıkarılan projeler için, TUYSGM tarafından değerlendirme yapılarak diğer teşvik uygulamalarından yatırımın niteliklerine göre en uygun görülen program kapsamında Yatırım Teşvik Belgesi düzenlenebilir. Bu durumda olan projeler için tabi oldukları yeni teşvik uygulamasına kıyasla program kapsamında fazladan sağlanmış olan destek unsurları ilgili mevzuat hükümlerine göre geri alınır. Yeni bir teşvik uygulamasına geçirilmeyerek teşvik belgesi sonlandırılan yatırımlar için ise ilgili mevzuat hükümleri çerçevesinde sağlanan destekler geri alınır.\n(6) Proje hedeflerine beş yıldan daha önce ulaşmış olan yatırımcılar tamamlama başvurusunda bulunabilir. Bu durumda tamamlama işleminin sonuçlandırılmasını müteakiben bir yıl içerisinde yeni bir proje başvurusunda bulunulmayan tesise ait Yeşil Dönüşüm Merkezi Belgesi iptal edilir.",
+      "quote": "Aynı Tebliğin 14 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 15 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 15- (1) Projeye ilişkin değerlendirme, izleme, revizyon, yerinde inceleme ve nihai durum ölçümü aşamalarında görev alacak değerlendiriciler için yapılan ödemeler destek kapsamına dahil edilebilir.\n(2) Değerlendiricilerin sunacakları değerlendirme, izleme, revizyon değerlendirmesi ve ölçüm hizmetlerine ilişkin ödemelerin üst sınırları, Genel Müdürlükçe program portalinde yayımlanır.",
+      "quote": "Aynı Tebliğin 15 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğe aşağıdaki geçici maddeler eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "GEÇİCİ MADDE 1- (1) Bu maddeyi ihdas eden Tebliğin yayımlandığı tarih itibarıyla Yeşil Dönüşüm Merkezi unvanı verilmiş olan tesislerden Yatırım Teşvik Belgesi almış olanlara Yeşil Dönüşüm Merkezi Belgesi düzenlenir, diğerlerinin unvanı bir ay içerisinde Yatırım Teşvik Belgesi alınmamış olması halinde iptal edilir.",
+      "quote": "Aynı Tebliğe aşağıdaki geçici maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 2",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "GEÇİCİ MADDE 2- (1) Bu maddenin yayımı tarihinden önce açılmış olan çağrılar için bu maddeyi ihdas eden Tebliğde yapılan değişiklikler geçici 1 inci maddesi hariç uygulanmaz.",
+      "quote": "Aynı Tebliğe aşağıdaki geçici maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-08"
+   }
+  ]
+ }
+]

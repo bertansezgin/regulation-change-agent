@@ -1,0 +1,370 @@
+[
+ {
+  "day": "2026-11-23",
+  "file": "20261123-1.htm",
+  "issue": "33439",
+  "regulation": "BİRUNİ ÜNİVERSİTESİ ANA YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20185&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "3/11/2014 tarihli ve 29164 sayılı Resmî Gazete’de yayımlanan Biruni Üniversitesi Ana Yönetmeliğinin 6 ncı maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "ç) İlgili mevzuat hükümleri çerçevesinde atanmak üzere Rektör önerisinde bulunmak,",
+      "quote": "3/11/2014 tarihli ve 29164 sayılı Resmî Gazete’de yayımlanan Biruni Üniversitesi Ana Yönetmeliğinin 6 ncı maddesinin birinci fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Rektör, ilgili mevzuat hükümlerine göre Cumhurbaşkanı tarafından atanır.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   }
+  ]
+ },
+ {
+  "day": "2026-11-23",
+  "file": "20261123-2.htm",
+  "issue": "33439",
+  "regulation": "BİRUNİ ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261123-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=33916&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "28/10/2019 tarihli ve 30932 sayılı Resmî Gazete’de yayımlanan Biruni Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 1 inci maddesinin birinci fıkrasında yer alan “Biruni Üniversitesine bağlı enstitülerde” ibaresi “Biruni Üniversitesi Lisansüstü Eğitim Enstitüsünde” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Biruni Üniversitesine bağlı enstitülerde",
+      "new": "Biruni Üniversitesi Lisansüstü Eğitim Enstitüsünde",
+      "quote": "28/10/2019 tarihli ve 30932 sayılı Resmî Gazete’de yayımlanan Biruni Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 1 inci maddesinin birinci fıkrasında yer alan “Biruni Üniversitesine bağlı enstitülerde” ibaresi “Biruni Üniversitesi Lisansüstü Eğitim Enstitüsünde” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (ö) bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "repeal",
+      "place": "birinci fıkrasının (ö) bendi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (ö) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Enstitüler” ibaresi “Enstitüde” şeklinde değiştirilmiş ve aynı maddenin üçüncü fıkrasında yer alan “Enstitülerdeki” ibaresi “Enstitüdeki” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Enstitüler",
+      "new": "Enstitüde",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Enstitüler” ibaresi “Enstitüde” şeklinde değiştirilmiş ve aynı maddenin üçüncü fıkrasında yer alan “Enstitülerdeki” ibaresi “Enstitüdeki” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Enstitülerdeki",
+      "new": "Enstitüdeki",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Enstitüler” ibaresi “Enstitüde” şeklinde değiştirilmiş ve aynı maddenin üçüncü fıkrasında yer alan “Enstitülerdeki” ibaresi “Enstitüdeki” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının birinci cümlesinde yer alan “enstitü yönetim kurulu” ibaresi “enstitü kurulu” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının birinci cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "enstitü yönetim kurulu",
+      "new": "enstitü kurulu",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının birinci cümlesinde yer alan “enstitü yönetim kurulu” ibaresi “enstitü kurulu” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin altıncı fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "repeal",
+      "place": "altıncı fıkrasının son cümlesi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin altıncı fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin başlığı “Uzaktan öğretim” şeklinde değiştirilmiş ve aynı maddenin üçüncü ve beşinci fıkralarında yer alan “Uzaktan eğitim” ibareleri “Uzaktan öğretim” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde değiştirilmiş",
+      "old": "",
+      "new": "Uzaktan öğretim",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin başlığı “Uzaktan öğretim” şeklinde değiştirilmiş ve aynı maddenin üçüncü ve beşinci fıkralarında yer alan “Uzaktan eğitim” ibareleri “Uzaktan öğretim” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "13",
+      "action": "replace_phrase",
+      "place": "üçüncü ve beşinci fıkralarında yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Uzaktan eğitim",
+      "new": "Uzaktan öğretim",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin başlığı “Uzaktan öğretim” şeklinde değiştirilmiş ve aynı maddenin üçüncü ve beşinci fıkralarında yer alan “Uzaktan eğitim” ibareleri “Uzaktan öğretim” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin dördüncü fıkrasında yer alan “Tezli” ibaresi “Lisansüstü” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Tezli",
+      "new": "Lisansüstü",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin dördüncü fıkrasında yer alan “Tezli” ibaresi “Lisansüstü” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(8) Kayıt dondurma süresi sona ermeden önce Üniversiteye dönmek isteyen öğrencilerin, enstitü müdürlüğüne dilekçeyle başvuru yapmaları gerekmektedir.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasının (a) ve (c) bentleri aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "29",
+      "action": "replace",
+      "place": "birinci fıkrasının (a) ve (c) bentleri aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "a) İlgili anabilim dalı başkanlığının önerisi, enstitü kurulunun teklifi ve Senatoda uygun görülen bir lisans diplomasına sahip olmak.",
+      "quote": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasının (a) ve (c) bentleri aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "29",
+      "action": "replace",
+      "place": "üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "c) Öğretim dili İngilizce olan yüksek lisans programlarına öğrenci kabulünde aranacak yabancı dil sınavı, asgari yabancı dil puanı ve yabancı dil yeterliğine ilişkin diğer koşullar, ilgili anabilim dalı başkanlığının önerisi üzerine Senato tarafından belirlenir.",
+      "quote": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasının (a) ve (c) bentleri aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 34 üncü maddesinin dokuzuncu ve onuncu fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "34",
+      "action": "replace",
+      "place": "dokuzuncu ve onuncu fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(9) Tezi reddedilen öğrencinin talepte bulunması hâlinde, tezsiz yüksek lisans programı için mevzuatta öngörülen ders/kredi yükü, dönem projesi ve diğer mezuniyet gereklerini yerine getirmiş olmak kaydıyla kendisine tezsiz yüksek lisans diploması verilir. Bu gerekleri yerine getirmemiş olan öğrenciye tamamlaması için bir yarıyıl ek süre verilir. İlgili alanda tezsiz yüksek lisans programı bulunmayan programlarda öğrenim gören öğrenciler de bu haktan yararlanabilir.\n(10) Tezli yüksek lisans öğrencisinin tez savunma sınavına başvurabilmesi için, tezinden üretilmiş veya tez konusuyla doğrudan ilişkili olmak üzere aşağıdaki koşullardan en az birini sağlaması gerekir:\na) Hakemli bir dergide yayımlanmış veya yayımlanmak üzere kabul edilmiş bir makale.\nb) Bilim kurulu bulunan ulusal veya uluslararası bir bilimsel toplantıda sunulmuş veya sunulmak üzere kabul edilmiş özet ya da tam metin sözlü bildiri.\nc) Desteklenmesine karar verilmiş bir bilimsel araştırma projesi.",
+      "quote": "Aynı Yönetmeliğin 34 üncü maddesinin dokuzuncu ve onuncu fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 38 inci maddesinin birinci fıkrasında yer alan “enstitü yönetim kurulunun” ibaresi “enstitü kurulunun” şeklinde değiştirilmiş ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "38",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "enstitü yönetim kurulunun",
+      "new": "enstitü kurulunun",
+      "quote": "Aynı Yönetmeliğin 38 inci maddesinin birinci fıkrasında yer alan “enstitü yönetim kurulunun” ibaresi “enstitü kurulunun” şeklinde değiştirilmiş ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "38",
+      "action": "replace",
+      "place": "ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) Öğretim dili İngilizce olan yüksek lisans programlarında yabancı dil yeterliğine ilişkin koşullar, ilgili anabilim dalı başkanlığının önerisi, enstitü kurulunun kararı ve Senatonun onayı ile belirlenir.",
+      "quote": "Aynı Yönetmeliğin 38 inci maddesinin birinci fıkrasında yer alan “enstitü yönetim kurulunun” ibaresi “enstitü kurulunun” şeklinde değiştirilmiş ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 44 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "44",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 44- (1) Hazırlık sınıfları hariç, on yarıyıl süreli lisans eğitimi alanlar yüksek lisans derecesine sahip sayılır.\n(2) Doktora programlarına başvuracak adaylarda aşağıdaki koşullar aranır:\na) Tezli yüksek lisans diplomasına sahip olmak.\nb) Tıp, diş hekimliği, veteriner veya eczacılık fakültelerinden alınmış, hazırlık sınıfı hariç en az on yarıyıl süreli lisans diplomasına sahip olanlar, yüksek lisans mezuniyeti aranmaksızın başvuru yapabilir.\nc) Sağlık Bakanlığınca düzenlenen esaslara göre bir laboratuvar dalında uzmanlık yetkisine sahip olanlar, yüksek lisans mezuniyeti aranmaksızın başvuru yapabilir.\nç) Doktora programına başvuran adayların, ALES’ten başvurdukları programın puan türünde, son beş yıl içinde alınmış ve 55 puandan az olmamak üzere Senato tarafından belirlenen puana sahip olmaları gerekir.\nd) Anadili dışında, YÖK tarafından kabul edilen merkezî yabancı dil sınavlarından birinden en az 55 puan veya ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puana muadil bir puanı almış olmaları gerekir. Asgari yabancı dil puanı, programın özelliğine göre Senato tarafından yükseltilebilir.\ne) Doktora, sanatta yeterlik, tıpta uzmanlık, diş hekimliğinde uzmanlık, veteriner hekimliğinde uzmanlık veya eczacılıkta uzmanlık mezunlarının doktora programlarına başvurularında ALES şartı aranmaz. Bu adayların değerlendirme işlemlerinde kullanılmak üzere, 55’ten düşük ve 75’ten yüksek olmamak kaydıyla Senato tarafından bir ALES puanı belirlenir ve ilgili programın başvuru koşullarında ilan edilir.\n(3) Doktora programlarına lisans derecesiyle de başvurulabilir. Bu başvurularda adayların lisans mezuniyet not ortalamalarının 4 üzerinden en az 3 veya eşdeğer bir puan olması ve ALES’ten başvurduğu programın puan türünde 80 puandan az olmamak koşuluyla Senato tarafından belirlenen ALES puanına ve diğer başvuru koşullarına sahip olmaları aranır.\n(4) ALES puanının %50’den az olmamak koşuluyla değerlendirmedeki ağırlığı, ilgili anabilim dalı başkanlığının önerisi ve enstitü kurulunun kararı üzerine Senato tarafından belirlenir. Sadece ALES puanı ile de öğrenci kabul edilebilir. Bu durumda tüm şartları sağlayan öğrenciler değerlendirilirken ALES ve diğer puanlarından oluşan nihai değerlendirme notuna göre sıralanır. ALES’e eşdeğer kabul edilen ve YÖK tarafından ilan edilen eşdeğer puanlar Senato kararı ile yükseltilebilir.\n(5) Doktora programına kabulde ALES puanının yanı sıra, varsa bilimsel değerlendirme sınavı ve/veya mülakat sonucu ile mezuniyet not ortalaması da değerlendirilebilir. Mezuniyet not ortalamasının değerlendirmeye alınması hâlinde, tezli yüksek lisans diplomasıyla başvuran adayların yüksek lisans mezuniyet not ortalaması; hazırlık sınıfı hariç en az on yarıyıl süreli lisans diplomasıyla başvuran adayların ise başvuruya esas lisans mezuniyet not ortalaması kullanılır. Değerlendirmeye ilişkin diğer hususlar Senato tarafından belirlenir.\n(6) Temel tıp bilimlerinde doktora programlarına başvurabilmek için, tıp fakültesi mezunlarının, lisans diplomasına ve 50 puan ve üzerinde olmak koşuluyla Senato tarafından belirlenen Tıpta Uzmanlık Eğitimi Giriş Sınavından alınmış temel tıp puanına veya ALES’in sayısal puan türünde 55 puandan az olmamak üzere Senato kararıyla belirlenen ALES puanına sahip olmaları; tıp fakültesi mezunu olmayanların ise yüksek lisans diplomasına veya diş hekimliği ve veteriner fakülteleri mezunlarının lisans diplomasına ve ALES’in sayısal puan türünde 55 puandan az olmamak koşuluyla Senato tarafından belirlenen ALES puanına sahip olmaları gerekir. Temel tıp puanı, Tıpta Uzmanlık Eğitimi Giriş Sınavından temel tıp bilimleri testi-1 bölümünden elde edilen standart puanın 0,7; klinik tıp bilimleri testi bölümünden elde edilen standart puanın 0,3 ile çarpılarak toplanmaları sonucunda elde edilir. Temel tıp puanının veya ALES puanının %50’den az olmamak üzere değerlendirmedeki ağırlığı Senato tarafından belirlenir. Üniversite asgari koşulların sağlanması şartıyla sadece temel tıp puanı veya ALES puanı ile de öğrenci kabul edebilir.\n(7) Doktora programlarına öğrenci kabulünde, yabancı dil puanı, temel tıp puanı veya ALES puanı yanı sıra gerekirse, lisans ve/veya yüksek lisans not ortalaması, bilimsel değerlendirme ve/veya mülakat sonucu da değerlendirmeye katılabilir. Bu değerlendirmeye ilişkin hususlar ile başvuru için adayların sağlaması gereken referans mektubu, neden doktora yapmak istediğini belirten kompozisyon, uluslararası standart sınavlar ve benzeri belgeler enstitü kurulu tarafından belirlenir.\n(8) Doktora programlarına öğrenci kabulünde uygulanacak değerlendirme ölçütleri, bu ölçütlerin ağırlıkları, varsa bilimsel değerlendirme sınavı ve/veya mülakata ilişkin asgari puanlar ile başarı puanı alt sınırı, ilgili anabilim dalı başkanlığının önerisi ve enstitü kurulunun kararı üzerine Senato tarafından belirlenir. Bu koşullar öğrenci alım ilanında duyurulur.\n(9) Akademik takvimde ilan edilmiş olan kesin kayıt süresi sona erene kadar mezun olabilecek durumdaki adaylar ile tezini savunmak üzere enstitüye teslim etmiş olan öğrenciler de şartlı ön kabul kapsamında başvuruda bulunabilir. Şartlı ön kabule ilişkin diğer usul ve esaslar enstitü yönetim kurulu tarafından belirlenir.",
+      "quote": "Aynı Yönetmeliğin 44 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 45 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "45",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Lisans derecesi ile doktora programına kabul edilmiş ve en az yedi dersini başarıyla tamamlamış öğrenci, talebi hâlinde ilgili anabilim dalı başkanlığının önerisi ve Enstitü Yönetim Kurulu kararıyla uygun bir tezli yüksek lisans programına geçebilir. Öğrencinin doktora programında başarıyla tamamladığı ders ve diğer akademik faaliyetlerden uygun bulunanlar yüksek lisans programına sayılır. Öğrencinin eksik ders, kredi, AKTS kredisi ve diğer program yükümlülükleri tamamlatılır. Bu kapsamda yapılacak geçişlerde kontenjan şartı aranmaz.",
+      "quote": "Aynı Yönetmeliğin 45 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 46 ncı maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "46",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Tez danışmanı, Senatonun belirleyeceği niteliklere sahip Üniversite kadrosundaki öğretim üyeleri arasından seçilir. Üniversitede belirlenen niteliklere sahip öğretim üyesi bulunmaması hâlinde, Senatonun belirlediği ilkeler çerçevesinde Enstitü Yönetim Kurulu tarafından başka bir yükseköğretim kurumundan öğretim üyesi tez danışmanı olarak seçilebilir. Diş hekimliği, eczacılık, tıp ve veteriner fakülteleri anabilim dalları hariç doktora programlarında öğretim üyelerinin tez yönetebilmesi için başarıyla tamamlanmış en az bir yüksek lisans tezi yönetmiş olması gerekir.",
+      "quote": "Aynı Yönetmeliğin 46 ncı maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 48 inci maddesinin sekizinci fıkrasının birinci cümlesinde yer alan “doktora yeterlik komitesi” ibaresi “doktora yeterlik jürisi” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "48",
+      "action": "replace_phrase",
+      "place": "sekizinci fıkrasının birinci cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "doktora yeterlik komitesi",
+      "new": "doktora yeterlik jürisi",
+      "quote": "Aynı Yönetmeliğin 48 inci maddesinin sekizinci fıkrasının birinci cümlesinde yer alan “doktora yeterlik komitesi” ibaresi “doktora yeterlik jürisi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 52 nci maddesinin on birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "52",
+      "action": "replace",
+      "place": "on birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(11) Doktora öğrencisinin tez savunma sınavına girebilmesi için doktora süresince yapmış olduğu çalışmalardan türemiş veya tez konusu ile ilgili, birinci isim olduğu ve Biruni Üniversitesi adresli bir makalesinin Q1, Q2 veya Q3 sıralamasındaki dergilerde yayımlanmış ya da yayımlanmak üzere kabul edilmiş olması veya öğrencinin buluşçuları arasında yer aldığı, Biruni Üniversitesinin hak sahibi veya hak sahiplerinden biri olduğu bir patentin onaylanmış ve tescil edilmiş olması şarttır. Bu koşullardan en az birinin sağlandığını gösteren, resmi belgenin tez savunma jürisi oluşturulmadan önce Enstitüye teslim edilmesi gerekir.",
+      "quote": "Aynı Yönetmeliğin 52 nci maddesinin on birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-23"
+   }
+  ]
+ }
+]

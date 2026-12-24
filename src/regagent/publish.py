@@ -97,40 +97,58 @@ def show(r: dict) -> str:
     return "\n".join(out)
 
 
-def build(root: Path, site: Path, days: int = 30) -> list[dict]:
+def build(records: Path, site: Path, days: int = 30) -> list[dict]:
+    from .daily import load
+
     site.mkdir(parents=True, exist_ok=True)
-    records = [record(root, t) for t in json.loads((root / "targets.json").read_text())]
-    (site / "records.json").write_text(json.dumps(records, ensure_ascii=False))
+    rows = list(load(records).values())
+    (site / "records.json").write_text(json.dumps(rows, ensure_ascii=False))
     by_day: dict[str, list[dict]] = {}
-    for r in records:
+    for r in rows:
         by_day.setdefault(r["day"], []).append(r)
-    body = ["<h1>Yönetmeliklerde ne değişti?</h1><p>Resmî Gazete'deki yönetmelik ve tebliğ değişiklikleri: hangi madde nasıl değişti, ne zaman yürürlükte, kaynak cümlesi hangisi.</p>"]
+    log = records / "runs.jsonl"
+    runs = [json.loads(x) for x in log.read_text().splitlines()] if log.exists() else []
+    when = f" Son okuma: {day_name(runs[-1]['at'][:10])}, {runs[-1]['at'][11:16]}." if runs else ""
+    body = [f"<h1>Yönetmeliklerde ne değişti?</h1><p>Resmî Gazete'deki yönetmelik ve tebliğ değişiklikleri: hangi madde nasıl değişti, ne zaman yürürlükte, kaynak cümlesi hangisi. Her sabah kendiliğinden güncellenir.{when}</p>"]
     for d in sorted(by_day, reverse=True)[:days]:
         body.append(f"<h2>{day_name(d)}</h2>" + "\n".join(show(r) for r in by_day[d]))
     (site / "index.html").write_text(page("Yönetmeliklerde ne değişti?", "\n".join(body)))
-    return records
+    accuracy(records.parent / "results", site)
+    return rows
 
 
-def accuracy(root: Path, site: Path) -> None:
+def accuracy(results: Path, site: Path) -> None:
     from .evaluate import PARTS, summary
 
     names = {"clean": "Kurallar bitmeden hiç açılmamış", "test": "Birkaç cümlesi önceden görülmüş", "dev": "Kurallar buna bakılarak yazıldı"}
     rows = []
     for part, (a, b) in PARTS.items():
-        f = root / f"evaluation-{part}.json"
+        f = results / f"evaluation-{part}.json"
         if f.exists():
             m = summary(json.loads(f.read_text()))
             pct = [f"%{100 * m[k]:.1f}".replace(".", ",") for k in ("article_recall", "article_precision", "texts_right", "documents_fully_right")]
             rows.append(f"<tr><td>{day_name(a)} – {day_name((dt.date.fromisoformat(b) - dt.timedelta(days=1)).isoformat())}<br><span class='soft'>{names[part]}</span></td><td>{m['scored']}</td><td>{m['articles_official']}</td>" + "".join(f"<td>{x}</td>" for x in pct) + "</tr>")
     body = f"""<h1>Ne kadar doğru?</h1><p>Devletin mevzuat sitesi, değişen maddenin yanına onu değiştiren Resmî Gazete'nin sayısını yazar. Buradaki sonuçlar o notlarla otomatik karşılaştırılır.</p>
 <table><tr><th>Dönem</th><th>Belge</th><th>Değişen madde</th><th>Bulunan</th><th>İsabet</th><th>Metni aynı</th><th>Tamamen doğru belge</th></tr>{''.join(rows)}</table>
-<h2>Bu sayılar neyi göstermez</h2><p>Ek tablolar ve formlar ayrı dosyada tutulduğu ve not taşımadığı için ölçülemez; doğru sayılmaz, ayrı sayılır. Mevzuat sitesinde bulunamayan yönetmelikler ve henüz yürürlüğe girmemiş değişiklikler de ölçüme girmez. Sonradan bir daha değişen maddeler hata görünebilir.</p>"""
+<h2>Bu sayılar neyi göstermez</h2><p>Ek tablolar ve formlar ayrı dosyada tutulduğu ve not taşımadığı için ölçülemez; doğru sayılmaz, ayrı sayılır. Mevzuat sitesinde bulunamayan yönetmelikler ve henüz yürürlüğe girmemiş değişiklikler de ölçüme girmez. Sonradan bir daha değişen maddeler hata görünebilir.</p>
+{agent_exam(results)}"""
     (site / "dogruluk.html").write_text(page("Ne kadar doğru?", body))
 
 
-if __name__ == "__main__":
-    import collections
+def agent_exam(results: Path) -> str:
+    names = {"qwen3_8b-think": "Qwen3 8B, 4 bit, düşünerek (kullanılan)", "qwen3_8b": "Qwen3 8B, 4 bit", "qwen3_8b-q8_0": "Qwen3 8B, 8 bit", "qwen3_4b": "Qwen3 4B, 4 bit"}
+    rows = []
+    for k, name in names.items():
+        f = results / f"exam-test-{k}.json"
+        if f.exists():
+            m = json.loads(f.read_text())["summary"]
+            rows.append(f"<tr><td>{name}</td><td>{m['right']} / {m['questions']}</td><td>{m['missed'].replace('/', ' / ')}</td><td>{m['false_alarm'].replace('/', ' / ')}</td><td>{m['left_to_a_person']}</td></tr>")
+    if not rows:
+        return ""
+    return f"""<h2>“Beni ilgilendiriyor mu?” ajanı</h2><p>Kendi bilgisayarında çalışan bir yapay zekâ modeli, kişinin anlattığı işe bakıp değişikliğin onu ilgilendirip ilgilendirmediğine karar verir. Alıntıyı model yazmaz: yalnız parçanın numarasını gösterir, metni kod basar.</p>
+<table><tr><th>Model</th><th>Doğru</th><th>Kaçırdı</th><th>Boş uyarı</th><th>İnsana bıraktı</th></tr>{''.join(rows)}</table>
+<p>48 soru az; bir iki soruluk fark rastlantı olabilir. Sorular ve doğru cevaplar model çalıştırılmadan önce yönetmelik metninden çıkarıldı ve donduruldu; her cevabın dayandığı cümle kodla doğrulandı, ama bağımsız bir hukukçu bakmadı. Sık görülen hata: “şunlar kapsam dışıdır” cümlesinin atlanması.</p>"""
 
-    recs = build(Path(sys.argv[1]), Path(sys.argv[2]))
-    accuracy(Path(sys.argv[1]), Path(sys.argv[2]))
-    print(len(recs), "documents", dict(collections.Counter(c["state"] for r in recs for i in r["items"] for c in (i["changes"] or [i]))))
+
+if __name__ == "__main__":
+    print(len(build(Path(sys.argv[1]), Path(sys.argv[2]))), "documents")

@@ -1,37 +1,77 @@
 # Regulation Change Agent
 
-Reads the Official Gazette of Türkiye and works out what each amendment changes: which regulation, which
-article, the old and new wording, and the date it starts to apply. Every result carries the sentence it came from.
+Reads the Official Gazette of Türkiye every morning, works out which article of which regulation changed, and tells
+you whether the change concerns you. Every result shows the sentence it came from.
 
-## How it is checked
+**Live site (Turkish):** https://bertansezgin.github.io/regulation-change-agent/ · **Run log:** [records/runs.jsonl](records/runs.jsonl)
 
-The state's consolidated texts (mevzuat.gov.tr) mark each changed place with the gazette issue that changed it,
-for example `(Değişik:RG-15/12/2026-33461)`. The evaluation compares the predictions with those marks, and the
-new wording with the official wording. No person or model grades the results.
+## Two parts
+
+**1. What changed?** Plain rules, no model. Amending language is formulaic, and the rules read about 97% of the orders.
+Code rejects any wording that is not in the source; what cannot be read goes to a review list instead of the site.
+
+**2. Does it concern me?** An agent on a local open-source model, because this needs understanding. You describe your
+business in a sentence or two. The agent sees the scope article and the changes, opens other articles when it needs
+them, and marks every change yes, no or maybe. Three things are kept away from the model:
+
+- It never writes a quotation. It points at a numbered passage and code prints the passage.
+- It cannot name an article that does not exist or a passage it was not shown; the server only accepts JSON that code has listed.
+- It does not make the final call. Code does: one "yes" is an alert, a "maybe" goes to a person, never to "no".
+
+The model's own explanation is kept in the logs but not shown to the reader: it can be wrong even when the decision is right.
+
+## How well does it work?
+
+**What changed.** The state's consolidated texts mark each changed place with the gazette issue that changed it, for
+example `(Değişik:RG-15/12/2026-33461)`. The evaluation compares the results with those marks and with the official wording.
 
 | Issues | Documents | Changed articles | Recall | Precision | Documents fully right |
 |---|---|---|---|---|---|
 | 22 Apr – 21 Jun 2026, not opened before the rules were frozen | 94 | 501 | 99.8% | 99.8% | 93.6% |
 | 23 Oct – 22 Dec 2026, a few sentences had been seen | 81 | 445 | 99.8% | 99.8% | 93.8% |
 
-A document counts as fully right only if every changed article is found, none is added, and all new wording matches.
+A document is fully right only if every changed article is found, none is added, and all new wording matches.
+Not covered: annexes and tables (separate files without marks), regulations missing from the official site, and changes
+not in force yet. They are counted and reported, never scored as right.
 
-Not covered: annexes and tables (separate files without marks), regulations that are not on the official site,
-and changes that are not in force yet. They are counted and reported, never scored as right.
+**Does it concern me.** 48 questions about 24 regulations, one person who is affected and one near miss for each, such
+as a maker of sports food for a rule on medical food. Questions and answers were fixed before any model ran on them.
 
-## How it works
+| Model (Ollama, Apple M3, 16 GB) | Right | Missed | False alarm | Left to a person | Seconds per question (median) |
+|---|---|---|---|---|---|
+| **Qwen3 8B, 4-bit, thinking (used)** | 40 / 48 | 1 / 24 | 5 / 24 | 2 | 48 |
+| Qwen3 8B, 4-bit | 37 / 48 | 2 / 24 | 5 / 24 | 4 | 22 |
+| Qwen3 8B, 8-bit | 38 / 48 | 0 / 24 | 7 / 24 | 3 | 45 |
+| Qwen3 4B, 4-bit | 40 / 48 | 6 / 24 | 2 / 24 | 0 | 23 |
 
-1. `gazette` downloads each issue. 2. `amendment` splits it into orders and reads the cited date and number of the regulation.
-3. `rules` reads the order; amending language is formulaic and rules read about 97% of the orders without a model.
-4. `guard` rejects any wording that is not in the source. 5. `dates` finds when each change applies.
-6. `evaluate` scores against the official text. 7. `publish` writes the site.
+- The 4B model has the same total as the one in use, but it stays silent on 6 of 24 relevant changes. A missed change costs more than an extra alert, so the total alone is the wrong number to choose by.
+- 4-bit and 8-bit are within one or two questions of each other. With 48 questions that is not a real difference.
+- Most false alarms come from skipping an exclusion ("this regulation does not cover …"). See `results/` for every answer.
+- The expected answers were taken from the regulation texts with the help of an AI assistant, and code checked that each one rests on a sentence in the source. No lawyer has reviewed them.
 
-`agent` is a language model loop with tools for orders the rules cannot read. It works with any OpenAI-compatible
-server. It is tested with a scripted model; no real model has been evaluated yet.
+## Run it on your own server
 
-    python -m regagent.gazette 2026-10-23 2026-12-22 data/gazette
-    python -m regagent.prepare data
-    python -m regagent.evaluate data test
-    python -m regagent.publish data site
+    docker compose run --rm ask "Yeraltında kömür çıkaran bir ocak işletiyoruz." --days 7
+
+The first start downloads the model (about 5 GB). What you write about yourself stays on your machine; the only outside
+requests are for public texts on mevzuat.gov.tr. Without Docker, with Ollama running and `qwen3:8b` pulled:
+
+    PYTHONPATH=src python -m regagent.ask "..." --days 7
+
+## Repeat the measurements
+
+    export PYTHONPATH=src
+    python -m regagent.gazette 2026-04-22 2026-12-22 data/gazette && python -m regagent.prepare data
+    python -m regagent.evaluate data clean
+    python -m regagent.exam data exam/relevance.json test qwen3:8b think
+
+The official texts keep changing, so a later run can differ slightly from the tables. No runtime dependencies; Python 3.11 or newer.
+
+## Where things are
+
+`gazette` download · `amendment` split into orders · `rules` read an order · `guard` reject unsourced wording · `dates` when it applies ·
+`current` official text · `daily` the morning run · `publish` the site · `relevance` the agent · `ask` use it · `evaluate`, `exam` the measurements
+
+`agent` is an experimental model loop for the few orders the rules cannot read; it has not been measured and the site does not use it.
 
 This is not an official source and not legal advice.

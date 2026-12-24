@@ -1,0 +1,645 @@
+[
+ {
+  "day": "2026-04-22",
+  "file": "20260422-1.htm",
+  "issue": "33232",
+  "regulation": "DİCLE ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260422-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23628&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "4/6/2017 tarihli ve 30086 sayılı Resmî Gazete’de yayımlanan Dicle Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "u) DUS: Diş Hekimliğinde Uzmanlık Eğitimi Giriş Sınavını,\nü) VUS: Veteriner Hekimliği Uzmanlık Eğitimi Giriş Sınavını,\nv) EUS: Eczacılıkta Uzmanlık Eğitimi Giriş Sınavını,",
+      "quote": "4/6/2017 tarihli ve 30086 sayılı Resmî Gazete’de yayımlanan Dicle Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının ikinci cümlesinde yer alan “lisans/lisansüstü” ibaresi “lisans ve lisansüstü” olarak değiştirilmiş ve “yurt dışında” ibaresi “KKTC hariç yabancı bir ülkede” ibaresi olarak değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının ikinci cümlesinde yer alan “…” ibaresi “…” olarak değiştirilmiş",
+      "old": "lisans/lisansüstü",
+      "new": "lisans ve lisansüstü",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının ikinci cümlesinde yer alan “lisans/lisansüstü” ibaresi “lisans ve lisansüstü” olarak değiştirilmiş ve “yurt dışında” ibaresi “KKTC hariç yabancı bir ülkede” ibaresi olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "ve “…” ibaresi “…” ibaresi olarak değiştirilmiştir",
+      "old": "yurt dışında",
+      "new": "KKTC hariç yabancı bir ülkede",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının ikinci cümlesinde yer alan “lisans/lisansüstü” ibaresi “lisans ve lisansüstü” olarak değiştirilmiş ve “yurt dışında” ibaresi “KKTC hariç yabancı bir ülkede” ibaresi olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(12) Ana bilim dalları, adayların değerlendirilmelerinde bilim/test, mülâkat, kompozisyon, yetenek sınavı, portfolyo incelemesi ve benzeri değerlendirme şekillerinden birini önerir. Enstitü yönetim kurulu, ana bilim dalı başkanlığının önerisini de dikkate alarak değerlendirme türlerinden en az birine karar verir. Enstitü kontenjanın üç katı kadar adayı yazılı veya sözlü sınava çağırabilir. Başvuruların değerlendirilmesi, ilgili programın ana bilim/ana sanat dalı başkanlığında, ana bilim/ana sanat dalının yetkili kurullarınca önerilen ve ilgili enstitü tarafından onaylanan üç ya da beş öğretim üyesinden oluşan bir jüri tarafından yapılır. Eğitim ve öğretimin tamamen yabancı dille yapıldığı lisansüstü programlarda, adayların değerlendirilmeleri eğitim ve öğretimin yapıldığı dilde yapılır. Değerlendirme sonunda adayın değerlendirme puanı, yapılan sınavların 100 üzerinden tespit edilecek aritmetik ortalaması olarak belirlenir. Ancak yapılan sınavlardan herhangi birine girmeyen öğrenci değerlendirme dışında kalır ve programa kabul edilmez.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasının (b), (c) ve (d) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "replace",
+      "place": "birinci fıkrasının (b), (c) ve (d) bentleri aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "b) Tezli yüksek lisans programı için başarı notu %50 ALES, %30 AGNO/lisans ve varsa %20 yabancı dil puanlarının toplamından, resim-iş eğitiminde ise %50 ALES, %30 portfolyo, %10 AGNO/lisans ve varsa %10 yabancı dil puanlarının toplamından oluşur. Güzel sanatlar fakültelerinin ve konservatuvarın enstitülerdeki ana bilim ve ana sanat dallarına öğrenci kabulünde ALES puanı yerine sanatta yetenek sınavı veya portfolyo puanı kullanılır. Değerlendirme sınavlarının yapılması halinde ise, başarı notu %50 ALES, %20 AGNO/lisans, %20 değerlendirme ve %10 yabancı dil puanlarının toplamından oluşur. Adayın başarılı sayılması için başarı notunun en az 50/100 olması gerekir. Tezli yüksek lisans programı için başarı notu hesaplama işlemine, varsa lisans birinciliği kontenjanından başlanır. Lisans birinciliği kontenjanından yerleşemeyen adaylar diğer başvurularla birlikte genel sıralamaya dâhil edilir. 6 ncı maddesinin ikinci fıkrasında belirtilen kontenjanlara yerleşen aday olmaması halinde, bu kontenjanlar genel kontenjanlara müracaat eden diğer adaylar için kullanılır.\nc) Doktora programı için başarı notu %50 ALES, %20 AGNO/lisans, %10 AGNO/yüksek lisans ve %20 yabancı dil puanlarının toplamından oluşur. Lisans mezuniyetleri yüksek lisans olarak sayılanlar için başarı notu %50 ALES/TUS/DUS, %30 AGNO/lisans ve %20 yabancı dil puanlarının toplamından oluşur. Temel tıp bilimlerinin doktora programları için başvurularda başarı notu %50 ALES/TUS/DUS/VUS/EUS, %30 AGNO/lisans ve %20 yabancı dil puanlarının toplamından oluşur. Değerlendirme sınavlarının yapılması halinde ise, başarı notu %50 ALES, %10 AGNO/lisans, %10 AGNO/yüksek lisans, %20 değerlendirme ve %10 yabancı dil puanlarının toplamından oluşur. Lisans mezuniyetleri yüksek lisans olarak sayılanlar için başarı notu %50 ALES, %20 AGNO/lisans, %20 değerlendirme ve %10 yabancı dil puanlarının toplamından oluşur. Temel tıp bilimlerinin doktora programları için başvurularda başarı notu %50 ALES/temel tıp, %20 AGNO/lisans, %20 değerlendirme ve %10 yabancı dil puanlarının toplamından oluşur. Adayların başarılı sayılabilmesi için en az 60/100 puan almış olmaları gerekir.",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasının (b), (c) ve (d) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin birinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş ve sekizinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "birinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Yatay geçiş kontenjanları ve kontenjanlara başvurabilecek öğrencilerin programları, ana bilim/ana sanat dalı başkanlıklarının görüşü alınarak ilgili enstitü yönetim kurulunun kararıyla belirlenir ve ilân edilir.",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş ve sekizinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "13",
+      "action": "add",
+      "place": "ve sekizinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "(5) Bir öğrencinin yatay geçiş başvurusunun kabul edilmesi için, başvuru yapacağı tarihe kadar kayıtlı olduğu derslerden başarılı olması ve AGNO’sunun en az 70/100 olması gerekir.",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş ve sekizinci fıkrasının birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "replace",
+      "place": "ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Tezi reddedilen öğrencinin talepte bulunması halinde, tezsiz yüksek lisans programının ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirmiş olmak kaydıyla kendisine tezsiz yüksek lisans diploması verilir.\n(3) Aynı bilim/sanat dalında, bilim/sanat dalı olmayan programlar için aynı ana bilim/ana sanat dalında olmak üzere tezsiz yüksek lisans programından, tezli yüksek lisans programına geçiş kontenjanları ilgili ana bilim dalının teklifi, enstitü yönetim kurulunun onayı ile belirlenir ve ilgili döneme ait eğitim-öğretime başlama tarihinden önce ilân edilir. Başvuruda bulunacak öğrencinin tezli yüksek lisans programının asgari koşullarını sağlaması, aldığı tüm dersleri başarı ile tamamlaması ve AGNO’sunun en az 90/100 olması gerekir. Başvurular, ilgili ana bilim/ana sanat dalı tarafından onaylanır ve ilgili enstitü yönetim kurulu kararı ile kesinleşir. Kontenjan belirlenmesi durumunda ise tezli yüksek lisans programına öğrenci kabulündeki değerlendirmeye göre yapılır. Tezsiz yüksek lisans programında alınan derslerden ilgili ana bilim/ana sanat dalı tarafından uygun görülenler ilgili enstitü yönetim kurulu kararı ile tezli yüksek lisans programındaki derslerin yerine sayılabilir.",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Kesin kayıt işlemi, ilânda belirtilen süreler dâhilinde ve belirtildiği şekilde yapılır. Süresi içerisinde kesin kaydını yaptırmayan adaylar kayıt haklarını kaybederler. Bu adayların yerine yedek listedeki adaylar sırasıyla ilân edilerek kayıt hakkı kazanırlar. Ayrıca, ilgili döneme ait eğitim-öğretime başlama tarihine kadar kontenjanlarda boşluk kalması durumunda veya kesin kayıt işlemini yaptıktan sonra kaydını sildirenlerin yerine başvuruda bulunan ve başvurusu uygun görülen adaylar arasından yerleştirme yapılabilecektir. İlânları ve bu ilânlara ilişkin otomasyondaki başvuru süreci dâhil olmak üzere güncellemeleri takip etme sorumluluğu adaylara aittir. Kayıtlar enstitü yönetim kurulu kararı ile kesinleşir.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrası ve ikinci fıkrasının ikinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "19",
+      "action": "replace",
+      "place": "birinci fıkrası ve ikinci fıkrasının ikinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Ders muafiyet başvuruları ilk kayıt tarihinden başlayarak, ilgili döneme ait eğitim-öğretim başlama tarihinden en az beş iş günü öncesine kadar öğrencinin kendisine ait öğrenci otomasyonu sayfasından yapılır. Kayıt yaptırdığı dönemde muafiyet başvurusunu yapamayan öğrenci ise bir defaya mahsus olmak üzere sonraki eğitim-öğretim döneminde belirlenen takvim dâhilinde belirtilen şekilde başvuru yapabilir.",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrası ve ikinci fıkrasının ikinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(2) Öğrenimine ara vermek isteyen öğrenci, ilgili döneme ait eğitim-öğretime başlama tarihinden önce akademik takvimde belirlenen tarihler arasında kendisine ait öğrenci otomasyonu sayfasında başvuruda bulunur ve başvurusunun enstitü yönetim kurulu tarafından uygun görülmesi durumunda öğrencinin öğrenimine ara verilir. Ancak, öğrenciden kaynaklanmayan nedenlerle, öngörülen süre içinde başvuruda bulunamayan ya da sonradan ortaya çıkan durumlar sebebiyle, öğrencinin mazeretini belirten belgelerin düzenlenme tarihinden en geç beş iş günü içinde ilgili enstitü müdürlüğüne teslim edilmesi ve talebin enstitü yönetim kurulu tarafından uygun görülmesi durumunda dönem içinde de öğrenci öğrenimine ara verebilir. Bu durumda öğrenci aktif dönem derslerini hiç almamış sayılır.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(7) Doğum yapan lisansüstü öğrencilere talepleri halinde doğum sonrası iki dönem ek süre verilebilir ve verilen bu ek süreler azami süreden sayılmaz.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 21 inci maddesinin birinci fıkrası ve ikinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace",
+      "place": "birinci fıkrası ve ikinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Kaydını silmek isteyen öğrenci, kendisine ait öğrenci otomasyonu sayfasından veya dilekçeyle ilgili enstitü müdürlüğüne başvuruda bulunur.",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesinin birinci fıkrası ve ikinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "21",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "Öğrencilerin yazılı veya dijital olarak kayıtlarının silinmesini istemeleri dışında, aşağıda belirtilen hallerde ilgili enstitü yönetim kurullarının kararı ile de kayıtları silinir:",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesinin birinci fıkrası ve ikinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesinin üçüncü fıkrasının dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, dördüncü ve dokuzuncu fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "replace",
+      "place": "üçüncü fıkrasının dördüncü cümlesi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Tezli yüksek lisans ve doktora programına kayıtlı öğrenci bir yarıyılda en fazla 45 AKTS, tezsiz yüksek lisans programı öğrencisi ise en fazla 60 AKTS’lik ders alabilir.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin üçüncü fıkrasının dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, dördüncü ve dokuzuncu fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "23",
+      "action": "replace",
+      "place": "dördüncü ve dokuzuncu fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) Bir yarıyılda hangi lisansüstü derslerin açılacağı ve bu derslerin doktora veya eş değeri lisansüstü eğitim mezunu hangi öğretim elemanları ile 2547 sayılı Kanunun ek 46 ncı maddesi uyarınca görevlendirilen araştırmacılar tarafından verileceği, ilgili enstitü ana bilim/ana sanat dalları başkanlarının önerileri üzerine enstitü yönetim kurulu tarafından belirlenir.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin üçüncü fıkrasının dördüncü cümlesi aşağıdaki şekilde değiştirilmiş, dördüncü ve dokuzuncu fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin üçüncü, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş ve sekizinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace",
+      "place": "üçüncü, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(3) Tezli yüksek lisans programında tez danışmanı, Üniversite kadrosunda bulunan ve doktorası veya doçentliği ilgili alandan olan ve en az iki yarıyıl süreyle bir yükseköğretim programında ders vermiş öğretim üyeleri arasından atanır. 2547 sayılı Kanunun ek 46 ncı maddesi kapsamında kısmi zamanlı olarak görevlendirilen en az doktora derecesine sahip araştırmacılar da tez danışmanı olarak seçilebilir. Ancak bu kişilerin danışman olarak görevlendirilebilmesi için öğrencinin talebi, ilgili araştırmacının yazılı muvafakati ve enstitü yönetim kurulunun kararı şarttır. Üniversitede belirlenen niteliklere sahip öğretim üyesi bulunmaması halinde Senatonun belirlediği ilkeler çerçevesinde enstitü yönetim kurulu tarafından başka bir yükseköğretim kurumundan öğretim üyesi danışman olarak seçilebilir. Tez çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda atanacak ikinci tez danışmanı, Üniversite kadrosu dışından da en az doktora derecesine sahip kişilerden olabilir.\n(4) Doktora programında tez danışmanı, Üniversite kadrosunda bulunan ve doktorası veya doçentliği ilgili alandan olan, en az iki yarıyıl süreyle bir yükseköğretim programında ders vermiş olan öğretim üyeleri arasından atanır. 2547 sayılı Kanunun ek 46 ncı maddesi kapsamında kısmi zamanlı olarak görevlendirilen en az doktora derecesine sahip araştırmacılar da tez danışmanı olarak seçilebilir. Ancak bu kişilerin danışman olarak görevlendirilebilmesi için öğrencinin talebi, ilgili araştırmacının yazılı muvafakati ve enstitü yönetim kurulunun kararı şarttır. Üniversitede belirlenen niteliklere sahip öğretim üyesi bulunmaması halinde Senatonun belirlediği ilkeler çerçevesinde enstitü yönetim kurulu tarafından başka bir yükseköğretim kurumundan öğretim üyesi danışman olarak seçilebilir. Diş hekimliği, eczacılık, tıp ve veteriner fakülteleri ana bilim dalları hariç, doktora programlarında öğretim üyelerinin tez yönetebilmesi için, başarıyla tamamlanmış en az bir yüksek lisans tezi yönetmiş olması gerekir. Tez çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda atanacak ikinci tez danışmanı, Üniversite kadrosu dışından da en az doktora derecesine sahip kişilerden olabilir.\n(5) Ana bilim/ana sanat dalı başkanlığı, her öğrenci için danışmanlık yapacak Üniversite kadrosunda bulunan, ders ve uygulama seçimi ile tez, sergi, proje, resital, konser, temsil gibi çalışmaların yürütülmesi için bir danışman ve öğrencinin birlikte belirleyeceği tez, sergi, proje, resital, konser, temsil gibi çalışmaların konusu ve başlığı enstitüye önerilir ve bu öneri enstitü yönetim kurulu kararı ile kesinleşir. Sanatta yeterlik çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda ikinci tez danışmanı atanabilir. Sanatta yeterlik programlarında tez, sergi, proje, resital, konser, temsil gibi çalışmalar yönetilebilmesi için, başarıyla tamamlanmış en az bir yüksek lisans tezi yönetmiş olmak gerekir. İkinci tez danışmanı Üniversite kadrosu dışından da doktora/sanatta yeterlik derecesine sahip kişilerden olabilir.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin üçüncü, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş ve sekizinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "replace",
+      "place": "ve sekizinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Yüksek lisans ve doktora programlarında, en az doktora derecesine sahip öğretim elemanı, kredili derslerden toplamda en fazla 2 ders açabilir ve tezli yüksek lisans ve doktora için en fazla on dört danışmanlık, tezsiz yüksek lisans programları için ise tezli yüksek lisans ve doktora programları hariç en fazla on altı danışmanlık üstlenebilir.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin üçüncü, dördüncü ve beşinci fıkraları aşağıdaki şekilde değiştirilmiş ve sekizinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 25 inci maddesinin ikinci fıkrasının son cümlesinde yer alan “10” ibaresi “30” olarak değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "25",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının son cümlesinde yer alan “…” ibaresi “…” olarak değiştirilmiştir",
+      "old": "10",
+      "new": "30",
+      "quote": "Aynı Yönetmeliğin 25 inci maddesinin ikinci fıkrasının son cümlesinde yer alan “10” ibaresi “30” olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 27 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve dokuzuncu fıkrasının birinci cümlesinde yer alan “başarı notlarının” ibaresinden sonra gelmek üzere “AKTS” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "27",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(2) Öğrencilerin ders başarı düzeyleri, dersin özelliğine göre düzenlenen yarıyıl içi tamamlayıcı faaliyetler veya uygulamalar ve yarıyıl sonu sınavları ile ölçülür. Bir dersin yarıyıl içi değerlendirmesinde, en az bir ara sınav ve o dersin bilgi paketlerinde tanımlanan ve oranları belirtilen diğer etkinlikler dikkate alınır. Ara sınavın ders başarı notuna etkisi %30, yarıyıl sonu sınavının ise %70’tir.",
+      "quote": "Aynı Yönetmeliğin 27 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve dokuzuncu fıkrasının birinci cümlesinde yer alan “başarı notlarının” ibaresinden sonra gelmek üzere “AKTS” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "27",
+      "action": "add_phrase",
+      "place": "ve dokuzuncu fıkrasının birinci cümlesinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "başarı notlarının",
+      "new": "AKTS",
+      "quote": "Aynı Yönetmeliğin 27 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve dokuzuncu fıkrasının birinci cümlesinde yer alan “başarı notlarının” ibaresinden sonra gelmek üzere “AKTS” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 35 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "35",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Tezsiz yüksek lisans programı toplam 30 ulusal krediden ve 90 AKTS’den az olmamak kaydıyla en az on ders ile yarıyıl projesi dersinden oluşur. Yarıyıl projesinin ulusal kredisi 0 olup, AKTS kredisi 30’dur.",
+      "quote": "Aynı Yönetmeliğin 35 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 40 ıncı maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "40",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Öğrencinin alacağı derslerin en çok ikisi, lisans öğrenimi sırasında alınmamış olması kaydıyla, lisans derslerinden seçilebilir. Lisans düzeyindeki devam koşulları geçerli olmak üzere seçilen lisans derslerinden alınan notlar, lisans öğrencileri ile aynı ölçütlere göre değerlendirilir. Ancak bu öğrencilerin başarı koşulları, lisansüstü programdaki başarı değerlendirme ölçütlerine göre belirlenir. Ayrıca enstitü ana bilim/ana sanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile diğer eş değer yükseköğretim kurumlarında verilmekte olan derslerden en fazla her biri en az 6 AKTS değerinde olan 2 ders seçilebilir. Ancak, bir AKTS değerinde düşük olan derslerin alınıp alınmaması enstitü yönetim kurulunca kararlaştırılır. Diğer yükseköğretim kurumlarından alınacak derslerin Üniversitenin öğretim programlarında açılmamış olması gerekir.",
+      "quote": "Aynı Yönetmeliğin 40 ıncı maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 61 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "61",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 61- (1) Öğrencilerin disiplin iş ve işlemlerinde, 2547 sayılı Kanunun 54 üncü maddesi hükümleri uygulanır.",
+      "quote": "Aynı Yönetmeliğin 61 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   }
+  ]
+ },
+ {
+  "day": "2026-04-22",
+  "file": "20260422-2.htm",
+  "issue": "33232",
+  "regulation": "MARMARA ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260422-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40913&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/8/2024 tarihli ve 32630 sayılı Resmî Gazete’de yayımlanan Marmara Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinin 8 inci maddesinin birinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "birinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Mezun durumda olan/olabilecek adayların başvurusuna ilişkin esaslar, ALES puanının %50'den az olmamak koşuluyla ne kadar ağırlıkla değerlendirmeye alınacağı ve tezli yüksek lisans eğitim-öğretime öğrenci kabulüne dair diğer hususlar Senato tarafından belirlenir.",
+      "quote": "12/8/2024 tarihli ve 32630 sayılı Resmî Gazete’de yayımlanan Marmara Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinin 8 inci maddesinin birinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-04-22"
+   }
+  ]
+ },
+ {
+  "day": "2026-04-22",
+  "file": "20260422-3.htm",
+  "issue": "33232",
+  "regulation": "Özel Tüketim Vergisi (II) Sayılı Liste Uygulama Genel Tebliğ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260422-3.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "18/4/2015 tarihli ve 29330 sayılı Resmî Gazete’de yayımlanan Özel Tüketim Vergisi (II) Sayılı Liste Uygulama Genel Tebliğinin (II/C/1.1) bölümünde yer alan “(II/C/1.3)” ibaresi “(II/C/1.3.1)” olarak değiştirilmiş ve “Yerli katkı oranı” tanımından sonra gelmek üzere aşağıdaki tanım eklenmiştir.",
+    "changes": []
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin (II/C/1.3) bölümüne “1.3. Engellilik Derecesi %90’ın Altında Olanların Taşıt Alımlarında İstisna” başlığından sonra gelmek üzere “1.3.1. Bizzat Kullanma Amacıyla Engelliliğine Uygun Hareket Ettirici Tertibat Yaptıranların Taşıt Alımlarında İstisna” başlığı eklenmiş ve “1.3.1” bölümünden sonra gelmek üzere aşağıdaki bölüm eklenmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-04-22",
+  "file": "20260422-4.htm",
+  "issue": "33232",
+  "regulation": "TIBBİ CİHAZLARIN ELEKTRONİK KULLANIM TALİMATLARINA İLİŞKİN TEBLİĞ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260422-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40132&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ 16/7/2025 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "6/4/2023 tarihli ve 32155 sayılı Resmî Gazete’de yayımlanan Tıbbi Cihazların Elektronik Kullanım Talimatlarına İlişkin Tebliğin 2 nci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "repeal",
+      "place": "ikinci fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "6/4/2023 tarihli ve 32155 sayılı Resmî Gazete’de yayımlanan Tıbbi Cihazların Elektronik Kullanım Talimatlarına İlişkin Tebliğin 2 nci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-07-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 4 üncü maddesinin birinci fıkrasının (c) bendinde yer alan “Tıbbi cihazı” ibaresi “Cihazı” şeklinde değiştirilmiş ve aynı fıkranın (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (c) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Tıbbi cihazı",
+      "new": "Cihazı",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin birinci fıkrasının (c) bendinde yer alan “Tıbbi cihazı” ibaresi “Cihazı” şeklinde değiştirilmiş ve aynı fıkranın (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "ve aynı fıkranın (ç) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "ç) Sabit kurulumlu cihazlar: Bir sağlık kuruluşunun spesifik bir konumuna, bu konumdan taşınamayacak veya araç ve aparatlar kullanılmadan sökülemeyecek şekilde kurulması, sabitlenmesi veya başka bir şekilde korunması amaçlanan ve özellikle gezici sağlık hizmeti veren bir kuruluş bünyesinde kullanılması amaçlanmayan cihazları,",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin birinci fıkrasının (c) bendinde yer alan “Tıbbi cihazı” ibaresi “Cihazı” şeklinde değiştirilmiş ve aynı fıkranın (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-07-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 5 inci maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) İmalatçılar, kullanım talimatlarının Tıbbi Cihaz Yönetmeliğinin 1 inci maddesinin ikinci fıkrasında atıfta bulunulan ve profesyonel kullanıcılar tarafından kullanılmak üzere tasarlanmış cihazlara ilişkin olduğu durumlarda, bu talimatları kâğıt yerine elektronik ortamda sağlayabilir.\n(2) Profesyonel kullanıcılar tarafından kullanılmak üzere tasarlanmış bir cihazın, meslekten olmayan kişiler tarafından da kullanılacağının makul olarak öngörülebildiği durumlarda, imalatçılar meslekten olmayan kişilere yönelik kullanım talimatlarını kâğıt formunda sağlar.",
+      "quote": "Aynı Tebliğin 5 inci maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-07-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 7 nci maddesinin birinci fıkrasının (e) bendinde yer alan “tıbbi cihazlardaki” ibaresi “cihazlardaki” şeklinde, (ı) bendinde yer alan “kullanıcıya ya da hastaya sunulduğu” ibaresi “sunulduğu” şeklinde değiştirilmiş, (i) bendi yürürlükten kaldırılmış ve aynı fıkranın (j) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (e) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "tıbbi cihazlardaki",
+      "new": "cihazlardaki",
+      "quote": "Aynı Tebliğin 7 nci maddesinin birinci fıkrasının (e) bendinde yer alan “tıbbi cihazlardaki” ibaresi “cihazlardaki” şeklinde, (ı) bendinde yer alan “kullanıcıya ya da hastaya sunulduğu” ibaresi “sunulduğu” şeklinde değiştirilmiş, (i) bendi yürürlükten kaldırılmış ve aynı fıkranın (j) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "(ı) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "kullanıcıya ya da hastaya sunulduğu",
+      "new": "sunulduğu",
+      "quote": "Aynı Tebliğin 7 nci maddesinin birinci fıkrasının (e) bendinde yer alan “tıbbi cihazlardaki” ibaresi “cihazlardaki” şeklinde, (ı) bendinde yer alan “kullanıcıya ya da hastaya sunulduğu” ibaresi “sunulduğu” şeklinde değiştirilmiş, (i) bendi yürürlükten kaldırılmış ve aynı fıkranın (j) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "7",
+      "action": "repeal",
+      "place": "(i) bendi yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Tebliğin 7 nci maddesinin birinci fıkrasının (e) bendinde yer alan “tıbbi cihazlardaki” ibaresi “cihazlardaki” şeklinde, (ı) bendinde yer alan “kullanıcıya ya da hastaya sunulduğu” ibaresi “sunulduğu” şeklinde değiştirilmiş, (i) bendi yürürlükten kaldırılmış ve aynı fıkranın (j) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "7",
+      "action": "replace",
+      "place": "ve aynı fıkranın (j) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "j) İmalatçılar (ğ) ve (h) bentlerinde belirtilen süreler boyunca, kullanım talimatlarının yayımlanmış olan tüm elektronik sürümlerini ve bunların yayımlanma tarihlerini internet sitesinde bulundurur veya artık geçerli olmayan sürümler söz konusu olduğunda ise, talep üzerine sunulması için hazır bulundurur.",
+      "quote": "Aynı Tebliğin 7 nci maddesinin birinci fıkrasının (e) bendinde yer alan “tıbbi cihazlardaki” ibaresi “cihazlardaki” şeklinde, (ı) bendinde yer alan “kullanıcıya ya da hastaya sunulduğu” ibaresi “sunulduğu” şeklinde değiştirilmiş, (i) bendi yürürlükten kaldırılmış ve aynı fıkranın (j) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-07-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 8 inci maddesinin birinci fıkrasında yer alan “Sabit kurulumlu tıbbi cihazlar” ibaresi “Sabit kurulumlu cihazlar” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Sabit kurulumlu tıbbi cihazlar",
+      "new": "Sabit kurulumlu cihazlar",
+      "quote": "Aynı Tebliğin 8 inci maddesinin birinci fıkrasında yer alan “Sabit kurulumlu tıbbi cihazlar” ibaresi “Sabit kurulumlu cihazlar” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "8",
+      "action": "repeal",
+      "place": "dördüncü fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Tebliğin 8 inci maddesinin birinci fıkrasında yer alan “Sabit kurulumlu tıbbi cihazlar” ibaresi “Sabit kurulumlu cihazlar” şeklinde değiştirilmiş ve aynı maddenin dördüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-07-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 9 uncu maddesinin ikinci fıkrasının (e) bendi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "repeal",
+      "place": "ikinci fıkrasının (e) bendi yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Tebliğin 9 uncu maddesinin ikinci fıkrasının (e) bendi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "9",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(3) Uygulanabilir olduğu şekilde, Tıbbi Cihaz Yönetmeliğinin 111 inci maddesinin birinci fıkrasının (a) bendi veya geçici 1 inci maddesinin on yedinci fıkrasının (a) bendi uyarınca, mezkur Yönetmeliğin 28 inci maddesinde atıfta bulunulan UDI veri tabanına cihazların kaydının geçerli olduğu tarihten geç olmamak üzere, imalatçı bu maddenin ikinci fıkrasının (d) bendinde atıfta bulunulan internet adresini, Tıbbi Cihaz Yönetmeliğinin Ek VI Kısım B’sinin, 22 numaralı maddesi uyarınca UDI veri tabanına sağlar.",
+      "quote": "Aynı Tebliğin 9 uncu maddesinin ikinci fıkrasının (e) bendi yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-07-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 10 uncu maddesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Tebliğin 10 uncu maddesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-07-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 11 inci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "repeal",
+      "place": "ikinci fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Tebliğin 11 inci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-07-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 12 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 12- (1) Bu Tebliğ;\na) Tıbbi Cihazların Elektronik Kullanım Talimatlarına İlişkin 14/12/2021 tarihli ve (AB) 2021/2226 sayılı Komisyon Uygulama Tüzüğü,\nb) (AB) 2021/2226 sayılı Uygulama Tüzüğünü kullanım talimatını elektronik ortamda sunabilen tıbbi cihazlar bakımından tadil eden 25/6/2025 tarihli ve (AB) 2025/1234 sayılı Komisyon Uygulama Tüzüğü,\ndikkate alınarak Avrupa Birliği mevzuatına uyum çerçevesinde hazırlanmıştır.",
+      "quote": "Aynı Tebliğin 12 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-07-16"
+   }
+  ]
+ }
+]

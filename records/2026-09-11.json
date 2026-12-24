@@ -1,0 +1,186 @@
+[
+ {
+  "day": "2026-09-11",
+  "file": "20260911-1.htm",
+  "issue": "33367",
+  "regulation": "İZMİR BAKIRÇAY ÜNİVERSİTESİ ÖN LİSANS VE LİSANS EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260911-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39706&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "9/9/2022 tarihli ve 31948 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 1 inci ve 2 nci maddelerinde yer alan “Tıp Fakültesi hariç,” ibareleri yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "repeal_phrase",
+      "place": "yer alan “…” ibareleri yürürlükten kaldırılmıştır",
+      "old": "Tıp Fakültesi hariç,",
+      "new": "",
+      "quote": "9/9/2022 tarihli ve 31948 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 1 inci ve 2 nci maddelerinde yer alan “Tıp Fakültesi hariç,” ibareleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "2",
+      "action": "repeal_phrase",
+      "place": "yer alan “…” ibareleri yürürlükten kaldırılmıştır",
+      "old": "Tıp Fakültesi hariç,",
+      "new": "",
+      "quote": "9/9/2022 tarihli ve 31948 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 1 inci ve 2 nci maddelerinde yer alan “Tıp Fakültesi hariç,” ibareleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin başlığı “Uluslararası öğrenciler” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Uluslararası öğrenciler",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin başlığı “Uluslararası öğrenciler” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Dikey geçiş öğrencilerinin kayıt usul ve esasları, 19/2/2002 tarihli ve 24676 sayılı Resmî Gazete’de yayımlanan Meslek Yüksekokulları ve Açıköğretim Ön Lisans Programları Mezunlarının Lisans Öğrenimine Devamları Hakkında Yönetmelik hükümlerine ve Senato tarafından kabul edilen ilgili yönergeye göre yürütülür.",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Güz ve bahar yarıyıllarının her birinin normal süresi en az on dört hafta, yıllık programlarda ise bu süre en az yirmi sekiz haftadır. Gerekli hallerde bu süreler Senato tarafından uzatılabilir.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 18 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Üniversitede yaz öğretiminin yapılıp yapılmayacağı, yaz öğretiminin uygulama esasları ile takvimi Senato tarafından kabul edilen ilgili yönergeye göre belirlenir.",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin ikinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace",
+      "place": "ikinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Kuramsal (teorik) saatlerin en az %70’ine veya uygulama saatlerinin en az %80’ine katılmayan öğrenci, o dersin yarıyıl/yıl sonu sınavına giremez.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin ikinci ve beşinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(9) Programların belirlenen müfredatlarında bir yılda alınması gereken zorunlu ve seçmeli derslerin toplamı 60 AKTS’dir. Gerekli hallerde alınması gereken AKTS miktarı Senato kararı ile artırılabilir.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(10) Tıp Fakültesi için bu madde hükümleri uygulanmaz. Tıp Fakültesinde öğretim planlarının oluşturulmasına ilişkin usul ve esaslar Senato tarafından kabul edilen ilgili yönergeye göre belirlenir.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin üçüncü, dördüncü, beşinci, altıncı, yedinci, sekizinci ve dokuzuncu fıkraları yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "repeal",
+      "place": "üçüncü, dördüncü, beşinci, altıncı, yedinci, sekizinci ve dokuzuncu fıkraları yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin üçüncü, dördüncü, beşinci, altıncı, yedinci, sekizinci ve dokuzuncu fıkraları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 27 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "27",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Kayıt dondurma, öğrencilerin ilgili yönetim kurulu kararı ile geçici bir süre için kayıtlı oldukları program veya programlara ara vermeleridir. Öğrenciler, haklı ve geçerli bir mazerete dayanarak ilgili yönetim kurulu kararı ile bir defada en çok iki yarıyıl ve öğrenim süresi boyunca toplam olarak en çok dört yarıyıl kayıt dondurabilir. Kayıt dondurulan süre azami öğrenim süresinden sayılmaz. Ancak rahatsızlığı ve tedavi sürecinin devam etmesi nedeniyle kayıt dondurma talebinde bulunan öğrenciler ile hükümlü öğrenciler için mazeretleri ilgili yönetim kurulu tarafından değerlendirilerek azami öğretim süresinden sayılmadan dört yarıyıldan fazla kayıt dondurulabilmesine karar verilebilir.",
+      "quote": "Aynı Yönetmeliğin 27 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-11"
+   }
+  ]
+ }
+]

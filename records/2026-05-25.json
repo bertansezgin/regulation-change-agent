@@ -1,0 +1,30 @@
+[
+ {
+  "day": "2026-05-25",
+  "file": "20260525-1.htm",
+  "issue": "33264",
+  "regulation": "KİLİS 7 ARALIK ÜNİVERSİTESİ SÜREKLİ EĞİTİM MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260525-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=11737&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "25/11/2007 tarihli ve 26711 sayılı Resmî Gazete’de yayımlanan Kilis 7 Aralık Üniversitesi Sürekli Eğitim Merkezi Yönetmeliğinin 8 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Merkez Müdürü; Merkezin faaliyet alanları ile ilgili çalışmaları bulunan Üniversitenin kadrolu öğretim elemanları arasından Rektör tarafından üç yıl süre için görevlendirilir.",
+      "quote": "25/11/2007 tarihli ve 26711 sayılı Resmî Gazete’de yayımlanan Kilis 7 Aralık Üniversitesi Sürekli Eğitim Merkezi Yönetmeliğinin 8 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-25"
+   }
+  ]
+ }
+]

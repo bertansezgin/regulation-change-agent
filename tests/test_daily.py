@@ -1,0 +1,24 @@
+"""The daily job without the network."""
+import datetime as dt
+import json
+
+from regagent import daily
+
+
+def rec(file, state):
+    return {"day": "2026-12-20", "file": file, "regulation": "X", "gazette": "http://g/" + file, "official": "http://m", "items": [{"state": "read", "order": "", "changes": [{"state": state}]}]}
+
+
+def test_waiting_documents_are_read_again_and_one_failure_does_not_stop_the_run(tmp_path, monkeypatch):
+    records, work = tmp_path / "records", tmp_path / "work"
+    records.mkdir()
+    daily.save(records, {f: rec(f, s) for f, s in (("20261220-1.htm", "waiting"), ("20261220-2.htm", "confirmed"), ("20261220-10.htm", "waiting"))}, {"2026-12-20"})
+    monkeypatch.setattr(daily.gazette, "download", lambda day, root: [])
+    monkeypatch.setattr(daily.gazette, "fetch", lambda url: b"x")
+    monkeypatch.setattr(daily.prepare, "one", lambda path, root, seen: {"file": path.name, "error": "site down" if "-10" in path.name else None})
+    monkeypatch.setattr(daily.publish, "record", lambda root, t: rec(t["file"], "confirmed"))
+    line = daily.run(work, records, dt.date(2026, 12, 24))
+    assert (line["looked_at_again"], line["newly_confirmed"], [f["file"] for f in line["failed"]]) == (1, 1, ["20261220-10.htm"])
+    saved = json.loads((records / "2026-12-20.json").read_text())
+    assert [(r["file"], daily.states(r)) for r in saved] == [("20261220-1.htm", ["confirmed"]), ("20261220-2.htm", ["confirmed"]), ("20261220-10.htm", ["waiting"])]
+    assert len((records / "runs.jsonl").read_text().splitlines()) == 1

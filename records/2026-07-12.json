@@ -1,0 +1,262 @@
+[
+ {
+  "day": "2026-07-12",
+  "file": "20260712-1.htm",
+  "issue": "33308",
+  "regulation": "ADANA ALPARSLAN TÜRKEŞ BİLİM VE TEKNOLOJİ ÜNİVERSİTESİ KADIN VE AİLE ÇALIŞMALARI UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260712-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23608&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "28/5/2017 tarihli ve 30079 sayılı Resmî Gazete’de yayımlanan Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Kadın Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliğinin adı “Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliği” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "title",
+      "action": "replace",
+      "place": "28/5/2017 tarihli ve 30079 sayılı resmî gazete’de yayımlanan yönetmeliğinin adı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliği",
+      "quote": "28/5/2017 tarihli ve 30079 sayılı Resmî Gazete’de yayımlanan Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Kadın Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliğinin adı “Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezi Yönetmeliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 1 inci, 2 nci ve 4 üncü maddelerinde yer alan “Kadın” ibareleri “Kadın ve Aile” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Kadın",
+      "new": "Kadın ve Aile",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci ve 4 üncü maddelerinde yer alan “Kadın” ibareleri “Kadın ve Aile” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "2",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Kadın",
+      "new": "Kadın ve Aile",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci ve 4 üncü maddelerinde yer alan “Kadın” ibareleri “Kadın ve Aile” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Kadın",
+      "new": "Kadın ve Aile",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci ve 4 üncü maddelerinde yer alan “Kadın” ibareleri “Kadın ve Aile” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 5- (1) Merkezin amacı; temel hak ve özgürlüklerin vazgeçilemez, ayrılamaz ve bölünemez bir parçası olarak kadınlara insan haklarının tam uygulanmasını sağlamak, kadın ve aile sorunlarına karşı duyarlılık geliştirmek, kadının bireysel ve toplumsal kimlik kazanımında yaşadığı sorunlara dair farkındalık yaratmak, bu sorunlara çözüm önerileri geliştirmek, kadın ve aile çalışmalarına yönelik tüm ulusal ve uluslararası alanda araştırma ve çalışmalar yürütmek; kongre, sempozyum, proje ve eğitimler organize ederek kadın ve aile konusunda toplum ve Üniversite arasındaki iletişimi sağlamaktır.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinde yer alan “Kadın” ibareleri “Kadın ve aile” şeklinde değiştirilmiş ve aynı maddenin birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiş",
+      "old": "Kadın",
+      "new": "Kadın ve aile",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinde yer alan “Kadın” ibareleri “Kadın ve aile” şeklinde değiştirilmiş ve aynı maddenin birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "e) Üniversite bünyesinde kadın ve aile sorunları ile toplumsal cinsiyet temelli programların açılmasına katkı sunmak, mevcut programlar içinde ilgili alanlarda dersler açılmasını sağlamak, lisans ve yüksek lisans öğrencilerini bu alanlarda araştırma yapmaya teşvik etmek,",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinde yer alan “Kadın” ibareleri “Kadın ve aile” şeklinde değiştirilmiş ve aynı maddenin birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-12",
+  "file": "20260712-3.htm",
+  "issue": "33308",
+  "regulation": "BOĞAZİÇİ ÜNİVERSİTESİ LİSANS EĞİTİM-ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260712-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=22564&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "11/6/2016 tarihli ve 29739 sayılı Resmî Gazete’de yayımlanan Boğaziçi Üniversitesi Lisans Eğitim-Öğretim Yönetmeliğinin 30 uncu maddesinin beşinci fıkrasına birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "add",
+      "place": "beşinci fıkrasına birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Tekrar edebileceği derslerin toplam kredisi 15’in altında ise, 15 krediyi geçmemek şartıyla ilgili yönetim kurulu kararıyla ikiden fazla yeni ders alabilir.",
+      "quote": "11/6/2016 tarihli ve 29739 sayılı Resmî Gazete’de yayımlanan Boğaziçi Üniversitesi Lisans Eğitim-Öğretim Yönetmeliğinin 30 uncu maddesinin beşinci fıkrasına birinci cümlesinden sonra gelmek üzere aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-12",
+  "file": "20260712-4.htm",
+  "issue": "33308",
+  "regulation": "BOĞAZİÇİ ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260712-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23306&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "6/2/2017 tarihli ve 29971 sayılı Resmî Gazete’de yayımlanan Boğaziçi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinin 11 inci maddesinin ikinci fıkrasında yer alan “Öğrenci İşleri Daire Başkanlığına” ibaresi “ilgili enstitünün öğrenci işleri ofisine” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Öğrenci İşleri Daire Başkanlığına",
+      "new": "ilgili enstitünün öğrenci işleri ofisine",
+      "quote": "6/2/2017 tarihli ve 29971 sayılı Resmî Gazete’de yayımlanan Boğaziçi Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinin 11 inci maddesinin ikinci fıkrasında yer alan “Öğrenci İşleri Daire Başkanlığına” ibaresi “ilgili enstitünün öğrenci işleri ofisine” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (g) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "birinci fıkrasının (g) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "g) İlgili anabilim dalı tarafından ilgili bilim alanında adayların yeterlilik düzeylerinin değerlendirilmesi için, ilgili anabilim dalının önerdiği öğretim üyeleri arasından üç asıl üye, iki yedek üyeden oluşan ve ilgili enstitü yönetim kurulu tarafından onaylanan kabul komisyonunca yapılan yazılı/sözlü sınavda başarılı olmaları ve belirlenen bilimsel değerlendirme koşullarını sağlamaları,",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (g) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrasında yer alan “orta” ibaresi “alt orta” şeklinde ve “ileri” ibaresi “en az orta” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "orta",
+      "new": "alt orta",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrasında yer alan “orta” ibaresi “alt orta” şeklinde ve “ileri” ibaresi “en az orta” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "ve “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "ileri",
+      "new": "en az orta",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrasında yer alan “orta” ibaresi “alt orta” şeklinde ve “ileri” ibaresi “en az orta” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Doğum yapan lisansüstü kadın öğrencilere talepleri halinde doğum sonrası iki yarıyıl/dönem süresine sayılmadan izin verilebilir.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasında yer alan “400” ibaresi “300 ve 400” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "28",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "400",
+      "new": "300 ve 400",
+      "quote": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasında yer alan “400” ibaresi “300 ve 400” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 32 nci maddesinin birinci fıkrasında yer alan “400” ibaresi “300 ve 400” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "32",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "400",
+      "new": "300 ve 400",
+      "quote": "Aynı Yönetmeliğin 32 nci maddesinin birinci fıkrasında yer alan “400” ibaresi “300 ve 400” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-12"
+   }
+  ]
+ }
+]

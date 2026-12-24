@@ -1,0 +1,197 @@
+[
+ {
+  "day": "2026-07-25",
+  "file": "20260725-1.htm",
+  "issue": "33320",
+  "regulation": "Türk Optisyen-Gözlükçüler Birliği Yönetmeliği",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260725-1.htm",
+  "official": null,
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "10/12/2025 tarihli ve 33103 sayılı Resmî Gazete’de yayımlanan Türk Optisyen-Gözlükçüler Birliği Yönetmeliğinin 13 üncü maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "altıncı fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(6) Odanın organlarının seçimi ile ilgili hususlar hakkında 95 inci madde hükümleri uygulanır.",
+      "quote": "10/12/2025 tarihli ve 33103 sayılı Resmî Gazete’de yayımlanan Türk Optisyen-Gözlükçüler Birliği Yönetmeliğinin 13 üncü maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "replace",
+      "place": "altıncı fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(6) Seçimler ile ilgili diğer hususlar hakkında, 95 inci madde hükümleri uygulanır.",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 59 uncu maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "59",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Olağanüstü Büyük Genel Kurulun gündemi, günü, yeri ve saati Merkez Yönetim Kurulunca, 58 inci maddede belirtilen usule uyularak temsilcilere duyurulur.",
+      "quote": "Aynı Yönetmeliğin 59 uncu maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-25"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-25",
+  "file": "20260725-2.htm",
+  "issue": "33320",
+  "regulation": "Türk Mühendis ve Mimar Odaları Birliği Petrol Mühendisleri Odası Ana Yönetmeliği",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260725-2.htm",
+  "official": null,
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "17/2/2006 tarihli ve 26083 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Petrol Mühendisleri Odası Ana Yönetmeliğinin adı “Türk Mühendis ve Mimar Odaları Birliği Petrol ve Doğal Gaz Mühendisleri Odası Ana Yönetmeliği” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "title",
+      "action": "replace",
+      "place": "17/2/2006 tarihli ve 26083 sayılı resmî gazete’de yayımlanan yönetmeliğinin adı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Türk Mühendis ve Mimar Odaları Birliği Petrol ve Doğal Gaz Mühendisleri Odası Ana Yönetmeliği",
+      "quote": "17/2/2006 tarihli ve 26083 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Petrol Mühendisleri Odası Ana Yönetmeliğinin adı “Türk Mühendis ve Mimar Odaları Birliği Petrol ve Doğal Gaz Mühendisleri Odası Ana Yönetmeliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 1 inci, 2 nci ve 4 üncü maddelerinde yer alan “Petrol” ibarelerinden sonra gelmek üzere “ve Doğal Gaz” ibareleri eklenmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "add_phrase",
+      "place": "yer alan “…” ibarelerinden sonra gelmek üzere “…” ibareleri eklenmiştir",
+      "old": "Petrol",
+      "new": "ve Doğal Gaz",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci ve 4 üncü maddelerinde yer alan “Petrol” ibarelerinden sonra gelmek üzere “ve Doğal Gaz” ibareleri eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "2",
+      "action": "add_phrase",
+      "place": "yer alan “…” ibarelerinden sonra gelmek üzere “…” ibareleri eklenmiştir",
+      "old": "Petrol",
+      "new": "ve Doğal Gaz",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci ve 4 üncü maddelerinde yer alan “Petrol” ibarelerinden sonra gelmek üzere “ve Doğal Gaz” ibareleri eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "4",
+      "action": "add_phrase",
+      "place": "yer alan “…” ibarelerinden sonra gelmek üzere “…” ibareleri eklenmiştir",
+      "old": "Petrol",
+      "new": "ve Doğal Gaz",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci ve 4 üncü maddelerinde yer alan “Petrol” ibarelerinden sonra gelmek üzere “ve Doğal Gaz” ibareleri eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinde yer alan “Türk Mühendis ve Mimar Odaları Birliği Petrol” ibaresinden sonra gelmek üzere “ve Doğal Gaz” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add_phrase",
+      "place": "yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "Türk Mühendis ve Mimar Odaları Birliği Petrol",
+      "new": "ve Doğal Gaz",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinde yer alan “Türk Mühendis ve Mimar Odaları Birliği Petrol” ibaresinden sonra gelmek üzere “ve Doğal Gaz” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (a) bendinde yer alan “çalışmaya yetkili petrol” ibaresinden sonra gelmek üzere “ve doğal gaz” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (a) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "çalışmaya yetkili petrol",
+      "new": "ve doğal gaz",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (a) bendinde yer alan “çalışmaya yetkili petrol” ibaresinden sonra gelmek üzere “ve doğal gaz” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 46 ncı maddesinin birinci fıkrasında yer alan “petrol” ibaresinden sonra gelmek üzere “ve doğal gaz” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "46",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "petrol",
+      "new": "ve doğal gaz",
+      "quote": "Aynı Yönetmeliğin 46 ncı maddesinin birinci fıkrasında yer alan “petrol” ibaresinden sonra gelmek üzere “ve doğal gaz” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 67 nci maddesinde yer alan “Petrol” ibaresinden sonra gelmek üzere “ve Doğal Gaz” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "67",
+      "action": "add_phrase",
+      "place": "yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "Petrol",
+      "new": "ve Doğal Gaz",
+      "quote": "Aynı Yönetmeliğin 67 nci maddesinde yer alan “Petrol” ibaresinden sonra gelmek üzere “ve Doğal Gaz” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-25"
+   }
+  ]
+ }
+]

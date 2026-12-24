@@ -1,0 +1,2141 @@
+{
+ "model": "qwen3:8b-q8_0",
+ "think": false,
+ "summary": {
+  "questions": 48,
+  "right": 38,
+  "left_to_a_person": 3,
+  "missed": "0/24",
+  "false_alarm": "7/24",
+  "right_with_expected_article": 32,
+  "answers_sent_back": 0,
+  "seconds_per_question": 53.3,
+  "read_tokens_per_s": 303,
+  "write_tokens_per_s": 6.1,
+  "longest_context": 6184
+ },
+ "rows": [
+  {
+   "id": "20260429-3-evet",
+   "who": "Yetki belgesi olan bir ikinci el oto galericisiyim. İş yerimi başka bir adrese taşıdım.",
+   "affected": true,
+   "articles": [
+    "8"
+   ],
+   "said": true,
+   "article": "8",
+   "quote": "Yetki belgesinin tadili ve yenilenmesi MADDE 8- (1) Yetki belgesi, ticaret ünvanı veya işletme adı değişikliği hariç olmak üzere, içeriğindeki bilgilerden herhangi birinde değişiklik olması durumunda tadil edilir. Ticaret ünvanı veya işletme adının değişmesi durumunda yetki belgesi yenilenir. Tadil ve yenileme başvurusu, değişikliğin gerçekleştiği tarihten itibaren otuz gün içinde Bilgi Sistemi üzerinden yapılır ve il müdürlüğünce başvuru tarihinden itibaren on gün içinde sonuçlandırılır.",
+   "explanation": "Kişi, yetki belgesi olan bir ikinci el oto galeri sahibidir ve iş yerini başka bir adrese taşımıştır. Bu durum, yetki belgesinin tadilini gerektirir. Değişiklikler, yetki belgesinin tadil ve yenilenmesiyle ilgilidir ve bu kişiye doğrudan uygulanabilir.",
+   "refused": 0,
+   "applies": [
+    "D4"
+   ],
+   "opened": [
+    "22"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "22"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kişi, yetki belgesi olan bir ikinci el oto galeri sahibidir ve iş yerini başka bir adrese taşımıştır. Bu durum, yetki belgesinin tadilini gerektirir. Değişiklikler, yetki belgesinin tadil ve yenilenmesiyle ilgilidir ve bu kişiye doğrudan uygulanabilir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "maybe",
+      "D2": "maybe",
+      "D3": "no",
+      "D4": "yes",
+      "D5": "maybe",
+      "D6": "no"
+     },
+     "evidence": "D4"
+    }
+   ],
+   "seconds": 47.9
+  },
+  {
+   "id": "20260429-3-hayir",
+   "who": "Araç kiralama şirketiyiz. İki yıldır şirket adına kayıtlı olan filo araçlarımızı satıyoruz.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": true,
+   "article": "8",
+   "quote": "Yetki belgesinin tadili ve yenilenmesi MADDE 8- (1) Yetki belgesi, ticaret ünvanı veya işletme adı değişikliği hariç olmak üzere, içeriğindeki bilgilerden herhangi birinde değişiklik olması durumunda tadil edilir. Ticaret ünvanı veya işletme adının değişmesi durumunda yetki belgesi yenilenir. Tadil ve yenileme başvurusu, değişikliğin gerçekleştiği tarihten itibaren otuz gün içinde Bilgi Sistemi üzerinden yapılır ve il müdürlüğünce başvuru tarihinden itibaren on gün içinde sonuçlandırılır.",
+   "explanation": "Araç kiralama şirketinizin, ikinci el motorlu kara taşıtı satışı yapması durumunda, ilan platformlarının yükümlülüklerine tabi kalacağından, bu değişiklikler ilgilidir.",
+   "refused": 0,
+   "applies": [
+    "D4"
+   ],
+   "opened": [
+    "22"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "22"
+    },
+    {
+     "action": "answer",
+     "explanation": "Araç kiralama şirketinizin, ikinci el motorlu kara taşıtı satışı yapması durumunda, ilan platformlarının yükümlülüklerine tabi kalacağından, bu değişiklikler ilgilidir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "maybe",
+      "D2": "maybe",
+      "D3": "no",
+      "D4": "yes",
+      "D5": "maybe",
+      "D6": "no"
+     },
+     "evidence": "22.1"
+    }
+   ],
+   "seconds": 36.6
+  },
+  {
+   "id": "20260604-3-evet",
+   "who": "Denizde ağ kafeslerde çipura yetiştiriyoruz. Son yıllarda onaylı kapasitemizin ancak yarısı kadar üretebildik.",
+   "affected": true,
+   "articles": [
+    "11",
+    "geçici 1"
+   ],
+   "said": true,
+   "article": "11",
+   "quote": "f) Deniz veya baraj gölünde ağ kafeste su ürünleri yetiştiriciliği yapan tesisin, üçer yıllık dönem içinde onaylı proje kapasitesinin %75’inin altında üretim yapması halinde, gerçekleştirdiği üretim miktarı dikkate alınarak Bakanlık Merkez Teşkilatı tarafından belirlenen usul ve esaslara göre proje kapasitesi ve tahsis edilen su alanı yeniden belirlenir. g) Tesise ait yeni proje kapasitesi ve tahsis edilen su alanı; tesis denetim raporları, nakil belgeleri ve izleme sistemlerinden elde edilen veriler esas alınarak il müdürlüğünün teklifi üzerine Bakanlık Merkez Teşkilatı tarafından belirlenir ve yeni kapasite ve tahsis edilen su alanı, il müdürlüğünce müteşebbise tebliğ edilir. ğ) Müteşebbis, tebliğ tarihinden itibaren üç ay içerisinde belirlenen yeni kapasite ve tahsis edilen su alanına uygun olarak hazırlatacağı revize projesini onaylatmak ve belirlenmiş olan yeni kapasite ve tahsis edilen su alanına göre üretim yapmak zorundadır. h) Su ürünleri yetiştiricilik belge onay tarihi esas alınırken kapasite değişikliği haricindeki belge değişikliklerinde ilk belge onay tarihi, tesisin devri durumunda ise devralan kişinin adına düzenlenen belge onay tarihi göz önünde bulundurulur.",
+   "explanation": "Kişi, denizde ağ kafeslerde çipura yetiştiriciliği yapmaktadır ve son yıllarda onaylı kapasitemizin ancak yarısı kadar üretim yapabildiği için durumu açıklamıştır. Bu durum, yönetmelikteki değişikliklerin kapsamına girer çünkü madde 11 ve madde 14’te yer alan hükümler, üretim kapasitesi ve üretim miktarı ile ilgili düzenlemeler içerir.",
+   "refused": 0,
+   "applies": [
+    "D4"
+   ],
+   "opened": [
+    "21",
+    "18"
+   ],
+   "steps": 3,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "21"
+    },
+    {
+     "action": "read_article",
+     "article": "18"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kişi, denizde ağ kafeslerde çipura yetiştiriciliği yapmaktadır ve son yıllarda onaylı kapasitemizin ancak yarısı kadar üretim yapabildiği için durumu açıklamıştır. Bu durum, yönetmelikteki değişikliklerin kapsamına girer çünkü madde 11 ve madde 14’te yer alan hükümler, üretim kapasitesi ve üretim miktarı ile ilgili düzenlemeler içerir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "maybe",
+      "D4": "yes",
+      "D5": "maybe",
+      "D6": "no",
+      "D7": "no",
+      "D8": "maybe",
+      "D9": "no"
+     },
+     "evidence": "D4"
+    }
+   ],
+   "seconds": 67.9
+  },
+  {
+   "id": "20260604-3-hayir",
+   "who": "Teknemle denizde avladığım balıkları halde satıyorum. Yetiştiricilik yapmıyorum.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "2",
+   "quote": "Madde 2 - Bu Yönetmelik, denizlerde, iç sularda ve bunlara bağlantılı sularda yapılacak su ürünleri yetiştiriciliğine ilişkin tesislerin kurulma yerleri, müracaat şekli ve talebin değerlendirilmesi, ön izin, proje onayı (kesin izin), projenin iptal edilmesi, proje değişiklikleri, deneme üretimi, mecburi yer değişikliği, entegre tesis kurulması, proje devri, orkinos yetiştiriciliği (besiciliği), organik su ürünleri yetiştiriciliği, su ürünleri yetiştiricilik belgesi, yumurta, yavru ve damızlık materyal ithali, teknik eleman istihdamı, su ürünleri sağlığı, çevresel etki ve koruma ve denetimle ilgili hususları kapsar.",
+   "explanation": "Kişi denizde avladığını ve halde satdığını belirtti. Yetiştiricilik yapmadığını ifade etti. Bu durumda, yönetmelik değişiklikleri yetiştiricilik faaliyetleriyle doğrudan ilgili olan tesislerin kurulumu, izinleri, proje değişiklikleri ve benzeri konuları kapsar. Ancak kişi yetiştiricilik yapmamakta ve avlamaktadır. Bu nedenle değişiklikler bu kişiyi doğrudan ilgilendirmemektedir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Kişi denizde avladığını ve halde satdığını belirtti. Yetiştiricilik yapmadığını ifade etti. Bu durumda, yönetmelik değişiklikleri yetiştiricilik faaliyetleriyle doğrudan ilgili olan tesislerin kurulumu, izinleri, proje değişiklikleri ve benzeri konuları kapsar. Ancak kişi yetiştiricilik yapmamakta ve avlamaktadır. Bu nedenle değişiklikler bu kişiyi doğrudan ilgilendirmemektedir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "no"
+     },
+     "evidence": "2.1"
+    }
+   ],
+   "seconds": 32.4
+  },
+  {
+   "id": "20260618-5-evet",
+   "who": "Limanda gemilere kumanya satan bir gümrüksüz satış mağazası işletiyoruz.",
+   "affected": true,
+   "articles": [
+    "3",
+    "12"
+   ],
+   "said": true,
+   "article": "3",
+   "quote": "d) Gemilere satış mağazası: Türk boğazlarından transit geçen veya yurt dışına sefer yapmak üzere mağazanın denetimi altında faaliyet gösterdiği gümrük müdürlüğüne bağlı limanlardan hareket eden Türk veya yabancı bayraklı gemilere kumanya olarak satış yapmak üzere açılan ve özel antrepo sayılan yerleri,",
+   "explanation": "Değişiklikler, limanda faaliyet gösteren gümrüksüz satış mağazalarının gemilere kumanya satmasıyla ilgili detayları düzenlemektedir. Bu durum, sizi doğrudan ilgilendirir.",
+   "refused": 0,
+   "applies": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Değişiklikler, limanda faaliyet gösteren gümrüksüz satış mağazalarının gemilere kumanya satmasıyla ilgili detayları düzenlemektedir. Bu durum, sizi doğrudan ilgilendirir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes",
+      "D2": "no",
+      "D3": "yes",
+      "D4": "yes"
+     },
+     "evidence": "D1"
+    }
+   ],
+   "seconds": 26.5
+  },
+  {
+   "id": "20260618-5-hayir",
+   "who": "Şehir merkezinde vergileri ödenmiş parfüm ve kozmetik satan normal bir mağazam var.",
+   "affected": false,
+   "articles": [
+    "1",
+    "3",
+    "14"
+   ],
+   "said": true,
+   "article": "14",
+   "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrasında yer alan “boş şişesi gümrük idaresine ibraz edilemeyen her bir parfüm” ibaresinden sonra gelmek üzere “ve kozmetik ürün” ibaresi eklenmiştir.",
+   "explanation": "Değişiklikler, parfüm ve kozmetik ürünleri satan bir mağazaya ait yükümlülüklerin belirlenmesini içeriyor. Bu durum, kozmetik ürünleri satan bir mağazaya doğrudan uygulanabilir.",
+   "refused": 0,
+   "applies": [
+    "D3",
+    "D4"
+   ],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Değişiklikler, parfüm ve kozmetik ürünleri satan bir mağazaya ait yükümlülüklerin belirlenmesini içeriyor. Bu durum, kozmetik ürünleri satan bir mağazaya doğrudan uygulanabilir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "yes",
+      "D4": "yes"
+     },
+     "evidence": "D4"
+    }
+   ],
+   "seconds": 17.4
+  },
+  {
+   "id": "20260611-5-evet",
+   "who": "İnternet servis sağlayıcısıyız. Yeni abonelerle uzaktan, elektronik ortamda sözleşme yapıyoruz.",
+   "affected": true,
+   "articles": [
+    "7"
+   ],
+   "said": true,
+   "article": "7",
+   "quote": "MADDE 7 – (1) (3) İşletmecinin dönemsel ya da sürekli olarak bir hizmeti yerine getirmeyi veya mal teminini üstlendiği durumlarda tarafların birbirine uygun karşılıklı rızası ile abonelik sözleşmesi yapılır. Abonelik sözleşmeleri, başvuru sahibinin kimliği, kimlik belgesi ve yüz veya parmak izi özetine ilişkin biyometrik veriler ya da kimliği doğrulayıcı şifre vasıtasıyla teyit edilmek suretiyle yazılı veya elektronik ortamda kurulur. Sözleşme kurulumunda başvuru sahibinin kimliği işletmeci tarafından aşağıdaki usullerle teyit edilir:",
+   "explanation": "Değişiklikler, abonelik sözleşmelerinin kurulumunda başvuru sahibinin kimlik teyidi süreçlerini düzenler. Bu süreç, elektronik ortamda sözleşme yapılması durumunda da geçerlidir. Bu nedenle, internet servis sağlayıcınızın yeni abonelerle uzaktan elektronik ortamda sözleşme yapması bu değişikliklerin kapsamına girer.",
+   "refused": 0,
+   "applies": [
+    "D1",
+    "D4"
+   ],
+   "opened": [
+    "28",
+    "22",
+    "7"
+   ],
+   "steps": 4,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "28"
+    },
+    {
+     "action": "read_article",
+     "article": "22"
+    },
+    {
+     "action": "read_article",
+     "article": "7"
+    },
+    {
+     "action": "answer",
+     "explanation": "Değişiklikler, abonelik sözleşmelerinin kurulumunda başvuru sahibinin kimlik teyidi süreçlerini düzenler. Bu süreç, elektronik ortamda sözleşme yapılması durumunda da geçerlidir. Bu nedenle, internet servis sağlayıcınızın yeni abonelerle uzaktan elektronik ortamda sözleşme yapması bu değişikliklerin kapsamına girer.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes",
+      "D2": "no",
+      "D3": "no",
+      "D4": "yes"
+     },
+     "evidence": "7.1"
+    }
+   ],
+   "seconds": 72.3
+  },
+  {
+   "id": "20260611-5-hayir",
+   "who": "Evlere elektrik satan bir enerji şirketiyiz. Müşterilerimizle elektrik aboneliği sözleşmesi yapıyoruz.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "28",
+   "quote": "MADDE 28 – (1) Mevzuatta, 22/12/2004 tarihli ve 25678 sayılı Resmî Gazete’de yayımlanan Telekomünikasyon Sektöründe Tüketici Hakları Yönetmeliği ile Elektronik Haberleşme Sektöründe Tüketici Hakları Yönetmeliğine yapılan atıflar bu Yönetmeliğe yapılmış sayılır.",
+   "explanation": "Evlere elektrik satan bir enerji şirketiniz olduğuna göre, bu değişiklikler sadece elektronik haberleşme sektörüne ait olan abonelik sözleşmeleriyle ilgilidir. Enerji sektörüne ait düzenlemeler bu yönetmelikle doğrudan ilişkilendirilmemiştir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [
+    "28"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "28"
+    },
+    {
+     "action": "answer",
+     "explanation": "Evlere elektrik satan bir enerji şirketiniz olduğuna göre, bu değişiklikler sadece elektronik haberleşme sektörüne ait olan abonelik sözleşmeleriyle ilgilidir. Enerji sektörüne ait düzenlemeler bu yönetmelikle doğrudan ilişkilendirilmemiştir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no"
+     },
+     "evidence": "28.1"
+    }
+   ],
+   "seconds": 27.1
+  },
+  {
+   "id": "20260701-9-evet",
+   "who": "Instagram'da 80 bin takipçim var. Markaların bana ücretsiz gönderdiği ürünleri paylaşıyorum.",
+   "affected": true,
+   "articles": [
+    "23/a",
+    "4"
+   ],
+   "said": true,
+   "article": "28/b",
+   "quote": "(1) İnternet ortamında, satıcı ve sağlayıcılar ya da bunlar adına mesafeli sözleşme kurulmasına aracılık eden aracı hizmet sağlayıcıları tarafından, tüketicilerin bir mal veya hizmete ya da satıcı veya sağlayıcılara ilişkin değerlendirme yapmasına imkân sağlanması durumunda; bu değerlendirmelerin, sadece ilgili mal veya hizmeti satın alanlar tarafından yapılmasına izin verilir. Satın alım sürecine ilişkin doğrulama yapılmasının mümkün olmadığı mecralardan alınan tüketici değerlendirmeleri yayınlanamaz.",
+   "explanation": "Kişi, Instagram'da markaların ücretsiz gönderdiği ürünleri paylaşıyor. Bu durumda, tüketici değerlendirmeleri ile ilgili yönetmelik maddeleri uygulanabilir. Özellikle 28/b maddesinde, tüketici değerlendirmelerinin nasıl yayınlanacağına dair kurallar yer alıyor. Bu kişi, markalarla anlaşarak ürünleri paylaşmakta ve bu durumda tüketici değerlendirmeleri ile ilgili kuralların uygulanması gerekebilir.",
+   "refused": 0,
+   "applies": [
+    "D17"
+   ],
+   "opened": [
+    "28/b"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "28/b"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kişi, Instagram'da markaların ücretsiz gönderdiği ürünleri paylaşıyor. Bu durumda, tüketici değerlendirmeleri ile ilgili yönetmelik maddeleri uygulanabilir. Özellikle 28/b maddesinde, tüketici değerlendirmelerinin nasıl yayınlanacağına dair kurallar yer alıyor. Bu kişi, markalarla anlaşarak ürünleri paylaşmakta ve bu durumda tüketici değerlendirmeleri ile ilgili kuralların uygulanması gerekebilir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "no",
+      "D10": "no",
+      "D11": "maybe",
+      "D12": "no",
+      "D13": "no",
+      "D14": "no",
+      "D15": "no",
+      "D16": "maybe",
+      "D17": "yes",
+      "D18": "no",
+      "D19": "no",
+      "D20": "no"
+     },
+     "evidence": "28/b.2"
+    }
+   ],
+   "seconds": 115.1
+  },
+  {
+   "id": "20260701-9-hayir",
+   "who": "Yalnızca fabrikalara endüstriyel rulman satıyoruz. Tüketiciye satışımız ve reklamımız yok.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "28/c",
+   "quote": "a) Hakkında değerlendirme yapılan satıcı veya sağlayıcılara, değerlendirmenin yayınlanmasından önce açıklama yapma veya cevap verme hakkını kullanabilmeleri için (3) kırk sekiz saat süre tanınır. (3) Tanınan bu süre içinde cevap verilmediği takdirde, değerlendirme doğrudan yayınlanır.",
+   "explanation": "Kişi, fabrikalara endüstriyel rulman satan bir işletmeden bahsediyor ve tüketiciye satış veya reklam yapmıyor. Bu durumda, 28/c maddesindeki değişiklikler, tüketici şikâyetlerinin yönetimi ve değerlendirme süreçleriyle ilgili olup, kişiyi doğrudan ilgilendirmiyor.",
+   "refused": 0,
+   "applies": [],
+   "opened": [
+    "28/c"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "28/c"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kişi, fabrikalara endüstriyel rulman satan bir işletmeden bahsediyor ve tüketiciye satış veya reklam yapmıyor. Bu durumda, 28/c maddesindeki değişiklikler, tüketici şikâyetlerinin yönetimi ve değerlendirme süreçleriyle ilgili olup, kişiyi doğrudan ilgilendirmiyor.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "no",
+      "D10": "no",
+      "D11": "no",
+      "D12": "no",
+      "D13": "no",
+      "D14": "no",
+      "D15": "no",
+      "D16": "no",
+      "D17": "no",
+      "D18": "no",
+      "D19": "no",
+      "D20": "no"
+     },
+     "evidence": "28/c.2"
+    }
+   ],
+   "seconds": 54.3
+  },
+  {
+   "id": "20260702-4-evet",
+   "who": "Özel tıbbi amaçlı gıda ithal ediyoruz. Ürünlerimiz henüz ruhsat almadı, eski izinle satıyoruz.",
+   "affected": true,
+   "articles": [
+    "geçici 1",
+    "6"
+   ],
+   "said": true,
+   "article": "geçici 1",
+   "quote": "Bu süre içerisinde ve ruhsat müracaatında bulunulan ürünler için ruhsatlandırma işlemi sonuçlandırılıncaya kadar ürünlerin mevcut izinler ile piyasaya arz edilmesi 7 nci maddeye aykırılık oluşturmaz.",
+   "explanation": "Kişi özel tıbbi amaçlı gıda ithal ediyor ve henüz ruhsat almadı, eski izinle satıyor. Değişiklikler, ruhsatın iptal edilmesi, askıya alınması ve ruhsat devri gibi konuları kapsar. Bu durum, ithalat ve ruhsat süreciyle doğrudan ilişkilidir.",
+   "refused": 0,
+   "applies": [
+    "D4",
+    "D6"
+   ],
+   "opened": [
+    "22"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "22"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kişi özel tıbbi amaçlı gıda ithal ediyor ve henüz ruhsat almadı, eski izinle satıyor. Değişiklikler, ruhsatın iptal edilmesi, askıya alınması ve ruhsat devri gibi konuları kapsar. Bu durum, ithalat ve ruhsat süreciyle doğrudan ilişkilidir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "maybe",
+      "D4": "yes",
+      "D5": "no",
+      "D6": "yes"
+     },
+     "evidence": "D4"
+    }
+   ],
+   "seconds": 50.9
+  },
+  {
+   "id": "20260702-4-hayir",
+   "who": "Sporcular için protein tozu üretiyoruz.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": true,
+   "article": "geçici 1",
+   "quote": "Bu süre içerisinde ve ruhsat müracaatında bulunulan ürünler için ruhsatlandırma işlemi sonuçlandırılıncaya kadar ürünlerin mevcut izinler ile piyasaya arz edilmesi 7 nci maddeye aykırılık oluşturmaz.",
+   "explanation": "Sporcular için protein tozu üretimi, yönetmelikte belirtilen özel tıbbi amaçlı gıdalara dahildir. Bu nedenle, değişiklikler ruhsat iptali, askıya alma ve devri gibi süreçlerle ilgili olup, üreticiyi doğrudan etkileyebilir.",
+   "refused": 0,
+   "applies": [
+    "D4",
+    "D6"
+   ],
+   "opened": [
+    "22"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "22"
+    },
+    {
+     "action": "answer",
+     "explanation": "Sporcular için protein tozu üretimi, yönetmelikte belirtilen özel tıbbi amaçlı gıdalara dahildir. Bu nedenle, değişiklikler ruhsat iptali, askıya alma ve devri gibi süreçlerle ilgili olup, üreticiyi doğrudan etkileyebilir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "maybe",
+      "D4": "yes",
+      "D5": "no",
+      "D6": "yes"
+     },
+     "evidence": "D4"
+    }
+   ],
+   "seconds": 37.4
+  },
+  {
+   "id": "20260703-8-evet",
+   "who": "Sekiz metrelik özel teknem var. Amatör denizci belgem yok ama gemici yeterlik belgem var.",
+   "affected": true,
+   "articles": [
+    "5"
+   ],
+   "said": null,
+   "article": "2",
+   "quote": "MADDE 2- (1) Bu Yönetmelik, bağlama kütüğüne veya gemi siciline kayıtlı özel tekne ve özel yat cinsindeki deniz araçları ile bunların sahiplerini ve kullanacak kişileri kapsar.",
+   "explanation": "Değişiklikler, kişiyi doğrudan ilgilendirmemektedir. Çünkü kişide amatör denizci belgesi yoktur ancak gemici yeterlik belgesi vardır ve bu belge, yönetmelik kapsamında belirtilen 'gemici yeterlik belgesi' ifadesiyle eşleştirilmektedir. Ayrıca, kişisinin özel teknesi, yönetmelik kapsamına girerken, değişikliklerin doğrudan bu kişiyi etkilemeyeceği anlaşılmaktadır.",
+   "refused": 0,
+   "applies": [],
+   "opened": [
+    "21",
+    "20"
+   ],
+   "steps": 3,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "21"
+    },
+    {
+     "action": "read_article",
+     "article": "20"
+    },
+    {
+     "action": "answer",
+     "explanation": "Değişiklikler, kişiyi doğrudan ilgilendirmemektedir. Çünkü kişide amatör denizci belgesi yoktur ancak gemici yeterlik belgesi vardır ve bu belge, yönetmelik kapsamında belirtilen 'gemici yeterlik belgesi' ifadesiyle eşleştirilmektedir. Ayrıca, kişisinin özel teknesi, yönetmelik kapsamına girerken, değişikliklerin doğrudan bu kişiyi etkilemeyeceği anlaşılmaktadır.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "maybe",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no"
+     },
+     "evidence": "2.1"
+    }
+   ],
+   "seconds": 42.7
+  },
+  {
+   "id": "20260703-8-hayir",
+   "who": "Yurt dışına yük taşıyan kuru yük gemileri işleten bir armatör şirketiz. Özel teknemiz ya da yatımız yok.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "2",
+   "quote": "MADDE 2- (1) Bu Yönetmelik, bağlama kütüğüne veya gemi siciline kayıtlı özel tekne ve özel yat cinsindeki deniz araçları ile bunların sahiplerini ve kullanacak kişileri kapsar.",
+   "explanation": "Kişi özel tekneler veya yatlarla ilgili olmayan bir faaliyet yürütüyor. Değişiklikler, özel teknelerin donatımı ve kullanacak kişilerin yeterlikleriyle ilgili. Bu nedenle değişiklikler bu kişiyi ilgilendirmiyor.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Kişi özel tekneler veya yatlarla ilgili olmayan bir faaliyet yürütüyor. Değişiklikler, özel teknelerin donatımı ve kullanacak kişilerin yeterlikleriyle ilgili. Bu nedenle değişiklikler bu kişiyi ilgilendirmiyor.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no"
+     },
+     "evidence": "2.1"
+    }
+   ],
+   "seconds": 24.2
+  },
+  {
+   "id": "20260703-9-evet",
+   "who": "Optik mağazamız var. Kontakt lensleri internet sitemizden de satmak istiyoruz.",
+   "affected": true,
+   "articles": [
+    "26"
+   ],
+   "said": true,
+   "article": "26",
+   "quote": "tüketiciye hitaben internet ortamında satışı yasak olup bu madde kapsamına girmeyen tıbbi cihazların internet ortamında satışı ise yalnızca bu Yönetmelik uyarınca yetkilendirilen satış merkezlerince yapılır. Ek-3’te yer alan cihazların tüketiciye yönelik internet ortamında satışı için satış merkezi yetki belgesi aranmaz. Ancak kontakt lens ürünlerinin tüketiciye hitaben internet ortamında satışı, yalnızca optisyenlik müessesesinin Kurum tarafından izin verilen internet sitesi üzerinden reçeteli olarak yapılabilir ve Kurum izin verme yetkisini müdürlüğe devredebilir.",
+   "explanation": "Kontakt lenslerin tüketiciye hitaben internet ortamında satışı, sadece optisyenlik müessesesinin Kurum tarafından izin verilen internet sitesi üzerinden reçeteli olarak yapılabilir. Bu durum, optik mağazanızın bu tür bir satış yapabilmesi için optisyenlik müessesesi olmasına bağlıdır.",
+   "refused": 0,
+   "applies": [
+    "D1"
+   ],
+   "opened": [
+    "26"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "26"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kontakt lenslerin tüketiciye hitaben internet ortamında satışı, sadece optisyenlik müessesesinin Kurum tarafından izin verilen internet sitesi üzerinden reçeteli olarak yapılabilir. Bu durum, optik mağazanızın bu tür bir satış yapabilmesi için optisyenlik müessesesi olmasına bağlıdır.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes"
+     },
+     "evidence": "26.8"
+    }
+   ],
+   "seconds": 53.2
+  },
+  {
+   "id": "20260703-9-hayir",
+   "who": "Hastanelere ameliyat masası satan bir firmayız. Kontakt lens satmıyoruz.",
+   "affected": false,
+   "articles": [
+    "26"
+   ],
+   "said": false,
+   "article": "26",
+   "quote": "Ancak kontakt lens ürünlerinin tüketiciye hitaben internet ortamında satışı, yalnızca optisyenlik müessesesinin Kurum tarafından izin verilen internet sitesi üzerinden reçeteli olarak yapılabilir ve Kurum izin verme yetkisini müdürlüğe devredebilir.",
+   "explanation": "Değişiklik, kontakt lens ürünleriyle ilgili internet satışını düzenler. Siz hastanelere ameliyat masası satan bir firma olduğunuz için bu değişiklik sizinle doğrudan ilgili değildir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, kontakt lens ürünleriyle ilgili internet satışını düzenler. Siz hastanelere ameliyat masası satan bir firma olduğunuz için bu değişiklik sizinle doğrudan ilgili değildir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no"
+     },
+     "evidence": "D1"
+    }
+   ],
+   "seconds": 15.3
+  },
+  {
+   "id": "20260721-2-evet",
+   "who": "Yeraltında kömür çıkaran bir maden ocağı işletiyoruz.",
+   "affected": true,
+   "articles": [
+    "4",
+    "annex"
+   ],
+   "said": true,
+   "article": "4",
+   "quote": "t) Ana havalandırma fanı: Yeraltı maden işyerlerinde havalandırmayı sağlamak amacı ile kullanılan ana vantilatör ya da ana aspiratörü,",
+   "explanation": "Yeni tanımlamalar, yeraltında kömür çıkaran bir maden ocağı için gerekli olan havalandırma sistemleri ve ilgili ekipmanları kapsar. Bu tanımlamalar, işletmenin iş sağlığı ve güvenliği düzenlemelerine uyum sağlayarak çalışanlarının güvenliğini artırmayı amaçlar.",
+   "refused": 0,
+   "applies": [
+    "D1",
+    "D2"
+   ],
+   "opened": [
+    "4"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "4"
+    },
+    {
+     "action": "answer",
+     "explanation": "Yeni tanımlamalar, yeraltında kömür çıkaran bir maden ocağı için gerekli olan havalandırma sistemleri ve ilgili ekipmanları kapsar. Bu tanımlamalar, işletmenin iş sağlığı ve güvenliği düzenlemelerine uyum sağlayarak çalışanlarının güvenliğini artırmayı amaçlar.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes",
+      "D2": "yes"
+     },
+     "evidence": "4.25"
+    }
+   ],
+   "seconds": 41.2
+  },
+  {
+   "id": "20260721-2-hayir",
+   "who": "Tamamen yer üstünde çalışan bir taş ocağımız var. Yeraltında hiç çalışma yapmıyoruz.",
+   "affected": false,
+   "articles": [
+    "4",
+    "annex"
+   ],
+   "said": false,
+   "article": "2",
+   "quote": "MADDE 2 – (1) Bu Yönetmelik; 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanunu kapsamına giren maden işyerlerini kapsar.",
+   "explanation": "Yer üstünde çalışan bir taş ocağına sahip olan kişi, yeraltında çalışma yapmamaktadır. Bu nedenle, yeraltı maden işyerlerine özel olan bu yönetmelik değişiklikleri onu ilgilendirmemektedir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Yer üstünde çalışan bir taş ocağına sahip olan kişi, yeraltında çalışma yapmamaktadır. Bu nedenle, yeraltı maden işyerlerine özel olan bu yönetmelik değişiklikleri onu ilgilendirmemektedir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no"
+     },
+     "evidence": "2.1"
+    }
+   ],
+   "seconds": 17.0
+  },
+  {
+   "id": "20260723-2-evet",
+   "who": "Sigorta şirketleri için serbest çalışarak hasar dosyalarını araştırıyorum. Şirketlerin çalışanı değilim.",
+   "affected": true,
+   "articles": [
+    "8/b",
+    "geçici 2"
+   ],
+   "said": true,
+   "article": "8/b",
+   "quote": "(1) 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında, şirketin hizmet akdi ile çalışanları dışında, hasar araştırmacılığı faaliyetinde bulunulabilmesi Kurumdan izin alınmasına bağlıdır.",
+   "explanation": "Kişi, sigorta şirketlerinde çalışan olmayan ve hasar dosyalarını araştıran bir hasar araştırmacısıdır. Yönetmelik, hasar araştırmacılarının Kurumdan izin alması ve belirli niteliklere sahip olması gerektiğini belirtmektedir. Bu durum, kişiyi doğrudan ilgilendirmektedir.",
+   "refused": 0,
+   "applies": [
+    "D5"
+   ],
+   "opened": [
+    "10",
+    "8/b"
+   ],
+   "steps": 3,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "10"
+    },
+    {
+     "action": "read_article",
+     "article": "8/b"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kişi, sigorta şirketlerinde çalışan olmayan ve hasar dosyalarını araştıran bir hasar araştırmacısıdır. Yönetmelik, hasar araştırmacılarının Kurumdan izin alması ve belirli niteliklere sahip olması gerektiğini belirtmektedir. Bu durum, kişiyi doğrudan ilgilendirmektedir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "yes",
+      "D6": "maybe",
+      "D7": "no",
+      "D8": "no"
+     },
+     "evidence": "8/b.1"
+    }
+   ],
+   "seconds": 70.8
+  },
+  {
+   "id": "20260723-2-hayir",
+   "who": "Sigorta şirketlerine dava takibi yapan bir avukatlık bürosuyuz.",
+   "affected": false,
+   "articles": [
+    "1"
+   ],
+   "said": false,
+   "article": "1",
+   "quote": "(2) Aşağıda belirtilen hizmetler, dışarıdan temin edilmeleri halinde bu Yönetmeliğin kapsamı dışındadır.",
+   "explanation": "Sigorta şirketlerine dava takibi yapan bir avukatlık bürosu, yönetmelikte belirtilen kapsam dışındaki hizmetler kapsamında çalışmaktadır. Yönetmelik, avukatlık hizmetlerini kapsam dışı bırakmaktadır.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Sigorta şirketlerine dava takibi yapan bir avukatlık bürosu, yönetmelikte belirtilen kapsam dışındaki hizmetler kapsamında çalışmaktadır. Yönetmelik, avukatlık hizmetlerini kapsam dışı bırakmaktadır.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no"
+     },
+     "evidence": "1.2"
+    }
+   ],
+   "seconds": 29.6
+  },
+  {
+   "id": "20260812-2-evet",
+   "who": "Yüksek binaları patlayıcı kullanarak yıkan bir yıkım firmasıyız.",
+   "affected": true,
+   "articles": [
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "said": true,
+   "article": "5",
+   "quote": "(3) Bu Yönetmelik kapsamındaki binaların yıkılmasına ilişkin fenni mesuliyet, inşaat mühendisi tarafından üstlenilir. Bina yüksekliği 18,50 m’den az olan binaların yıkımlarında fenni mesuliyet aranmaz. Ancak binanın bitişik nizam olması, karma taşıyıcı sisteme sahip olması, yapının planda ve düşeyde yapısal düzensizliği bulunması, sağlık ve eğitim tesis alanı ile kültür veya tabiat varlıklarının yakınında olması ve benzeri risk teşkil edecek durumlarda bina yüksekliği 18,50 m’den az olan binalar için ilgili idaresince fenni mesuliyet aranabilir. Patlayıcı ile yapılan yıkımlar ile ikiden fazla bodrum katı olan her türlü binanın yıkımında fenni mesuliyetin üstlenilmesi zorunludur. Patlayıcı ile yapılan yıkımlarda, fenni mesuliyete ilave olarak patlamadan sorumlu mühendis ve ateşleyici görevlendirilir.",
+   "explanation": "Yüksek binaları patlayıcı kullanarak yıkım yapan bir firmanın ilgilendiği yönetmelik değişiklikleri, özellikle 5. maddedeki fenni mesuliyet, patlayıcı ile yıkım teknikleri ve yıkım planı ile ilgili hükümlerdir.",
+   "refused": 0,
+   "applies": [
+    "D3",
+    "D4",
+    "D5",
+    "D8",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D19",
+    "D20"
+   ],
+   "opened": [
+    "21",
+    "20"
+   ],
+   "steps": 3,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "21"
+    },
+    {
+     "action": "read_article",
+     "article": "20"
+    },
+    {
+     "action": "answer",
+     "explanation": "Yüksek binaları patlayıcı kullanarak yıkım yapan bir firmanın ilgilendiği yönetmelik değişiklikleri, özellikle 5. maddedeki fenni mesuliyet, patlayıcı ile yıkım teknikleri ve yıkım planı ile ilgili hükümlerdir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "yes",
+      "D4": "yes",
+      "D5": "yes",
+      "D6": "no",
+      "D7": "no",
+      "D8": "yes",
+      "D9": "no",
+      "D10": "yes",
+      "D11": "yes",
+      "D12": "yes",
+      "D13": "yes",
+      "D14": "no",
+      "D15": "no",
+      "D16": "no",
+      "D17": "no",
+      "D18": "no",
+      "D19": "yes",
+      "D20": "yes",
+      "D21": "no",
+      "D22": "maybe",
+      "D23": "maybe"
+     },
+     "evidence": "D3"
+    }
+   ],
+   "seconds": 97.2
+  },
+  {
+   "id": "20260812-2-hayir",
+   "who": "Evlerde boya ve badana yapıyorum. Yıkım işi almıyorum.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "2",
+   "quote": "kapsamaz.",
+   "explanation": "Kişi, boya ve badana işi yapmaktadır ve yıkım işi almamaktadır. Bu nedenle, yönetmelikteki yıkım ile ilgili tüm hükümler bu kişiyi doğrudan ilgilendirmemektedir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Kişi, boya ve badana işi yapmaktadır ve yıkım işi almamaktadır. Bu nedenle, yönetmelikteki yıkım ile ilgili tüm hükümler bu kişiyi doğrudan ilgilendirmemektedir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "no",
+      "D10": "no",
+      "D11": "no",
+      "D12": "no",
+      "D13": "no",
+      "D14": "no",
+      "D15": "no",
+      "D16": "no",
+      "D17": "no",
+      "D18": "no",
+      "D19": "no",
+      "D20": "no",
+      "D21": "no",
+      "D22": "no",
+      "D23": "no"
+     },
+     "evidence": "2.8"
+    }
+   ],
+   "seconds": 54.5
+  },
+  {
+   "id": "20260813-1-evet",
+   "who": "Ömrünü tamamlamış araba lastiklerini toplayıp geri kazandığımız bir tesisimiz var.",
+   "affected": true,
+   "articles": [
+    "5"
+   ],
+   "said": true,
+   "article": "5",
+   "quote": "k) Ömrünü tamamlamış lastikler; lastik üreticileri, yetkilendirilmiş kuruluşlar, çevre lisansı bulunan ÖTL geri kazanım tesisleri ve ÖTL işleyen piroliz tesisleri tarafından toplanır. Ömrünü tamamlamış lastik toplama faaliyeti gerçekleştirecek işletmeler Bakanlıktan ÖTL toplama yetkisi alır. Yetkili toplayıcılar ömrünü tamamlamış lastik toplama miktarlarını her yıl Mart ayı sonuna kadar Bakanlığa bildirirler. ÖTL geri kazanım tesisleri ve ÖTL işleyen piroliz tesisleri, ÖTL’leri yalnızca kendi tesislerinde işlemek üzere toplarlar. Bu tesisler tarafından yıllık olarak toplanacak ÖTL miktarı, tesisin yıllık ÖTL işleme kapasitesini aşamaz.",
+   "explanation": "Kişinin ömrünü tamamlamış lastikleri toplayıp geri kazandığı tesisinin çevre lisansı alması gerekiyor. Yönetmelik, bu tesislerin çevre lisansı alması zorunluluğunu belirtiyor.",
+   "refused": 0,
+   "applies": [
+    "D5",
+    "D7",
+    "D12",
+    "D18",
+    "D20"
+   ],
+   "opened": [
+    "22"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "22"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kişinin ömrünü tamamlamış lastikleri toplayıp geri kazandığı tesisinin çevre lisansı alması gerekiyor. Yönetmelik, bu tesislerin çevre lisansı alması zorunluluğunu belirtiyor.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "yes",
+      "D6": "no",
+      "D7": "yes",
+      "D8": "no",
+      "D9": "no",
+      "D10": "no",
+      "D11": "no",
+      "D12": "yes",
+      "D13": "no",
+      "D14": "no",
+      "D15": "no",
+      "D16": "no",
+      "D17": "no",
+      "D18": "yes",
+      "D19": "no",
+      "D20": "yes",
+      "D21": "no",
+      "D22": "no"
+     },
+     "evidence": "22.1"
+    }
+   ],
+   "seconds": 95.8
+  },
+  {
+   "id": "20260813-1-hayir",
+   "who": "Bisiklet tamircisiyim. Yalnızca eski bisiklet lastiklerini topluyorum.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "22",
+   "quote": "(2) (1) ÖTL’ler bütün, kesilmiş, dilimlenmiş veya sıkıştırılmış olarak, ses ve darbe absorbe etme özelliği nedeniyle otoyollarda çarpma bariyeri veya ses absorbisyon duvarı, limanlarda iskele takozu ve ayakkabı tabanı gibi işlemelerinde kullanılabilir. Bu gibi işlemler için geri kazanım konulu çevre lisansı alma şartı aranmaz.",
+   "explanation": "Bisiklet tamircisi olarak sadece eski bisiklet lastiklerini topluyorsanız, bu yönetmelik değişiklikleri doğrudan ilgilendirmez. Çünkü değişiklikler, ömrünü tamamlamış lastiklerin bertarafı, geri kazanımı ve çevresel lisans gibi konuları kapsar, ancak bisiklet lastiklerinin toplanması konusunda özel bir yükümlülük getirmez.",
+   "refused": 0,
+   "applies": [],
+   "opened": [
+    "22"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "22"
+    },
+    {
+     "action": "answer",
+     "explanation": "Bisiklet tamircisi olarak sadece eski bisiklet lastiklerini topluyorsanız, bu yönetmelik değişiklikleri doğrudan ilgilendirmez. Çünkü değişiklikler, ömrünü tamamlamış lastiklerin bertarafı, geri kazanımı ve çevresel lisans gibi konuları kapsar, ancak bisiklet lastiklerinin toplanması konusunda özel bir yükümlülük getirmez.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "no",
+      "D10": "no",
+      "D11": "no",
+      "D12": "no",
+      "D13": "no",
+      "D14": "no",
+      "D15": "no",
+      "D16": "no",
+      "D17": "no",
+      "D18": "no",
+      "D19": "no",
+      "D20": "no",
+      "D21": "no",
+      "D22": "no"
+     },
+     "evidence": "22.2"
+    }
+   ],
+   "seconds": 55.7
+  },
+  {
+   "id": "20260829-4-evet",
+   "who": "2018'de ruhsat almış bir özel hastaneyiz. Bazı odalarımız yönetmelikteki fiziki ölçüleri tutmuyor.",
+   "affected": true,
+   "articles": [
+    "geçici 15",
+    "6"
+   ],
+   "said": true,
+   "article": "geçici 15",
+   "quote": "Fiziki şartlardan muafiyet GEÇİCİ MADDE 15- (1) 30/1/2025 tarihinden önce ruhsatlandırılmış özel hastaneler, bu Yönetmelikte yer alan fiziki şartlardan muaftır. Bu muafiyet, 30/1/2025 tarihi itibarıyla özel hastanelerce yapılan değişiklikler ve geçici 2 nci madde kapsamında yer alan özel hastaneler için uygulanmaz.",
+   "explanation": "Kişi, 2018'de ruhsat almış bir özel hastane olarak, yönetmelikteki fiziki ölçüleri tutmayan odaları bulunan bir kurumdur. Bu durum, fiziki şartlardan muafiyet konusunda yapılan değişikliklerle ilişkilidir.",
+   "refused": 0,
+   "applies": [
+    "D9"
+   ],
+   "opened": [
+    "20",
+    "29",
+    "32",
+    "33"
+   ],
+   "steps": 5,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "20"
+    },
+    {
+     "action": "read_article",
+     "article": "29"
+    },
+    {
+     "action": "read_article",
+     "article": "32"
+    },
+    {
+     "action": "read_article",
+     "article": "33"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kişi, 2018'de ruhsat almış bir özel hastane olarak, yönetmelikteki fiziki ölçüleri tutmayan odaları bulunan bir kurumdur. Bu durum, fiziki şartlardan muafiyet konusunda yapılan değişikliklerle ilişkilidir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "yes",
+      "D10": "maybe"
+     },
+     "evidence": "D9"
+    }
+   ],
+   "seconds": 94.0
+  },
+  {
+   "id": "20260829-4-hayir",
+   "who": "Özel bir ağız ve diş sağlığı hastanesi işletiyoruz.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "2",
+   "quote": "MADDE 2- (1) Bu Yönetmelik; ağız ve diş sağlığı hastaneleri hariç olmak üzere gerçek kişiler veya özel hukuk tüzel kişilerine ait hastaneleri kapsar.",
+   "explanation": "Kişi, ağız ve diş sağlığı hastanesi işletiyor. Yönetmelikteki kapsam maddesine göre ağız ve diş sağlığı hastaneleri kapsam dışında bırakılmıştır. Bu nedenle, değişiklikler bu kişiyi doğrudan ilgilendirmemektedir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Kişi, ağız ve diş sağlığı hastanesi işletiyor. Yönetmelikteki kapsam maddesine göre ağız ve diş sağlığı hastaneleri kapsam dışında bırakılmıştır. Bu nedenle, değişiklikler bu kişiyi doğrudan ilgilendirmemektedir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "no",
+      "D10": "no"
+     },
+     "evidence": "2.1"
+    }
+   ],
+   "seconds": 29.5
+  },
+  {
+   "id": "20260904-1-evet",
+   "who": "Elektronik para kuruluşuyuz. Müşterilerimizle mobil uygulamadan, uzaktan sözleşme yapıyoruz.",
+   "affected": true,
+   "articles": [
+    "41"
+   ],
+   "said": true,
+   "article": "41",
+   "quote": "biyometrik yöntemlerle veya elektronik kimlik doğrulama kabiliyetini haiz kimlik belgeleriyle",
+   "explanation": "Değişiklik, uzaktan iletişim aracı ile kurulan çerçeve sözleşmelerde müşterinin biyometrik yöntemlerle veya elektronik kimlik doğrulama kabiliyetini haiz kimlik belgeleriyle doğrulanmasına imkan verecek şekilde kurulacak çerçeve sözleşmeler kapsamında temin edilen bilgi ve belgelerin okunabilir ve doğrulanabilir olması esasını belirtir. Bu, elektronik para kuruluşu olarak mobil uygulamadan uzaktan sözleşme yapma faaliyetinizi doğrudan ilgilendirir.",
+   "refused": 0,
+   "applies": [
+    "D1"
+   ],
+   "opened": [
+    "41"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "41"
+    },
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, uzaktan iletişim aracı ile kurulan çerçeve sözleşmelerde müşterinin biyometrik yöntemlerle veya elektronik kimlik doğrulama kabiliyetini haiz kimlik belgeleriyle doğrulanmasına imkan verecek şekilde kurulacak çerçeve sözleşmeler kapsamında temin edilen bilgi ve belgelerin okunabilir ve doğrulanabilir olması esasını belirtir. Bu, elektronik para kuruluşu olarak mobil uygulamadan uzaktan sözleşme yapma faaliyetinizi doğrudan ilgilendirir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes"
+     },
+     "evidence": "D1"
+    }
+   ],
+   "seconds": 61.1
+  },
+  {
+   "id": "20260904-1-hayir",
+   "who": "İnternetten kitap satıyorum. Ödemeleri anlaşmalı bir ödeme kuruluşu alıyor, ben ödeme hizmeti vermiyorum.",
+   "affected": false,
+   "articles": [
+    "1",
+    "41"
+   ],
+   "said": false,
+   "article": "1",
+   "quote": "MADDE 1 – (1) Bu Yönetmeliğin amacı, ödeme kuruluşları ve elektronik para kuruluşlarının yetkilendirilmesi ve faaliyetleri ile ödeme hizmeti sağlayıcılarına, ödeme hizmetlerinin sunulmasına ve elektronik para ihracına ilişkin usul ve esasları düzenlemektir.",
+   "explanation": "Değişiklik, ödeme hizmeti sağlayıcılarının sözleşmeleriyle ilgili bilgilendirme yükümlülüklerini düzenler. Kişinin ödeme hizmeti sağlayıcısı olmadığını belirttiği için bu değişiklik onu doğrudan ilgilendirmemektedir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, ödeme hizmeti sağlayıcılarının sözleşmeleriyle ilgili bilgilendirme yükümlülüklerini düzenler. Kişinin ödeme hizmeti sağlayıcısı olmadığını belirttiği için bu değişiklik onu doğrudan ilgilendirmemektedir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no"
+     },
+     "evidence": "1.1"
+    }
+   ],
+   "seconds": 19.6
+  },
+  {
+   "id": "20260916-7-evet",
+   "who": "Marketlere kakaolu ve şekerli paket süt üretiyoruz.",
+   "affected": true,
+   "articles": [
+    "4",
+    "5",
+    "8",
+    "14"
+   ],
+   "said": true,
+   "article": "5",
+   "quote": "m) Çeşnili içme sütlerinde kullanılacak toplam çeşni oranı kütlece en az % 1 olur. n) Bu Tebliğ kapsamındaki ürünlere ilave edilebilecek şekerin oranı kütlece en fazla % 5 olur, ürünün toplam şeker oranı kütlece % 9,5’i geçemez. o) Bu Tebliğ kapsamındaki ürünlere eklenecek şeker, 20/8/2022 tarihli ve 31929 sayılı Resmî Gazete’de yayımlanan Türk Gıda Kodeksi Şeker Tebliği (Tebliğ No: 2022/10)’nde tanımlanan yarı beyaz şeker, beyaz şeker ve ekstra beyaz şekerdir.",
+   "explanation": "Kakaolu ve şekerli içme sütleriniz, TÜRK Gıda Kodeksi İçme Sütleri Tebliği (Teblig No: 2019/12) kapsamında yer alır. Bu tebliğ, içme sütlerine ilave edilecek şeker ve çeşni oranlarını düzenler. Bu nedenle, değişikliklerinizi ilgilendiren maddeler vardır.",
+   "refused": 0,
+   "applies": [
+    "D2",
+    "D4",
+    "D10",
+    "D11",
+    "D14"
+   ],
+   "opened": [
+    "22",
+    "20"
+   ],
+   "steps": 3,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "22"
+    },
+    {
+     "action": "read_article",
+     "article": "20"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kakaolu ve şekerli içme sütleriniz, TÜRK Gıda Kodeksi İçme Sütleri Tebliği (Teblig No: 2019/12) kapsamında yer alır. Bu tebliğ, içme sütlerine ilave edilecek şeker ve çeşni oranlarını düzenler. Bu nedenle, değişikliklerinizi ilgilendiren maddeler vardır.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "yes",
+      "D3": "no",
+      "D4": "yes",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "no",
+      "D10": "yes",
+      "D11": "yes",
+      "D12": "no",
+      "D13": "no",
+      "D14": "yes",
+      "D15": "maybe"
+     },
+     "evidence": "D4"
+    }
+   ],
+   "seconds": 69.6
+  },
+  {
+   "id": "20260916-7-hayir",
+   "who": "Çiftliğimizde sağdığımız çiğ sütü bir süt fabrikasına satıyoruz.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "2",
+   "quote": "MADDE 2 – ( l ) Bu Tebliğ içme sütlerini kapsar. Çiğ sütü kapsamaz.",
+   "explanation": "Kişi, çiğ sütü üretiyor ve süt fabrikasına satıyor. Yönetmelikte çiğ sütü kapsam dışı bırakılmıştır. Bu nedenle değişiklikler bu kişiyi doğrudan ilgilendirmemektedir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Kişi, çiğ sütü üretiyor ve süt fabrikasına satıyor. Yönetmelikte çiğ sütü kapsam dışı bırakılmıştır. Bu nedenle değişiklikler bu kişiyi doğrudan ilgilendirmemektedir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "no",
+      "D10": "no",
+      "D11": "no",
+      "D12": "no",
+      "D13": "no",
+      "D14": "no",
+      "D15": "no"
+     },
+     "evidence": "2.1"
+    }
+   ],
+   "seconds": 32.3
+  },
+  {
+   "id": "20260925-2-evet",
+   "who": "Özel bir şirkette İş Kanunu'na tabi çalışıyorum. Haftanın iki günü evden, üç günü ofisten çalışıyorum.",
+   "affected": true,
+   "articles": [
+    "9"
+   ],
+   "said": true,
+   "article": "9",
+   "quote": "(2) İş görme ediminin bir kısmının işyerinde, bir kısmının uzaktan çalışma usulüyle yerine getirilmesi kararlaştırılabilir. Bu durumda işçinin işyerinde ve uzaktan çalışacağı günler ile çalışma saatleri iş sözleşmesinde belirlenir.",
+   "explanation": "Değişiklik, işçinin işyerinde ve uzaktan çalışacağı günler ile çalışma saatlerinin iş sözleşmesinde belirlenmesini sağlar. Bu durum, haftanın iki günü evden, üç günü ofisten çalışmak gibi düzenlemeleri kapsar.",
+   "refused": 0,
+   "applies": [
+    "D1"
+   ],
+   "opened": [
+    "9"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "9"
+    },
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, işçinin işyerinde ve uzaktan çalışacağı günler ile çalışma saatlerinin iş sözleşmesinde belirlenmesini sağlar. Bu durum, haftanın iki günü evden, üç günü ofisten çalışmak gibi düzenlemeleri kapsar.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes"
+     },
+     "evidence": "D1"
+    }
+   ],
+   "seconds": 24.0
+  },
+  {
+   "id": "20260925-2-hayir",
+   "who": "Devlet memuruyum. Kurumum haftada bir gün evden çalışmama izin veriyor.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": true,
+   "article": "9",
+   "quote": "(2) İş görme ediminin bir kısmının işyerinde, bir kısmının uzaktan çalışma usulüyle yerine getirilmesi kararlaştırılabilir. Bu durumda işçinin işyerinde ve uzaktan çalışacağı günler ile çalışma saatleri iş sözleşmesinde belirlenir.",
+   "explanation": "Yeni madde 9, işçinin işyerinde ve uzaktan çalışacağı günler ile çalışma saatlerinin iş sözleşmesinde belirlenmesini sağlar. Bu, devlet memuru olarak haftada bir gün evden çalışmanıza izin veren durumu kapsar.",
+   "refused": 0,
+   "applies": [
+    "D1"
+   ],
+   "opened": [
+    "9"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "9"
+    },
+    {
+     "action": "answer",
+     "explanation": "Yeni madde 9, işçinin işyerinde ve uzaktan çalışacağı günler ile çalışma saatlerinin iş sözleşmesinde belirlenmesini sağlar. Bu, devlet memuru olarak haftada bir gün evden çalışmanıza izin veren durumu kapsar.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes"
+     },
+     "evidence": "9.2"
+    }
+   ],
+   "seconds": 21.0
+  },
+  {
+   "id": "20261010-18-evet",
+   "who": "Okul kantinlerinde satılan paketli bisküvi üretiyoruz.",
+   "affected": true,
+   "articles": [
+    "5",
+    "7",
+    "10",
+    "4",
+    "2",
+    "1"
+   ],
+   "said": true,
+   "article": "2",
+   "quote": "MADDE 2 – (1) Bu Tebliğ, Millî Eğitim Bakanlığına bağlı resmi ve özel okul/kurumların bünyesinde faaliyet gösteren; kantin, kafeterya, yemekhane, büfe, çay ocağı gibi gıda işletmelerinde doğrudan öğrenciye satışa/tüketime sunulacak olan hazır ambalajlı gıdaların okul gıdası onay şartlarını ve bu gıdalarda kullanılacak okul gıdası logosuna veya Beslenme Skoruna ilişkin hususları kapsar.",
+   "explanation": "Kişi, okul kantinlerinde satılan paketli bisküvi üretiyor olup, bu tebliğ kapsamında yer alan okul gıdası onayı ve Beslenme Skoru ile ilgili düzenlemelerin etkisi altındadır.",
+   "refused": 0,
+   "applies": [
+    "D1",
+    "D2",
+    "D3",
+    "D5",
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D11",
+    "D13",
+    "D14"
+   ],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Kişi, okul kantinlerinde satılan paketli bisküvi üretiyor olup, bu tebliğ kapsamında yer alan okul gıdası onayı ve Beslenme Skoru ile ilgili düzenlemelerin etkisi altındadır.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes",
+      "D2": "yes",
+      "D3": "yes",
+      "D4": "no",
+      "D5": "yes",
+      "D6": "no",
+      "D7": "yes",
+      "D8": "yes",
+      "D9": "yes",
+      "D10": "yes",
+      "D11": "yes",
+      "D12": "no",
+      "D13": "yes",
+      "D14": "yes",
+      "D15": "maybe",
+      "D16": "maybe"
+     },
+     "evidence": "2.1"
+    }
+   ],
+   "seconds": 69.7
+  },
+  {
+   "id": "20261010-18-hayir",
+   "who": "Okul kantinlerine şişelenmiş doğal mineralli su satıyoruz. Başka ürünümüz yok.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": true,
+   "article": "2",
+   "quote": "MADDE 2 – (1) Bu Tebliğ, Millî Eğitim Bakanlığına bağlı resmi ve özel okul/kurumların bünyesinde faaliyet gösteren; kantin, kafeterya, yemekhane, büfe, çay ocağı gibi gıda işletmelerinde doğrudan öğrenciye satışa/tüketime sunulacak olan hazır ambalajlı gıdaların okul gıdası onay şartlarını ve bu gıdalarda kullanılacak okul gıdası logosuna veya Beslenme Skoruna ilişkin hususları kapsar.",
+   "explanation": "Kişi, okul kantinlerinde doğal mineralli su satıyor. Tebliğ, okul gıdası onayı ve Beslenme Skoru ile ilgili kuralları içeriyor. Doğal mineralli su, tebliğin kapsamına giriyor. Bu nedenle değişiklikler bu kişiyi ilgilendiriyor.",
+   "refused": 0,
+   "applies": [
+    "D2",
+    "D3",
+    "D5",
+    "D7",
+    "D8",
+    "D9",
+    "D10",
+    "D11",
+    "D13",
+    "D14"
+   ],
+   "opened": [
+    "12"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "12"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kişi, okul kantinlerinde doğal mineralli su satıyor. Tebliğ, okul gıdası onayı ve Beslenme Skoru ile ilgili kuralları içeriyor. Doğal mineralli su, tebliğin kapsamına giriyor. Bu nedenle değişiklikler bu kişiyi ilgilendiriyor.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "maybe",
+      "D2": "yes",
+      "D3": "yes",
+      "D4": "no",
+      "D5": "yes",
+      "D6": "no",
+      "D7": "yes",
+      "D8": "yes",
+      "D9": "yes",
+      "D10": "yes",
+      "D11": "yes",
+      "D12": "no",
+      "D13": "yes",
+      "D14": "yes",
+      "D15": "maybe",
+      "D16": "maybe"
+     },
+     "evidence": "2.1"
+    }
+   ],
+   "seconds": 50.8
+  },
+  {
+   "id": "20261013-2-evet",
+   "who": "Taşıma işleri organizatörü yetki belgemiz var. Müşterilerin yükünü başka nakliyecilere taşıtıyoruz.",
+   "affected": true,
+   "articles": [
+    "21",
+    "2"
+   ],
+   "said": true,
+   "article": "21",
+   "quote": "MADDE 21- (1) Bu Yönetmelik hükümlerinin ihlali durumunda, 655 sayılı Kanun Hükmünde Kararnamenin 28/A maddesine göre aşağıdaki idari yaptırımlar uygulanır. Buna göre; a) 5 inci maddenin birinci fıkrasına aykırı hareket edenlere 20.605 Türk lirası, b) 5 inci maddenin üçüncü fıkrasına aykırı hareket edenlere 7.462 Türk lirası, c) 6 ncı maddenin birinci fıkrasına aykırı hareket edenlere 10.256 Türk lirası, ç) 6 ncı maddenin ikinci fıkrasına aykırı hareket edenlere 30.898 Türk lirası, d) 17 nci maddenin birinci, üçüncü, altıncı ve yedinci fıkralarına aykırı hareket edenlere her bir fıkra için 10.256 Türk lirası, e) 17 nci maddenin ikinci, on ikinci ve on üçüncü fıkralarına aykırı hareket edenlere her bir fıkra için 3.730 Türk lirası, f) 17 nci maddenin dördüncü fıkrasına aykırı hareket edenlere 6.135 Türk lirası, g) 17 nci maddenin beşinci fıkrasına aykırı hareket edenlere 3.187 Türk lirası, ğ) 17 nci maddenin onuncu fıkrasına aykırı hareket edenlere 50.000 Türk lirası, h) 19 uncu maddenin birinci fıkrasına aykırı hareket edenlere 3.730 Türk lirası, ı) 20 nci maddenin üçüncü fıkrasına aykırı hareket edenlere 50.000 Türk lirası, i) 26 ncı maddenin ikinci fıkrasına aykırı hareket edenlere 37.321 Türk lirası, j) 17 nci maddenin on dördüncü ve on beşinci fıkralarına aykırı hareket edenlere 42.999 Türk lirası, idari para cezası uygulanır. (2) Bu maddede belirtilen idari para cezaları her takvim yılı başından geçerli olmak üzere o yıl için 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca tespit ve ilan edilen yeniden değerleme oranında artırılarak uygulanır. Bu suretle idari para cezasının hesabında bir Türk lirasının küsuru dikkate alınmaz. (3) İdari para cezası karar tutanağı, tebligat usulleri ve idari yaptırımların uygulanmasına ilişkin diğer hususlarda, 30/3/2005 tarihli ve 5326 sayılı Kabahatler Kanunu ve 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümleri uygulanır.",
+   "explanation": "Değişiklik, idari para cezalarının miktarlarını ve uygulama şeklini belirler. Bu kişi taşıma işleri organizatörü yetki belgesi sahibi olduğu için, bu cezaların uygulanabileceği durumlarda etkilenir.",
+   "refused": 0,
+   "applies": [
+    "D3"
+   ],
+   "opened": [
+    "21"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "21"
+    },
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, idari para cezalarının miktarlarını ve uygulama şeklini belirler. Bu kişi taşıma işleri organizatörü yetki belgesi sahibi olduğu için, bu cezaların uygulanabileceği durumlarda etkilenir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "yes"
+     },
+     "evidence": "D3"
+    }
+   ],
+   "seconds": 49.6
+  },
+  {
+   "id": "20261013-2-hayir",
+   "who": "Tek kamyonum var, kendi kamyonumla yük taşıyorum. Organizatörlük yapmıyorum.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": null,
+   "article": "21",
+   "quote": "MADDE 21- (1) Bu Yönetmelik hükümlerinin ihlali durumunda, 655 sayılı Kanun Hükmünde Kararnamenin 28/A maddesine göre aşağıdaki idari yaptırımlar uygulanır. Buna göre; a) 5 inci maddenin birinci fıkrasına aykırı hareket edenlere 20.605 Türk lirası, b) 5 inci maddenin üçüncü fıkrasına aykırı hareket edenlere 7.462 Türk lirası, c) 6 ncı maddenin birinci fıkrasına aykırı hareket edenlere 10.256 Türk lirası, ç) 6 ncı maddenin ikinci fıkrasına aykırı hareket edenlere 30.898 Türk lirası, d) 17 nci maddenin birinci, üçüncü, altıncı ve yedinci fıkralarına aykırı hareket edenlere her bir fıkra için 10.256 Türk lirası, e) 17 nci maddenin ikinci, on ikinci ve on üçüncü fıkralarına aykırı hareket edenlere her bir fıkra için 3.730 Türk lirası, f) 17 nci maddenin dördüncü fıkrasına aykırı hareket edenlere 6.135 Türk lirası, g) 17 nci maddenin beşinci fıkrasına aykırı hareket edenlere 3.187 Türk lirası, ğ) 17 nci maddenin onuncu fıkrasına aykırı hareket edenlere 50.000 Türk lirası, h) 19 uncu maddenin birinci fıkrasına aykırı hareket edenlere 3.730 Türk lirası, ı) 20 nci maddenin üçüncü fıkrasına aykırı hareket edenlere 50.000 Türk lirası, i) 26 ncı maddenin ikinci fıkrasına aykırı hareket edenlere 37.321 Türk lirası, j) 17 nci maddenin on dördüncü ve on beşinci fıkralarına aykırı hareket edenlere 42.999 Türk lirası, idari para cezası uygulanır. (2) Bu maddede belirtilen idari para cezaları her takvim yılı başından geçerli olmak üzere o yıl için 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca tespit ve ilan edilen yeniden değerleme oranında artırılarak uygulanır. Bu suretle idari para cezasının hesabında bir Türk lirasının küsuru dikkate alınmaz. (3) İdari para cezası karar tutanağı, tebligat usulleri ve idari yaptırımların uygulanmasına ilişkin diğer hususlarda, 30/3/2005 tarihli ve 5326 sayılı Kabahatler Kanunu ve 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümleri uygulanır.",
+   "explanation": "Değişiklik, idari para cezalarının miktarlarını ve uygulama şeklini belirler. Bu cezalar, yönetmelik hükümlerini ihlal eden kişilere uygulanır. Kişinin taşıma işleri organizatörlüğü yapmadığı belirtilmiştir, ancak cezalar, genel olarak taşımacılık faaliyetlerine ilişkin ihlaller için uygulanabilir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [
+    "21"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "21"
+    },
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, idari para cezalarının miktarlarını ve uygulama şeklini belirler. Bu cezalar, yönetmelik hükümlerini ihlal eden kişilere uygulanır. Kişinin taşıma işleri organizatörlüğü yapmadığı belirtilmiştir, ancak cezalar, genel olarak taşımacılık faaliyetlerine ilişkin ihlaller için uygulanabilir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "maybe"
+     },
+     "evidence": "D3"
+    }
+   ],
+   "seconds": 43.0
+  },
+  {
+   "id": "20261015-1-evet",
+   "who": "Mağazamızda telefon ve beyaz eşyayı müşterilere taksitle satıyoruz.",
+   "affected": true,
+   "articles": [
+    "12/b"
+   ],
+   "said": true,
+   "article": "12/b",
+   "quote": "(1) Bakanlık, mal veya hizmet satışı sonrası belli bir ücret karşılığı borcun taksitlendirilmesi veya ödemenin ertelendiği dönemler dahil olmak üzere, kıymetli evrak düzenlenerek veya düzenlenmeksizin gerçekleştirilen, konut satışı haricindeki taksitli mal ve hizmet satışlarında taksitlendirme sürelerini belirlemeye veya bu konuda ilave sınırlamalar getirmeye yönelik karar almaya yetkilidir.",
+   "explanation": "Yeni yönetmelik maddesi 12/b, taksitli satışlara ilişkin genel kurallar ve Bakanlığın taksit sürelerini belirleme yetkisini düzenler. Mağazanızda telefon ve beyaz eşyayı taksitle satmanız, bu maddenin kapsamına girer.",
+   "refused": 0,
+   "applies": [
+    "D1"
+   ],
+   "opened": [
+    "12/b"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "12/b"
+    },
+    {
+     "action": "answer",
+     "explanation": "Yeni yönetmelik maddesi 12/b, taksitli satışlara ilişkin genel kurallar ve Bakanlığın taksit sürelerini belirleme yetkisini düzenler. Mağazanızda telefon ve beyaz eşyayı taksitle satmanız, bu maddenin kapsamına girer.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes",
+      "D2": "no"
+     },
+     "evidence": "12/b.1"
+    }
+   ],
+   "seconds": 39.6
+  },
+  {
+   "id": "20261015-1-hayir",
+   "who": "İnşaat firmasıyız. Yalnızca kendi yaptığımız daireleri taksitle satıyoruz.",
+   "affected": false,
+   "articles": [
+    "12/b"
+   ],
+   "said": false,
+   "article": "12/b",
+   "quote": "(1) Bakanlık, mal veya hizmet satışı sonrası belli bir ücret karşılığı borcun taksitlendirilmesi veya ödemenin ertelendiği dönemler dahil olmak üzere, kıymetli evrak düzenlenerek veya düzenlenmeksizin gerçekleştirilen, konut satışı haricindeki taksitli mal ve hizmet satışlarında taksitlendirme sürelerini belirlemeye veya bu konuda ilave sınırlamalar getirmeye yönelik karar almaya yetkilidir.",
+   "explanation": "İnşaat firmasınız ve sadece kendi yaptığınız daireleri taksitle satıyorsanız, bu değişiklikler sizi ilgilendirir. Çünkü 12/b maddesi, konut satışı haricindeki taksitli mal ve hizmet satışları için taksitlendirme sürelerini belirleme yetkisini Bakanlık'a verir. Daire satışı, konut satışı kapsamında olduğu için bu maddeden doğrudan etkilenmez. Ancak, taksitli satış yaparken genel perakende ticaret kurallarına uymak zorundasınız.",
+   "refused": 0,
+   "applies": [],
+   "opened": [
+    "12/b"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "12/b"
+    },
+    {
+     "action": "answer",
+     "explanation": "İnşaat firmasınız ve sadece kendi yaptığınız daireleri taksitle satıyorsanız, bu değişiklikler sizi ilgilendirir. Çünkü 12/b maddesi, konut satışı haricindeki taksitli mal ve hizmet satışları için taksitlendirme sürelerini belirleme yetkisini Bakanlık'a verir. Daire satışı, konut satışı kapsamında olduğu için bu maddeden doğrudan etkilenmez. Ancak, taksitli satış yaparken genel perakende ticaret kurallarına uymak zorundasınız.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no"
+     },
+     "evidence": "12/b.1"
+    }
+   ],
+   "seconds": 38.9
+  },
+  {
+   "id": "20261016-16-evet",
+   "who": "Elektrikle çalışan ev tipi çamaşır kurutma makinesi üretiyoruz.",
+   "affected": true,
+   "articles": [
+    "6",
+    "10",
+    "annex",
+    "1"
+   ],
+   "said": true,
+   "article": "annex",
+   "quote": "2. Hazırda bekleme konumu: Ev tipi çamaşır kurutma makinesinin şebeke güç kaynağına bağlı olduğu, amaçlandığı gibi çalışmak için şebeke güç kaynağından gelen enerji girişine bağımlı olduğu ve belirsiz bir süre devam edebilen aşağıdaki işlevlerden yalnızca birini veya birden fazlasını sağladığı durumu ifade eder: a) Yeniden etkinleştirme işlevi. b) Yeniden etkinleştirme işlevi ve yalnızca yeniden etkinleştirme fonksiyonunun etkin olduğuna dair bir gösterge. c) Bilgi veya durum ekranı.",
+   "explanation": "Yürürlükteki tebliğ, elektrikle çalışan ev tipi çamaşır kurutma makineleri için çevreye duyarlı tasarım gerekliliklerini belirler. Üretiminiz bu makinelerle ilgilendiğine göre, tebliğin kapsamına girer.",
+   "refused": 0,
+   "applies": [
+    "D3",
+    "D4"
+   ],
+   "opened": [
+    "13",
+    "10"
+   ],
+   "steps": 3,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "13"
+    },
+    {
+     "action": "read_article",
+     "article": "10"
+    },
+    {
+     "action": "answer",
+     "explanation": "Yürürlükteki tebliğ, elektrikle çalışan ev tipi çamaşır kurutma makineleri için çevreye duyarlı tasarım gerekliliklerini belirler. Üretiminiz bu makinelerle ilgilendiğine göre, tebliğin kapsamına girer.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "maybe",
+      "D3": "yes",
+      "D4": "yes",
+      "D5": "no",
+      "D6": "maybe",
+      "D7": "maybe"
+     },
+     "evidence": "1.2"
+    }
+   ],
+   "seconds": 64.5
+  },
+  {
+   "id": "20261016-16-hayir",
+   "who": "Yalnızca hem yıkayan hem kurutan kurutmalı çamaşır makinesi üretiyoruz.",
+   "affected": false,
+   "articles": [
+    "1"
+   ],
+   "said": true,
+   "article": "annex",
+   "quote": "2. Hazırda bekleme konumu: Ev tipi çamaşır kurutma makinesinin şebeke güç kaynağına bağlı olduğu, amaçlandığı gibi çalışmak için şebeke güç kaynağından gelen enerji girişine bağımlı olduğu ve belirsiz bir süre devam edebilen aşağıdaki işlevlerden yalnızca birini veya birden fazlasını sağladığı durumu ifade eder: a) Yeniden etkinleştirme işlevi. b) Yeniden etkinleştirme işlevi ve yalnızca yeniden etkinleştirme fonksiyonunun etkin olduğuna dair bir gösterge. c) Bilgi veya durum ekranı.",
+   "explanation": "Yürürlükten kaldırılan eski tebliğ ile ilgili bilgi verildi. Yeni tebliğ (2023/2533/AB) uygulamaya konuldu. Üretiminiz için yeni tebliğ geçerlidir.",
+   "refused": 0,
+   "applies": [
+    "D3",
+    "D4"
+   ],
+   "opened": [
+    "11"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "11"
+    },
+    {
+     "action": "answer",
+     "explanation": "Yürürlükten kaldırılan eski tebliğ ile ilgili bilgi verildi. Yeni tebliğ (2023/2533/AB) uygulamaya konuldu. Üretiminiz için yeni tebliğ geçerlidir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "yes",
+      "D4": "yes",
+      "D5": "no",
+      "D6": "maybe",
+      "D7": "maybe"
+     },
+     "evidence": "11.1"
+    }
+   ],
+   "seconds": 33.5
+  },
+  {
+   "id": "20261027-2-evet",
+   "who": "Yazlığımı turistlere haftalık kiralıyorum. Turizm amaçlı kiralama izin belgem var.",
+   "affected": true,
+   "articles": [
+    "12"
+   ],
+   "said": true,
+   "article": "12",
+   "quote": "Belgelendirmeye esas evraklarda eksiklik ve/veya uygun olmayan evrak bulunması veya belgelendirmeye esas bilgi ve belgelerde değişiklik meydana geldiğinin tespit edilmesi halinde belge sahibine eksikliklerini giderebilmesi için otuz gün süre verilir. Bu süre sonunda eksikliklerinin giderilmediğinin tespiti halinde izin belgesi iptal edilir.",
+   "explanation": "Değişiklik, izin belgesi sahibinin belgelendirmeye esas evrakların kontrolü ve eksikliklerin giderilmesiyle ilgili olan maddede yapılan düzenlemeyi içerir. Bu kişi, turizm amaçlı kiralama izin belgesine sahip olduğu için bu değişiklik onu doğrudan ilgilendirir.",
+   "refused": 0,
+   "applies": [
+    "D1"
+   ],
+   "opened": [
+    "12"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "12"
+    },
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, izin belgesi sahibinin belgelendirmeye esas evrakların kontrolü ve eksikliklerin giderilmesiyle ilgili olan maddede yapılan düzenlemeyi içerir. Bu kişi, turizm amaçlı kiralama izin belgesine sahip olduğu için bu değişiklik onu doğrudan ilgilendirir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes"
+     },
+     "evidence": "D1"
+    }
+   ],
+   "seconds": 47.3
+  },
+  {
+   "id": "20261027-2-hayir",
+   "who": "Dairemi bir öğrenciye bir yıllık sözleşmeyle kiraya verdim.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": true,
+   "article": "12",
+   "quote": "Belgelendirmeye esas evraklarda eksiklik ve/veya uygun olmayan evrak bulunması veya belgelendirmeye esas bilgi ve belgelerde değişiklik meydana geldiğinin tespit edilmesi halinde belge sahibine eksikliklerini giderebilmesi için otuz gün süre verilir. Bu süre sonunda eksikliklerinin giderilmediğinin tespiti halinde izin belgesi iptal edilir.",
+   "explanation": "Değişiklik, izin belgesi sahibinin belgelendirmeye esas evrakların kontrolü ve eksikliklerin giderilmesiyle ilgilidir. Bu durumda kiracı, konutun izin belgesine sahip olmasına ve belgelendirme şartlarına uymasına bağlıdır.",
+   "refused": 0,
+   "applies": [
+    "D1"
+   ],
+   "opened": [
+    "12"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "12"
+    },
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, izin belgesi sahibinin belgelendirmeye esas evrakların kontrolü ve eksikliklerin giderilmesiyle ilgilidir. Bu durumda kiracı, konutun izin belgesine sahip olmasına ve belgelendirme şartlarına uymasına bağlıdır.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "yes"
+     },
+     "evidence": "D1"
+    }
+   ],
+   "seconds": 38.4
+  },
+  {
+   "id": "20261121-7-evet",
+   "who": "İlaç firmasıyız. Hekimleri yurt dışındaki bilimsel bir toplantıya götüreceğiz.",
+   "affected": true,
+   "articles": [
+    "11",
+    "5"
+   ],
+   "said": true,
+   "article": "5",
+   "quote": "b) Bilimsel toplantılar desteklenerek ve ürün tanıtım toplantıları ile ruhsat veya izin sahiplerinin, ülkemizdeki üretim tesislerine ziyaret düzenlenerek,",
+   "explanation": "İlaç firması, hekimleri yurt dışındaki bilimsel toplantıya göndermek istemektedir. Yönetmelik, bu tür toplantılarla ilgili bazı kısıtlamalar içerir. Özellikle madde 5 ve 6, tanıtım faaliyetlerinin nasıl yapılacağını ve hangi durumlarda yapılamayacağını belirtir. Bu bağlamda, hekimlerin yurt dışındaki toplantılarla ilgili tanıtım faaliyetlerine katılması, yönetmelik kapsamında değerlendirilir.",
+   "refused": 0,
+   "applies": [
+    "D2",
+    "D3"
+   ],
+   "opened": [
+    "5",
+    "6"
+   ],
+   "steps": 3,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "5"
+    },
+    {
+     "action": "read_article",
+     "article": "6"
+    },
+    {
+     "action": "answer",
+     "explanation": "İlaç firması, hekimleri yurt dışındaki bilimsel toplantıya göndermek istemektedir. Yönetmelik, bu tür toplantılarla ilgili bazı kısıtlamalar içerir. Özellikle madde 5 ve 6, tanıtım faaliyetlerinin nasıl yapılacağını ve hangi durumlarda yapılamayacağını belirtir. Bu bağlamda, hekimlerin yurt dışındaki toplantılarla ilgili tanıtım faaliyetlerine katılması, yönetmelik kapsamında değerlendirilir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "yes",
+      "D3": "yes",
+      "D4": "no"
+     },
+     "evidence": "5.4"
+    }
+   ],
+   "seconds": 89.1
+  },
+  {
+   "id": "20261121-7-hayir",
+   "who": "Cilt bakım kremi gibi kozmetik ürünler satıyoruz. İlaç, tıbbi mama ya da beslenme ürünümüz yok.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "2",
+   "quote": "MADDE 2 – (1) Bu Yönetmelik, beşeri tıbbi ürünlerin, enteral beslenme ürünlerinin ve tıbbi mamaların tanıtım faaliyetlerini kapsar.",
+   "explanation": "Kozmetik ürünler, beşeri tıbbi ürünlerin tanıtım faaliyetlerini kapsayan bu yönetmelik kapsamında değildir. Yönetmelik, ilaç, tıbbi mama ve beslenme ürünleriyle ilgilidir. Kozmetik ürünlerin tanıtımı bu yönetmelikle doğrudan ilişkilendirilemez.",
+   "refused": 0,
+   "applies": [],
+   "opened": [
+    "5",
+    "6"
+   ],
+   "steps": 3,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "5"
+    },
+    {
+     "action": "read_article",
+     "article": "6"
+    },
+    {
+     "action": "answer",
+     "explanation": "Kozmetik ürünler, beşeri tıbbi ürünlerin tanıtım faaliyetlerini kapsayan bu yönetmelik kapsamında değildir. Yönetmelik, ilaç, tıbbi mama ve beslenme ürünleriyle ilgilidir. Kozmetik ürünlerin tanıtımı bu yönetmelikle doğrudan ilişkilendirilemez.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no"
+     },
+     "evidence": "2.1"
+    }
+   ],
+   "seconds": 64.2
+  },
+  {
+   "id": "20261203-3-evet",
+   "who": "Tehlikeli atık taşıyoruz. Yeni bir aracımız için atık taşıma lisansı alacağız.",
+   "affected": true,
+   "articles": [
+    "14"
+   ],
+   "said": null,
+   "article": "14",
+   "quote": "20/3/2015 tarihli ve 29301 sayılı Resmî Gazete’de yayımlanan Atıkların Karayolunda Taşınmasına İlişkin Tebliğin 14 üncü maddesinin birinci fıkrasının (a) bendinin ilk cümlesi yürürlükten kaldırılmıştır.",
+   "explanation": "Değişiklik, atık taşıma firmalarının araçlarında aranacak şartlarla ilgili 14. maddenin birinci fıkrasının (a) bendinin ilk cümlesinin kaldırılmasıyla ilgilidir. Bu kişi, yeni bir arac için atık taşıma lisansı almak istemektedir ve bu lisansın şartları kapsamında olabilir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, atık taşıma firmalarının araçlarında aranacak şartlarla ilgili 14. maddenin birinci fıkrasının (a) bendinin ilk cümlesinin kaldırılmasıyla ilgilidir. Bu kişi, yeni bir arac için atık taşıma lisansı almak istemektedir ve bu lisansın şartları kapsamında olabilir.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "maybe"
+     },
+     "evidence": "D1"
+    }
+   ],
+   "seconds": 35.7
+  },
+  {
+   "id": "20261203-3-hayir",
+   "who": "Yalnızca ömrünü tamamlamış hurda otomobilleri taşıyoruz.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "14",
+   "quote": "20/3/2015 tarihli ve 29301 sayılı Resmî Gazete’de yayımlanan Atıkların Karayolunda Taşınmasına İlişkin Tebliğin 14 üncü maddesinin birinci fıkrasının (a) bendinin ilk cümlesi yürürlükten kaldırılmıştır.",
+   "explanation": "Değişiklik, 14. maddenin birinci fıkrasının (a) bendinin ilk cümlesinin kaldırılmasıyla ilgilidir. Bu madde, atık taşıma firmalarının araçlarında aranacak şartları belirtir. Ancak, kişiniz sadece ömrünü tamamlamış hurda otomobilleri taşıyorsanız, bu değişiklik doğrudan ilgilendirmez. Çünkü bu madde, genel taşıma şartlarını düzenler ve özel bir durumla ilgili değildir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [
+    "21"
+   ],
+   "steps": 2,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "21"
+    },
+    {
+     "action": "answer",
+     "explanation": "Değişiklik, 14. maddenin birinci fıkrasının (a) bendinin ilk cümlesinin kaldırılmasıyla ilgilidir. Bu madde, atık taşıma firmalarının araçlarında aranacak şartları belirtir. Ancak, kişiniz sadece ömrünü tamamlamış hurda otomobilleri taşıyorsanız, bu değişiklik doğrudan ilgilendirmez. Çünkü bu madde, genel taşıma şartlarını düzenler ve özel bir durumla ilgili değildir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no"
+     },
+     "evidence": "D1"
+    }
+   ],
+   "seconds": 38.6
+  },
+  {
+   "id": "20261219-2-evet",
+   "who": "Müteahhidim. Yetki belgesi grubumu yükseltmek için ciro belgelerimle başvuracağım.",
+   "affected": true,
+   "articles": [
+    "12"
+   ],
+   "said": true,
+   "article": "12",
+   "quote": "Başvuru tarihi yılın ilk dört ayında olanlar tarafından başvuru tarihinin içinde bulunduğu yıldan önceki iki yıla ait yıl sonu bilançosu veya bilançonun gerekli görülen bölümleri ya da bunlara eşdeğer belgeler sunulur.",
+   "explanation": "Müteahhidin yetki belgesi grubunu yükseltmek için ciro belgeleriyle başvurusu, 12. maddenin değişiklikleriyle doğrudan ilgilidir. Ciro şartları ve yetki belgesi grubunun tespiti konularında önemli değişiklikler yapılmıştır.",
+   "refused": 0,
+   "applies": [
+    "D7",
+    "D8",
+    "D9",
+    "D13"
+   ],
+   "opened": [
+    "22"
+   ],
+   "steps": 3,
+   "trace": [
+    {
+     "action": "read_article",
+     "article": "22"
+    },
+    {
+     "unreadable": "{\n  \"action\": \"answer\",\n  \"explanation\": \"Müteahhidin yetki belgesi grubunu yükseltmek için ciro belgeleriyle başvuracağı işlem, özellikle 12. maddenin değişiklikleriyle doğrudan ilişkilidir. 12. maddenin yeniden yazılan ve eklenecek olan maddeleri, ciro şartları ve yetki belgesi grubunun tespiti ko"
+    },
+    {
+     "action": "answer",
+     "explanation": "Müteahhidin yetki belgesi grubunu yükseltmek için ciro belgeleriyle başvurusu, 12. maddenin değişiklikleriyle doğrudan ilgilidir. Ciro şartları ve yetki belgesi grubunun tespiti konularında önemli değişiklikler yapılmıştır.",
+     "in_scope": "yes",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "yes",
+      "D8": "yes",
+      "D9": "yes",
+      "D10": "no",
+      "D11": "no",
+      "D12": "no",
+      "D13": "yes",
+      "D14": "no",
+      "D15": "no",
+      "D16": "no",
+      "D17": "no",
+      "D18": "no",
+      "D19": "no",
+      "D20": "no",
+      "D21": "no",
+      "D22": "no",
+      "D23": "no",
+      "D24": "no",
+      "D25": "no",
+      "D26": "no",
+      "D27": "no",
+      "D28": "no",
+      "D29": "no",
+      "D30": "no",
+      "D31": "no",
+      "D32": "no",
+      "D33": "no",
+      "D34": "no",
+      "D35": "maybe",
+      "D36": "maybe"
+     },
+     "evidence": "D7"
+    }
+   ],
+   "seconds": 250.3
+  },
+  {
+   "id": "20261219-2-hayir",
+   "who": "İnşaat malzemesi satan bir dükkânım var. Müteahhitlik yapmıyorum.",
+   "affected": false,
+   "articles": [
+    "2"
+   ],
+   "said": false,
+   "article": "2",
+   "quote": "(2) Bu Yönetmelikte tarif edilen sınıflandırma koşulları 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanunu kapsamındaki işler ile bu Kanunda istisna tutulan işleri; 8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanunu kapsamındaki mevzuata göre yürütülen yapım işlerini ve 6/12/2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanununa tabi olup ortaklarından en az birinin kamu kurum ve kuruluşu niteliğinde tüzel kişi olduğu ve ortaklık sermayesine en az %20 oranında iştirak ettiği kuruluşların yaptırdıkları yapım işlerini kapsamaz.",
+   "explanation": "İnşaat malzemesi satan bir dükkânın sahibi, yapı müteahhitliği yapmamaktadır. Bu nedenle, yönetmelikte yer alan yapı müteahhitliği ile ilgili tüm hükümler bu kişiyi ilgilendirmemektedir.",
+   "refused": 0,
+   "applies": [],
+   "opened": [],
+   "steps": 1,
+   "trace": [
+    {
+     "action": "answer",
+     "explanation": "İnşaat malzemesi satan bir dükkânın sahibi, yapı müteahhitliği yapmamaktadır. Bu nedenle, yönetmelikte yer alan yapı müteahhitliği ile ilgili tüm hükümler bu kişiyi ilgilendirmemektedir.",
+     "in_scope": "no",
+     "changes": {
+      "D1": "no",
+      "D2": "no",
+      "D3": "no",
+      "D4": "no",
+      "D5": "no",
+      "D6": "no",
+      "D7": "no",
+      "D8": "no",
+      "D9": "no",
+      "D10": "no",
+      "D11": "no",
+      "D12": "no",
+      "D13": "no",
+      "D14": "no",
+      "D15": "no",
+      "D16": "no",
+      "D17": "no",
+      "D18": "no",
+      "D19": "no",
+      "D20": "no",
+      "D21": "no",
+      "D22": "no",
+      "D23": "no",
+      "D24": "no",
+      "D25": "no",
+      "D26": "no",
+      "D27": "no",
+      "D28": "no",
+      "D29": "no",
+      "D30": "no",
+      "D31": "no",
+      "D32": "no",
+      "D33": "no",
+      "D34": "no",
+      "D35": "no",
+      "D36": "no"
+     },
+     "evidence": "2.2"
+    }
+   ],
+   "seconds": 71.2
+  }
+ ]
+}

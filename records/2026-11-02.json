@@ -1,0 +1,58 @@
+[
+ {
+  "day": "2026-11-02",
+  "file": "20261102-2.htm",
+  "issue": "33418",
+  "regulation": "ESKİŞEHİR OSMANGAZİ ÜNİVERSİTESİ ÖN LİSANS VE LİSANS EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261102-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=33782&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "14/9/2019 tarihli ve 30888 sayılı Resmî Gazete’de yayımlanan Eskişehir Osmangazi Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 23 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "e) Öğrencinin eğitim planındaki mezuniyet grubunda yer alan eş değer derslerden FF, YZ veya DZ notu aldığı bir ders varsa, öğrenci yeni bir derse kayıt yaptırdığında bu yeni ders başarısız olduğu eş değer dersin yerine sayılır. Öğrencinin akademik uyarısı olması durumunda DC veya DD harf notu olan eş değer dersler için de aynı şekilde yerine sayma işlemi uygulanır.",
+      "quote": "14/9/2019 tarihli ve 30888 sayılı Resmî Gazete’de yayımlanan Eskişehir Osmangazi Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 23 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-02"
+   }
+  ]
+ },
+ {
+  "day": "2026-11-02",
+  "file": "20261102-4.htm",
+  "issue": "33418",
+  "regulation": "İZMİR YÜKSEK TEKNOLOJİ ENSTİTÜSÜ BİYOTEKNOLOJİ VE BİYOMÜHENDİSLİK UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261102-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15100&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "7/7/2011 tarihli ve 27987 sayılı Resmî Gazete’de yayımlanan İzmir Yüksek Teknoloji Enstitüsü Biyoteknoloji ve Biyomühendislik Uygulama ve Araştırma Merkezi Yönetmeliğinin 10 uncu maddesinin birinci fıkrasının üçüncü cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "birinci fıkrasının üçüncü cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Yönetim Kurulu üyelerinin görev süresi üç yıl olup, görev süresi biten üye yeniden görevlendirilebilir.",
+      "quote": "7/7/2011 tarihli ve 27987 sayılı Resmî Gazete’de yayımlanan İzmir Yüksek Teknoloji Enstitüsü Biyoteknoloji ve Biyomühendislik Uygulama ve Araştırma Merkezi Yönetmeliğinin 10 uncu maddesinin birinci fıkrasının üçüncü cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-02"
+   }
+  ]
+ }
+]

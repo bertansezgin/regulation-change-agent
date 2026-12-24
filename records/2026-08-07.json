@@ -1,0 +1,171 @@
+[
+ {
+  "day": "2026-08-07",
+  "file": "20260807-2.htm",
+  "issue": "33333",
+  "regulation": "YÜKSEKÖĞRENİM ÖZEL BARINMA HİZMETLERİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260807-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39707&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "9/9/2022 tarihli ve 31948 sayılı Resmî Gazete’de yayımlanan Yükseköğrenim Özel Barınma Hizmetleri Yönetmeliğinin geçici 1 inci maddesinin altıncı ve yedinci fıkralarında yer alan “1/8/2026” ibareleri “1/8/2028” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "replace_phrase",
+      "place": "altıncı ve yedinci fıkralarında yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "1/8/2026",
+      "new": "1/8/2028",
+      "quote": "9/9/2022 tarihli ve 31948 sayılı Resmî Gazete’de yayımlanan Yükseköğrenim Özel Barınma Hizmetleri Yönetmeliğinin geçici 1 inci maddesinin altıncı ve yedinci fıkralarında yer alan “1/8/2026” ibareleri “1/8/2028” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-07"
+   }
+  ]
+ },
+ {
+  "day": "2026-08-07",
+  "file": "20260807-3.htm",
+  "issue": "33333",
+  "regulation": "TÜRKİYE İLAÇ VE TIBBÎ CİHAZ KURUMU ULUSAL KONTROL LABORATUVARININ GÖREV, YETKİ VE SORUMLULUKLARI İLE ÇALIŞMA USUL VE ESASLARI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260807-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39863&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "30/11/2022 tarihli ve 32029 sayılı Resmî Gazete'de yayımlanan Türkiye İlaç ve Tıbbî Cihaz Kurumu Ulusal Kontrol Laboratuvarının Görev, Yetki ve Sorumlulukları ile Çalışma Usul ve Esasları Hakkında Yönetmeliğin 7 nci maddesinin birinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Kurum, güven uygulamaları kapsamında analiz ve değerlendirme faaliyetlerinde karşılaştırılabilir standartlara sahip diğer ilaç otoriteleri, ulusal kontrol laboratuvarları veya bölgesel ya da uluslararası kuruluşlar tarafından gerçekleştirilen analiz, değerlendirme, seri serbest bırakma süreçlerine ilişkin bilgi ve belgeleri, Kurumca yayımlanan kılavuza uygun olarak dikkate alabilir.",
+      "quote": "30/11/2022 tarihli ve 32029 sayılı Resmî Gazete'de yayımlanan Türkiye İlaç ve Tıbbî Cihaz Kurumu Ulusal Kontrol Laboratuvarının Görev, Yetki ve Sorumlulukları ile Çalışma Usul ve Esasları Hakkında Yönetmeliğin 7 nci maddesinin birinci fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-07"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(2) Bu Yönetmeliğin uygulanmasına yönelik Kurumca yayımlanmış kılavuzların olmadığı durumlarda; Kurum, resmî internet sayfasında ilan etmek kaydıyla diğer ülkelerin resmî sağlık otoritelerince veya uluslararası kuruluşlarca yayımlanan kılavuzları kabul edebilir.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-07"
+   }
+  ]
+ },
+ {
+  "day": "2026-08-07",
+  "file": "20260807-4.htm",
+  "issue": "33333",
+  "regulation": "TRAKYA ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260807-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42672&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "26/10/2025 tarihli ve 33059 sayılı Resmî Gazete’de yayımlanan Trakya Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 5 inci maddesine aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "(5) Afet ve salgınlarda tez aşamasındaki lisansüstü eğitim öğrencilerine talepleri halinde bir dönem, afet veya salgının aşamasına göre tekrar başvurmaları durumunda bir dönem daha olmak üzere en fazla iki dönem ek süre verilebilir, verilen bu ek süreler azami süreden sayılmaz.\n(6) Doğum yapan lisansüstü kadın öğrencilere talepleri halinde doğum sonrası iki dönem ek süre verilebilir, verilen bu ek süreler azami süreden sayılmaz.",
+      "quote": "26/10/2025 tarihli ve 33059 sayılı Resmî Gazete’de yayımlanan Trakya Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 5 inci maddesine aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-07"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin birinci fıkrasının (c) bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "repeal",
+      "place": "birinci fıkrasının (c) bendi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin birinci fıkrasının (c) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-07"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrasında yer alan “Üniversite kadrosu dışından” ibaresi “Üniversite kadrosu dışından da” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Üniversite kadrosu dışından",
+      "new": "Üniversite kadrosu dışından da",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrasında yer alan “Üniversite kadrosu dışından” ibaresi “Üniversite kadrosu dışından da” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-07"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 35 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "35",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Tez çalışması niteliğinin birden fazla danışman gerektirdiği durumlarda Üniversite kadrosu dışından da en az doktora/sanatta yeterlik derecesine sahip ikinci danışman atanabilir.",
+      "quote": "Aynı Yönetmeliğin 35 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-07"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 45 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "45",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Tez çalışması niteliğinin birden fazla danışman gerektirdiği durumlarda Üniversite kadrosu dışından da en az doktora/sanatta yeterlik derecesine sahip ikinci danışman atanabilir.",
+      "quote": "Aynı Yönetmeliğin 45 inci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-07"
+   }
+  ]
+ }
+]

@@ -1,0 +1,556 @@
+[
+ {
+  "day": "2026-06-19",
+  "file": "20260619-1.htm",
+  "issue": "33285",
+  "regulation": "POLİS AKADEMİSİ BAŞKANLIĞI DÖNER SERMAYE İŞLETMESİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260619-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34478&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "2/5/2020 tarihli ve 31115 sayılı Resmî Gazete’de yayımlanan Polis Akademisi Başkanlığı Döner Sermaye İşletmesi Yönetmeliğinin 24 üncü maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace",
+      "place": "birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) 21/6/2010 tarihli ve 2010/616 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Türk Silahlı Kuvvetleri, Millî İstihbarat Teşkilatı, Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı Taşınır Mal Yönetmeliği gereğince taşınır mal ile ilgili işleri yürütmek, bunlarla ilgili kayıt ve defterleri tutmak,",
+      "quote": "2/5/2020 tarihli ve 31115 sayılı Resmî Gazete’de yayımlanan Polis Akademisi Başkanlığı Döner Sermaye İşletmesi Yönetmeliğinin 24 üncü maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-19"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-19",
+  "file": "20260619-2.htm",
+  "issue": "33285",
+  "regulation": "Nükleer Tesislerde Bağımsız Gözetim Faaliyetlerine İlişkin Yönetmeliği",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260619-2.htm",
+  "official": null,
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "1/8/2024 tarihli ve 32619 sayılı Resmî Gazete’de yayımlanan Nükleer Tesislerde Bağımsız Gözetim Faaliyetlerine İlişkin Yönetmeliğin adı “Nükleer Tesislerde ve Radyoaktif Atık Tesislerinde Bağımsız Gözetim Faaliyetlerine İlişkin Yönetmelik” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "title",
+      "action": "replace",
+      "place": "1/8/2024 tarihli ve 32619 sayılı resmî gazete’de yayımlanan yönetmeliğin adı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Nükleer Tesislerde ve Radyoaktif Atık Tesislerinde Bağımsız Gözetim Faaliyetlerine İlişkin Yönetmelik",
+      "quote": "1/8/2024 tarihli ve 32619 sayılı Resmî Gazete’de yayımlanan Nükleer Tesislerde Bağımsız Gözetim Faaliyetlerine İlişkin Yönetmeliğin adı “Nükleer Tesislerde ve Radyoaktif Atık Tesislerinde Bağımsız Gözetim Faaliyetlerine İlişkin Yönetmelik” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 1 inci maddesinin birinci fıkrasına “nükleer tesislere” ibaresinden sonra gelmek üzere “ve radyoaktif atık tesislerine” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "add_phrase",
+      "place": "birinci fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "nükleer tesislere",
+      "new": "ve radyoaktif atık tesislerine",
+      "quote": "Aynı Yönetmeliğin 1 inci maddesinin birinci fıkrasına “nükleer tesislere” ibaresinden sonra gelmek üzere “ve radyoaktif atık tesislerine” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 2 nci maddesinin birinci fıkrasına “nükleer tesislere” ibaresinden sonra gelmek üzere “ve radyoaktif atık tesislerine” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "add_phrase",
+      "place": "birinci fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "nükleer tesislere",
+      "new": "ve radyoaktif atık tesislerine",
+      "quote": "Aynı Yönetmeliğin 2 nci maddesinin birinci fıkrasına “nükleer tesislere” ibaresinden sonra gelmek üzere “ve radyoaktif atık tesislerine” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (a) bendine “Nükleer tesislere” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerine” ibaresi, (c) bendine “Nükleer tesise” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesisine” ibaresi, (ç) bendine “Nükleer tesislerde” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerinde” ibaresi, (d) bendine “Nükleer tesislere” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerine” ibaresi eklenmiş, aynı fıkranın (g) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (a) bendine “…” ibaresinden sonra gelmek üzere “…” ibaresi, (c) bendine “…” ibaresinden sonra gelmek üzere “…” ibaresi, (ç) bendine “…” ibare",
+      "old": "Nükleer tesislere",
+      "new": "veya radyoaktif atık tesislerine",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (a) bendine “Nükleer tesislere” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerine” ibaresi, (c) bendine “Nükleer tesise” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesisine” ibaresi, (ç) bendine “Nükleer tesislerde” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerinde” ibaresi, (d) bendine “Nükleer tesislere” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerine” ibaresi eklenmiş, aynı fıkranın (g) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "aynı fıkranın (g) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "g) Kuruluş: Bir nükleer tesis veya radyoaktif atık tesisi kurmak üzere Kuruma niyet bildiriminde bulunan, onay almak veya yetkilendirilmek üzere başvuran ya da yetkilendirilen ve düzenleyici kontrol kapsamında bulunan Türkiye Cumhuriyeti mevzuatına göre kurulmuş tüzel kişiyi,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (a) bendine “Nükleer tesislere” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerine” ibaresi, (c) bendine “Nükleer tesise” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesisine” ibaresi, (ç) bendine “Nükleer tesislerde” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerinde” ibaresi, (d) bendine “Nükleer tesislere” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerine” ibaresi eklenmiş, aynı fıkranın (g) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "i) Tesis: Nükleer tesis veya radyoaktif atık tesisini,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (a) bendine “Nükleer tesislere” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerine” ibaresi, (c) bendine “Nükleer tesise” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesisine” ibaresi, (ç) bendine “Nükleer tesislerde” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerinde” ibaresi, (d) bendine “Nükleer tesislere” ibaresinden sonra gelmek üzere “veya radyoaktif atık tesislerine” ibaresi eklenmiş, aynı fıkranın (g) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Nükleer tesislere” ibaresi “Tesislere” şeklinde değiştirilmiş, aynı maddeye üçüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut yedinci fıkrasının (a) bendinde yer alan “pay sahibi olduğu” ibaresi “pay sahibi olduğu veya yönetim kurullarında görev aldığı” şeklinde değiştirilmiş, mevcut yedinci ve sekizinci fıkralarında yer alan “projelendirme,” ibareleri yürürlükten kaldırılmış, mevcut onuncu fıkrasının (c) bendinde yer alan “durdurulması ve devam etmesine” ibaresi “gözetiminin reddedilmesine ve gözetime devam edilmesine” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Nükleer tesislere",
+      "new": "Tesislere",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Nükleer tesislere” ibaresi “Tesislere” şeklinde değiştirilmiş, aynı maddeye üçüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut yedinci fıkrasının (a) bendinde yer alan “pay sahibi olduğu” ibaresi “pay sahibi olduğu veya yönetim kurullarında görev aldığı” şeklinde değiştirilmiş, mevcut yedinci ve sekizinci fıkralarında yer alan “projelendirme,” ibareleri yürürlükten kaldırılmış, mevcut onuncu fıkrasının (c) bendinde yer alan “durdurulması ve devam etmesine” ibaresi “gözetiminin reddedilmesine ve gözetime devam edilmesine” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "5",
+      "action": "add",
+      "place": "üçüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş",
+      "old": "",
+      "new": "(4) Bu Yönetmeliğin ekipman imalatına ilişkin hükümleri, radyoaktif atık tesislerine uygulanmaz.\n(5) BGŞ’ler gözetim faaliyetlerini bağımsız yürütür, kontrol noktalarını bağımsız belirler. BGŞ’ler gözetim faaliyetlerini Kuruluşun kendisine bildirdiği iletişim yöntem ve araçlarına ilişkin prosedüre uygun şekilde yürütür, bu prosedürlere uygun olmayan çağrılara dayalı yürütmez. BGŞ habersiz denetimler yapabilir.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Nükleer tesislere” ibaresi “Tesislere” şeklinde değiştirilmiş, aynı maddeye üçüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut yedinci fıkrasının (a) bendinde yer alan “pay sahibi olduğu” ibaresi “pay sahibi olduğu veya yönetim kurullarında görev aldığı” şeklinde değiştirilmiş, mevcut yedinci ve sekizinci fıkralarında yer alan “projelendirme,” ibareleri yürürlükten kaldırılmış, mevcut onuncu fıkrasının (c) bendinde yer alan “durdurulması ve devam etmesine” ibaresi “gözetiminin reddedilmesine ve gözetime devam edilmesine” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut yedinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "pay sahibi olduğu",
+      "new": "pay sahibi olduğu veya yönetim kurullarında görev aldığı",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Nükleer tesislere” ibaresi “Tesislere” şeklinde değiştirilmiş, aynı maddeye üçüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut yedinci fıkrasının (a) bendinde yer alan “pay sahibi olduğu” ibaresi “pay sahibi olduğu veya yönetim kurullarında görev aldığı” şeklinde değiştirilmiş, mevcut yedinci ve sekizinci fıkralarında yer alan “projelendirme,” ibareleri yürürlükten kaldırılmış, mevcut onuncu fıkrasının (c) bendinde yer alan “durdurulması ve devam etmesine” ibaresi “gözetiminin reddedilmesine ve gözetime devam edilmesine” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "5",
+      "action": "repeal_phrase",
+      "place": "mevcut yedinci ve sekizinci fıkralarında yer alan “…” ibareleri yürürlükten kaldırılmış",
+      "old": "projelendirme,",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Nükleer tesislere” ibaresi “Tesislere” şeklinde değiştirilmiş, aynı maddeye üçüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut yedinci fıkrasının (a) bendinde yer alan “pay sahibi olduğu” ibaresi “pay sahibi olduğu veya yönetim kurullarında görev aldığı” şeklinde değiştirilmiş, mevcut yedinci ve sekizinci fıkralarında yer alan “projelendirme,” ibareleri yürürlükten kaldırılmış, mevcut onuncu fıkrasının (c) bendinde yer alan “durdurulması ve devam etmesine” ibaresi “gözetiminin reddedilmesine ve gözetime devam edilmesine” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "mevcut onuncu fıkrasının (c) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "durdurulması ve devam etmesine",
+      "new": "gözetiminin reddedilmesine ve gözetime devam edilmesine",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Nükleer tesislere” ibaresi “Tesislere” şeklinde değiştirilmiş, aynı maddeye üçüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut yedinci fıkrasının (a) bendinde yer alan “pay sahibi olduğu” ibaresi “pay sahibi olduğu veya yönetim kurullarında görev aldığı” şeklinde değiştirilmiş, mevcut yedinci ve sekizinci fıkralarında yer alan “projelendirme,” ibareleri yürürlükten kaldırılmış, mevcut onuncu fıkrasının (c) bendinde yer alan “durdurulması ve devam etmesine” ibaresi “gözetiminin reddedilmesine ve gözetime devam edilmesine” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "5",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Sözleşmede BGŞ’nin bağımsızlığıyla bağdaşmayacak şekilde hizmet bedelinin ödenmesini gözetim faaliyetinin sonuçlarına bağlayan hükümlere yer verilmez.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrasında yer alan “Nükleer tesislere” ibaresi “Tesislere” şeklinde değiştirilmiş, aynı maddeye üçüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut yedinci fıkrasının (a) bendinde yer alan “pay sahibi olduğu” ibaresi “pay sahibi olduğu veya yönetim kurullarında görev aldığı” şeklinde değiştirilmiş, mevcut yedinci ve sekizinci fıkralarında yer alan “projelendirme,” ibareleri yürürlükten kaldırılmış, mevcut onuncu fıkrasının (c) bendinde yer alan “durdurulması ve devam etmesine” ibaresi “gözetiminin reddedilmesine ve gözetime devam edilmesine” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasına (a) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş, üçüncü fıkrasının (a) bendi ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiş, dördüncü fıkradan sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut beşinci fıkrada yer alan “faaliyetin durdurulması da dâhil olmak üzere” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "add",
+      "place": "birinci fıkrasına (a) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş",
+      "old": "",
+      "new": "b) Bağımsız gözetime konu faaliyetin tanımını, BGŞ’nin bağımsız denetim programı yaparak gerekli insan kaynağını belirlemesine izin verecek ayrıntıda yapar; bu kapsamda gizlilik ilkelerine riayet ederek gerekli bilgi ve belgeleri BGŞ ile paylaşır.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasına (a) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş, üçüncü fıkrasının (a) bendi ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiş, dördüncü fıkradan sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut beşinci fıkrada yer alan “faaliyetin durdurulması da dâhil olmak üzere” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "ve diğer bentler buna göre teselsül ettirilmiş, üçüncü fıkrasının (a) bendi ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "a) Kalite planlarını, uygulama projelerini ve işletmeye alma faaliyetleri kapsamındaki test program ve prosedürlerini işin başlamasından en az yirmi iş günü önce ve varsa güncellemeleri, güncellemeye konu iş başlamadan en az on iş günü önce,",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasına (a) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş, üçüncü fıkrasının (a) bendi ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiş, dördüncü fıkradan sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut beşinci fıkrada yer alan “faaliyetin durdurulması da dâhil olmak üzere” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "6",
+      "action": "add",
+      "place": "dördüncü fıkradan sonra gelmek üzere aşağıdaki fıkra eklenmiş",
+      "old": "",
+      "new": "(4) BGŞ’nin işin gözetimini reddetmesi hariç herhangi bir nedenle görevini yerine getirememesi ya da sözleşmesinin sona ermesi durumunda Kuruluş, BGŞ’nin gözetimi altındaki ilgili faaliyetin veya işin durdurularak uygun niteliklere sahip başka bir BGŞ gözetiminde sürdürülmesini sağlayacak önlemleri alır. BGŞ’nin işin gözetimini reddetmesi durumunda ise 10 uncu maddenin altıncı fıkrası uygulanır.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasına (a) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş, üçüncü fıkrasının (a) bendi ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiş, dördüncü fıkradan sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut beşinci fıkrada yer alan “faaliyetin durdurulması da dâhil olmak üzere” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "6",
+      "action": "repeal_phrase",
+      "place": "ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut beşinci fıkrada yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "faaliyetin durdurulması da dâhil olmak üzere",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasına (a) bendinden sonra gelmek üzere aşağıdaki bent eklenmiş ve diğer bentler buna göre teselsül ettirilmiş, üçüncü fıkrasının (a) bendi ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiş, dördüncü fıkradan sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut beşinci fıkrada yer alan “faaliyetin durdurulması da dâhil olmak üzere” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesine birinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut dördüncü fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "add",
+      "place": "birinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş",
+      "old": "",
+      "new": "(2) BGŞ’nin mali yapısı, Kuruluştan sağlanan gelire münhasır bir bağımlılık oluşturmayacak ve faaliyetlerinin sürdürülebilirliğini temin edecek nitelikte olmalıdır.",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesine birinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut dördüncü fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "7",
+      "action": "add",
+      "place": "ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut dördüncü fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "ğ) Proje yöneticisinin görev, yetki ve sorumluluklarını,",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesine birinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve mevcut dördüncü fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrasına “açık bir arşiv” ibaresinden sonra gelmek üzere “ve elektronik veri tabanı üzerinde çalışan bir uygunsuzluk yönetimi sistemi” ibaresi eklenmiş ve aynı maddenin dokuzuncu fıkrasında yer alan “çeyreğini” ibaresi “çeyrek dönemini” şeklinde, “on beş” ibaresi “yirmi” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(2) BGŞ, Kuruluşla sözleşme yapması durumunda işin gerektirdiği yetkinliklere sahip yeterli sayıda personel istihdamını sağlar ve sürdürür. BGŞ tesis sahasında yürütülen gözetim faaliyetleri için sahada tam zamanlı olarak bir proje yöneticisi bulundurur. Proje yöneticisi; Kuruluş ile BGŞ arasındaki koordinasyonun sağlanmasından, gözetim faaliyetlerinin planlanması ve yürütülmesinin izlenmesinden ve BGŞ personelinin görevleri kapsamında gerekli organizasyonun tesis edilmesinden sorumludur. BGŞ’ler, görev ve sorumlulukları ile orantılı olarak personelinin güvenlik kültürüne sahip olmasından ve tesisin gerektirdiği emniyet önlemlerine uygun davranmalarının sağlanmasından sorumludur.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrasına “açık bir arşiv” ibaresinden sonra gelmek üzere “ve elektronik veri tabanı üzerinde çalışan bir uygunsuzluk yönetimi sistemi” ibaresi eklenmiş ve aynı maddenin dokuzuncu fıkrasında yer alan “çeyreğini” ibaresi “çeyrek dönemini” şeklinde, “on beş” ibaresi “yirmi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "8",
+      "action": "add_phrase",
+      "place": "altıncı fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "açık bir arşiv",
+      "new": "ve elektronik veri tabanı üzerinde çalışan bir uygunsuzluk yönetimi sistemi",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrasına “açık bir arşiv” ibaresinden sonra gelmek üzere “ve elektronik veri tabanı üzerinde çalışan bir uygunsuzluk yönetimi sistemi” ibaresi eklenmiş ve aynı maddenin dokuzuncu fıkrasında yer alan “çeyreğini” ibaresi “çeyrek dönemini” şeklinde, “on beş” ibaresi “yirmi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "dokuzuncu fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "çeyreğini",
+      "new": "çeyrek dönemini",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrasına “açık bir arşiv” ibaresinden sonra gelmek üzere “ve elektronik veri tabanı üzerinde çalışan bir uygunsuzluk yönetimi sistemi” ibaresi eklenmiş ve aynı maddenin dokuzuncu fıkrasında yer alan “çeyreğini” ibaresi “çeyrek dönemini” şeklinde, “on beş” ibaresi “yirmi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "“…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "on beş",
+      "new": "yirmi",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrasına “açık bir arşiv” ibaresinden sonra gelmek üzere “ve elektronik veri tabanı üzerinde çalışan bir uygunsuzluk yönetimi sistemi” ibaresi eklenmiş ve aynı maddenin dokuzuncu fıkrasında yer alan “çeyreğini” ibaresi “çeyrek dönemini” şeklinde, “on beş” ibaresi “yirmi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin üçüncü fıkrasının (b) bendinde yer alan “ve muayenelerde” ibaresi “, muayene ve ölçüm faaliyetlerinde” şeklinde değiştirilmiş; dördüncü fıkrasının (ç) ve (d) bentlerinde yer alan “muayene, test ve” ibareleri “test, muayene ve ölçüm faaliyetleriyle” şeklinde, (f) bendinde yer alan “ölçüm ve muayene” ibaresi “muayene ve ölçüm” şeklinde değiştirilmiş, beşinci fıkrasında yer alan “ekipmanın” ibareleri “bileşenin” şeklinde değiştirilmiş ve aynı fıkrada yer alan “nükleer” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasının (b) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "ve muayenelerde",
+      "new": ", muayene ve ölçüm faaliyetlerinde",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin üçüncü fıkrasının (b) bendinde yer alan “ve muayenelerde” ibaresi “, muayene ve ölçüm faaliyetlerinde” şeklinde değiştirilmiş; dördüncü fıkrasının (ç) ve (d) bentlerinde yer alan “muayene, test ve” ibareleri “test, muayene ve ölçüm faaliyetleriyle” şeklinde, (f) bendinde yer alan “ölçüm ve muayene” ibaresi “muayene ve ölçüm” şeklinde değiştirilmiş, beşinci fıkrasında yer alan “ekipmanın” ibareleri “bileşenin” şeklinde değiştirilmiş ve aynı fıkrada yer alan “nükleer” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "9",
+      "action": "replace_phrase",
+      "place": "; dördüncü fıkrasının (ç) ve (d) bentlerinde yer alan “…” ibareleri “…” şeklinde",
+      "old": "muayene, test ve",
+      "new": "test, muayene ve ölçüm faaliyetleriyle",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin üçüncü fıkrasının (b) bendinde yer alan “ve muayenelerde” ibaresi “, muayene ve ölçüm faaliyetlerinde” şeklinde değiştirilmiş; dördüncü fıkrasının (ç) ve (d) bentlerinde yer alan “muayene, test ve” ibareleri “test, muayene ve ölçüm faaliyetleriyle” şeklinde, (f) bendinde yer alan “ölçüm ve muayene” ibaresi “muayene ve ölçüm” şeklinde değiştirilmiş, beşinci fıkrasında yer alan “ekipmanın” ibareleri “bileşenin” şeklinde değiştirilmiş ve aynı fıkrada yer alan “nükleer” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "9",
+      "action": "replace_phrase",
+      "place": "(f) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "ölçüm ve muayene",
+      "new": "muayene ve ölçüm",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin üçüncü fıkrasının (b) bendinde yer alan “ve muayenelerde” ibaresi “, muayene ve ölçüm faaliyetlerinde” şeklinde değiştirilmiş; dördüncü fıkrasının (ç) ve (d) bentlerinde yer alan “muayene, test ve” ibareleri “test, muayene ve ölçüm faaliyetleriyle” şeklinde, (f) bendinde yer alan “ölçüm ve muayene” ibaresi “muayene ve ölçüm” şeklinde değiştirilmiş, beşinci fıkrasında yer alan “ekipmanın” ibareleri “bileşenin” şeklinde değiştirilmiş ve aynı fıkrada yer alan “nükleer” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "9",
+      "action": "replace_phrase",
+      "place": "beşinci fıkrasında yer alan “…” ibareleri “…” şeklinde değiştirilmiş",
+      "old": "ekipmanın",
+      "new": "bileşenin",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin üçüncü fıkrasının (b) bendinde yer alan “ve muayenelerde” ibaresi “, muayene ve ölçüm faaliyetlerinde” şeklinde değiştirilmiş; dördüncü fıkrasının (ç) ve (d) bentlerinde yer alan “muayene, test ve” ibareleri “test, muayene ve ölçüm faaliyetleriyle” şeklinde, (f) bendinde yer alan “ölçüm ve muayene” ibaresi “muayene ve ölçüm” şeklinde değiştirilmiş, beşinci fıkrasında yer alan “ekipmanın” ibareleri “bileşenin” şeklinde değiştirilmiş ve aynı fıkrada yer alan “nükleer” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "9",
+      "action": "repeal_phrase",
+      "place": "ve aynı fıkrada yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "nükleer",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin üçüncü fıkrasının (b) bendinde yer alan “ve muayenelerde” ibaresi “, muayene ve ölçüm faaliyetlerinde” şeklinde değiştirilmiş; dördüncü fıkrasının (ç) ve (d) bentlerinde yer alan “muayene, test ve” ibareleri “test, muayene ve ölçüm faaliyetleriyle” şeklinde, (f) bendinde yer alan “ölçüm ve muayene” ibaresi “muayene ve ölçüm” şeklinde değiştirilmiş, beşinci fıkrasında yer alan “ekipmanın” ibareleri “bileşenin” şeklinde değiştirilmiş ve aynı fıkrada yer alan “nükleer” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, üçüncü fıkrasına “yerde” ibaresinden sonra gelmek üzere “en az iki” ibaresi eklenmiş, aynı maddeye dördüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut beşinci fıkrasına (l) bendinden ve mevcut altıncı fıkrasına (ğ) bendinden sonra gelmek üzere aşağıdaki bentler eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve mevcut yedinci fıkrasının (d) bendinde yer alan “prosedürlerinde” ibaresi “programlarında ve prosedürlerinde” şeklinde, (f) bendinde yer alan “prosedür ve programlara” ibaresi “program ve prosedürlere” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) BGŞ’nin yapacağı denetimler; varsa ilgili uygunluk değerlendirmesi raporlarının ve işin kalite planı, uygulama projeleri ile işletmeye alma faaliyetleri kapsamındaki test program ve prosedürlerinin BGŞ tarafından incelenmesiyle başlar. BGŞ; kalite planı, uygulama projeleri veya işletmeye alma faaliyetleri kapsamındaki test program ve prosedürleri üzerinden işe özel denetim programını bağımsız olarak ve dereceli yaklaşımla belirler, Kuruluşa, varsa tedarikçiye ve Kuruma bildirir. BGŞ; kalite planı, uygulama projeleri veya işletmeye alma faaliyetleri kapsamındaki test program ve prosedürleri üzerinden belirlediği kontrol noktalarını ve bu noktalara ilişkin değişiklikleri kayıt altına alır ve kontrol noktalarını ve değişiklikleri faaliyetten önce Kurumun erişimine açar.\n(2) BGŞ, denetimlerde faaliyete ilişkin bilgi ve belgeleri inceler; izleme, tetkik, test, muayene ve ölçümleri yapar; gerekli kontrolleri gerçekleştirir ve denetim sonuçlarını kanıtlayıcı bilgi ve belgeleriyle izlenebilir olarak kayıt altına alır.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, üçüncü fıkrasına “yerde” ibaresinden sonra gelmek üzere “en az iki” ibaresi eklenmiş, aynı maddeye dördüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut beşinci fıkrasına (l) bendinden ve mevcut altıncı fıkrasına (ğ) bendinden sonra gelmek üzere aşağıdaki bentler eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve mevcut yedinci fıkrasının (d) bendinde yer alan “prosedürlerinde” ibaresi “programlarında ve prosedürlerinde” şeklinde, (f) bendinde yer alan “prosedür ve programlara” ibaresi “program ve prosedürlere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "10",
+      "action": "add_phrase",
+      "place": "üçüncü fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "yerde",
+      "new": "en az iki",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, üçüncü fıkrasına “yerde” ibaresinden sonra gelmek üzere “en az iki” ibaresi eklenmiş, aynı maddeye dördüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut beşinci fıkrasına (l) bendinden ve mevcut altıncı fıkrasına (ğ) bendinden sonra gelmek üzere aşağıdaki bentler eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve mevcut yedinci fıkrasının (d) bendinde yer alan “prosedürlerinde” ibaresi “programlarında ve prosedürlerinde” şeklinde, (f) bendinde yer alan “prosedür ve programlara” ibaresi “program ve prosedürlere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "10",
+      "action": "add",
+      "place": "dördüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş",
+      "old": "",
+      "new": "(4) BGŞ, denetim sonucunda tespit ettiği uygun olmayan hususlar ile kanıtlayıcı bilgi ve belgeleri BGŞ’nin kendi bünyesinde oluşturduğu uygunsuzluk yönetimi sisteminde kayıt altına alır, giderilmek üzere Kuruluşa raporlar ve Kurumun bilgisine sunar. BGŞ, uygunsuzluk yönetimine dair sistemini Kurum ve Kuruluşun erişimine açar.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, üçüncü fıkrasına “yerde” ibaresinden sonra gelmek üzere “en az iki” ibaresi eklenmiş, aynı maddeye dördüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut beşinci fıkrasına (l) bendinden ve mevcut altıncı fıkrasına (ğ) bendinden sonra gelmek üzere aşağıdaki bentler eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve mevcut yedinci fıkrasının (d) bendinde yer alan “prosedürlerinde” ibaresi “programlarında ve prosedürlerinde” şeklinde, (f) bendinde yer alan “prosedür ve programlara” ibaresi “program ve prosedürlere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "10",
+      "action": "add",
+      "place": "ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut beşinci fıkrasına (l) bendinden ve mevcut altıncı fıkrasına (ğ) bendinden sonra gelmek üzere aşağıdaki b",
+      "old": "",
+      "new": "(5) BGŞ, gerek gördüğü takdirde işin önemi, geri dönülmesinin zorluğu, faaliyetin gerçekleşmesi sonrasında kontrolün zorluğu, test, muayene ve ölçüm faaliyetleri için numune talebinin reddedilmesi gibi hususları da dikkate alarak uygun olmayan hususlar giderilinceye kadar ilgili işin gözetimini gerekçeleriyle birlikte reddeder. BGŞ gözetimin reddedilmesine ilişkin kararını Kurum ve Kuruluşa ivedilikle bildirir.\n(6) Kuruluş ve tedarikçileri BGŞ tarafından işin gözetiminin devamına karar verilinceye kadar geçen süreçte BGŞ gözetimi olmaksızın faaliyet yürütemez. Faaliyetin yürütülmesine, ancak BGŞ’nin gerekçeleriyle birlikte vereceği karar sonrasında devam edilebilir. Kuruluş, BGŞ’nin işin gözetiminin devamına ilişkin kararını ve bu karara esas gerekçeleri Kuruma ivedilikle bildirir.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, üçüncü fıkrasına “yerde” ibaresinden sonra gelmek üzere “en az iki” ibaresi eklenmiş, aynı maddeye dördüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut beşinci fıkrasına (l) bendinden ve mevcut altıncı fıkrasına (ğ) bendinden sonra gelmek üzere aşağıdaki bentler eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve mevcut yedinci fıkrasının (d) bendinde yer alan “prosedürlerinde” ibaresi “programlarında ve prosedürlerinde” şeklinde, (f) bendinde yer alan “prosedür ve programlara” ibaresi “program ve prosedürlere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "ve diğer bentler buna göre teselsül ettirilmiş ve mevcut yedinci fıkrasının (d) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "prosedürlerinde",
+      "new": "programlarında ve prosedürlerinde",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, üçüncü fıkrasına “yerde” ibaresinden sonra gelmek üzere “en az iki” ibaresi eklenmiş, aynı maddeye dördüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut beşinci fıkrasına (l) bendinden ve mevcut altıncı fıkrasına (ğ) bendinden sonra gelmek üzere aşağıdaki bentler eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve mevcut yedinci fıkrasının (d) bendinde yer alan “prosedürlerinde” ibaresi “programlarında ve prosedürlerinde” şeklinde, (f) bendinde yer alan “prosedür ve programlara” ibaresi “program ve prosedürlere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "(f) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "prosedür ve programlara",
+      "new": "program ve prosedürlere",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci, ikinci ve dördüncü fıkraları aşağıdaki şekilde değiştirilmiş, üçüncü fıkrasına “yerde” ibaresinden sonra gelmek üzere “en az iki” ibaresi eklenmiş, aynı maddeye dördüncü fıkrasından sonra gelmek üzere aşağıdaki fıkralar eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş, mevcut beşinci fıkrasına (l) bendinden ve mevcut altıncı fıkrasına (ğ) bendinden sonra gelmek üzere aşağıdaki bentler eklenmiş ve diğer bentler buna göre teselsül ettirilmiş ve mevcut yedinci fıkrasının (d) bendinde yer alan “prosedürlerinde” ibaresi “programlarında ve prosedürlerinde” şeklinde, (f) bendinde yer alan “prosedür ve programlara” ibaresi “program ve prosedürlere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasında yer alan “Nükleer tesisler” ibaresi “Tesisler” şeklinde değiştirilmiş ve (c) bendine “bilgileri,” ibaresinden sonra gelmek üzere “mali yeterliliğini ve çalıştıracağı personelinin yetki kapsamıyla uyumlu iş deneyimine sahip olduğunu gösteren belgeleri,” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Nükleer tesisler",
+      "new": "Tesisler",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasında yer alan “Nükleer tesisler” ibaresi “Tesisler” şeklinde değiştirilmiş ve (c) bendine “bilgileri,” ibaresinden sonra gelmek üzere “mali yeterliliğini ve çalıştıracağı personelinin yetki kapsamıyla uyumlu iş deneyimine sahip olduğunu gösteren belgeleri,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "12",
+      "action": "add_phrase",
+      "place": "ve (c) bendine “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "bilgileri,",
+      "new": "mali yeterliliğini ve çalıştıracağı personelinin yetki kapsamıyla uyumlu iş deneyimine sahip olduğunu gösteren belgeleri,",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasında yer alan “Nükleer tesisler” ibaresi “Tesisler” şeklinde değiştirilmiş ve (c) bendine “bilgileri,” ibaresinden sonra gelmek üzere “mali yeterliliğini ve çalıştıracağı personelinin yetki kapsamıyla uyumlu iş deneyimine sahip olduğunu gösteren belgeleri,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesinin ikinci fıkrasında yer alan “Nükleer tesisler” ibaresi “Tesisler” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Nükleer tesisler",
+      "new": "Tesisler",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin ikinci fıkrasında yer alan “Nükleer tesisler” ibaresi “Tesisler” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 19 uncu maddesinin ikinci fıkrasına “Mevzuatta,” ibaresinden sonra gelmek üzere “yetki koşullarında, Kurum kararlarında ve talimatlarında,” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "19",
+      "action": "add_phrase",
+      "place": "ikinci fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "Mevzuatta,",
+      "new": "yetki koşullarında, Kurum kararlarında ve talimatlarında,",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin ikinci fıkrasına “Mevzuatta,” ibaresinden sonra gelmek üzere “yetki koşullarında, Kurum kararlarında ve talimatlarında,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “nükleer yapı denetimi kuruluşları,” ibaresi “nükleer yapı denetimi kuruluşları BGŞ olarak kabul edilir ve” şeklinde değiştirilmiş, ikinci fıkrası yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "nükleer yapı denetimi kuruluşları,",
+      "new": "nükleer yapı denetimi kuruluşları BGŞ olarak kabul edilir ve",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “nükleer yapı denetimi kuruluşları,” ibaresi “nükleer yapı denetimi kuruluşları BGŞ olarak kabul edilir ve” şeklinde değiştirilmiş, ikinci fıkrası yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "geçici 1",
+      "action": "repeal",
+      "place": "ikinci fıkrası yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “nükleer yapı denetimi kuruluşları,” ibaresi “nükleer yapı denetimi kuruluşları BGŞ olarak kabul edilir ve” şeklinde değiştirilmiş, ikinci fıkrası yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "geçici 1",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(5) 17/3/2023 tarihinden önce nükleer tesisler için Kurum tarafından verilen yetkiler kapsamında yürütülmekte olan nükleer yapı denetimi faaliyetleri için bu Yönetmelikle getirilen ilave yükümlülükler, 31/12/2027 tarihine kadar Kuruluş ve BGŞ tarafından yerine getirilir.",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “nükleer yapı denetimi kuruluşları,” ibaresi “nükleer yapı denetimi kuruluşları BGŞ olarak kabul edilir ve” şeklinde değiştirilmiş, ikinci fıkrası yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 2",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "İlave yükümlülükler için geçiş hükmü\nGEÇİCİ MADDE 2- (1) Bu maddeyi ihdas eden Yönetmeliğin yürürlüğe girmesiyle bağımsız gözetim faaliyetleri için getirilen ilave yükümlülükler, 31/12/2027 tarihine kadar yerine getirilir.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-19"
+   }
+  ]
+ }
+]

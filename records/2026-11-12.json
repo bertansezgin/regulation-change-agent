@@ -1,0 +1,148 @@
+[
+ {
+  "day": "2026-11-12",
+  "file": "20261112-1.htm",
+  "issue": "33428",
+  "regulation": "AFETLER SONRASI BİNA HASAR TESPİTİ YAPILMASINA İLİŞKİN GENEL KURALLAR HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261112-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=47426&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik 22/12/2026 tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "22/6/2025 tarihli ve 32934 sayılı Resmî Gazete’de yayımlanan Afetler Sonrası Bina Hasar Tespiti Yapılmasına İlişkin Genel Kurallar Hakkında Yönetmeliğin 15 inci maddesinin ikinci fıkrasında yer alan “tahliye, yerleştirme ve planlama grubu gözetiminde” ibaresi “güvenlik ve trafik grubu gözetiminde eşya sahiplerince” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "tahliye, yerleştirme ve planlama grubu gözetiminde",
+      "new": "güvenlik ve trafik grubu gözetiminde eşya sahiplerince",
+      "quote": "22/6/2025 tarihli ve 32934 sayılı Resmî Gazete’de yayımlanan Afetler Sonrası Bina Hasar Tespiti Yapılmasına İlişkin Genel Kurallar Hakkında Yönetmeliğin 15 inci maddesinin ikinci fıkrasında yer alan “tahliye, yerleştirme ve planlama grubu gözetiminde” ibaresi “güvenlik ve trafik grubu gözetiminde eşya sahiplerince” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 21 inci maddesinin birinci fıkrasında yer alan “tahliye yerleştirme ve planlama grubu gözetiminde” ibaresi “güvenlik ve trafik grubu gözetiminde eşya sahiplerince” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "tahliye yerleştirme ve planlama grubu gözetiminde",
+      "new": "güvenlik ve trafik grubu gözetiminde eşya sahiplerince",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesinin birinci fıkrasında yer alan “tahliye yerleştirme ve planlama grubu gözetiminde” ibaresi “güvenlik ve trafik grubu gözetiminde eşya sahiplerince” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-22"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin EK-1 ve EK-2’si ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-11-12",
+  "file": "20261112-3.htm",
+  "issue": "33428",
+  "regulation": "SİGORTACILIK KAPSAMINDA DEĞERLENDİRİLECEK FAALİYETLER VE MESAFELİ AKDEDİLEN SİGORTA SÖZLEŞMELERİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261112-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38724&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "16/6/2021 tarihli ve 31513 sayılı Resmî Gazete’de yayımlanan Sigortacılık Kapsamında Değerlendirilecek Faaliyetler ve Mesafeli Akdedilen Sigorta Sözleşmeleri Hakkında Yönetmeliğin 1 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 1- (1) Bu Yönetmeliğin amacı; sigortacılık faaliyeti ile bu kapsama girmeyen işlerin sınırlarının tespiti, tüketici lehine yapılan sigorta sözleşmeleri ve tarafların karşı karşıya gelmeden akdettikleri sigorta sözleşmelerine ilişkin usul ve esasların belirlenmesidir.",
+      "quote": "16/6/2021 tarihli ve 31513 sayılı Resmî Gazete’de yayımlanan Sigortacılık Kapsamında Değerlendirilecek Faaliyetler ve Mesafeli Akdedilen Sigorta Sözleşmeleri Hakkında Yönetmeliğin 1 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 2- (1) Bu Yönetmelik; sigorta şirketlerini, reasürans şirketlerini, sigorta teminatı veren emeklilik şirketlerini, sigorta aracılarını, bankalar ile özel kanunla kurulmuş ve kendisine sigorta acenteliği yapma yetkisi tanınan kurumları kapsar.",
+      "quote": "Aynı Yönetmeliğin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin üçüncü bölümünün başlığı “Mesafeli Akdedilen Sigorta Sözleşmeleri” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "section heading",
+      "action": "replace",
+      "place": "aynı yönetmeliğin üçüncü bölümünün başlığı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Mesafeli Akdedilen Sigorta Sözleşmeleri",
+      "quote": "Aynı Yönetmeliğin üçüncü bölümünün başlığı “Mesafeli Akdedilen Sigorta Sözleşmeleri” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-11-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin dördüncü fıkrasında yer alan “10 uncu maddede” ibaresi “12/11/2026 tarihli ve 33428 sayılı Resmî Gazete’de yayımlanan Bütünleşik Sigortalar Hakkında Yönetmelik kapsamında” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "10 uncu maddede",
+      "new": "12/11/2026 tarihli ve 33428 sayılı Resmî Gazete’de yayımlanan Bütünleşik Sigortalar Hakkında Yönetmelik kapsamında",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin dördüncü fıkrasında yer alan “10 uncu maddede” ibaresi “12/11/2026 tarihli ve 33428 sayılı Resmî Gazete’de yayımlanan Bütünleşik Sigortalar Hakkında Yönetmelik kapsamında” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-12"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-12"
+   }
+  ]
+ }
+]

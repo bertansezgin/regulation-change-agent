@@ -1,0 +1,47 @@
+[
+ {
+  "day": "2026-07-22",
+  "file": "20260722-1.htm",
+  "issue": "33317",
+  "regulation": "BİRUNİ ÜNİVERSİTESİ TIP FAKÜLTESİ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260722-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39001&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "18/10/2021 tarihli ve 31632 sayılı Resmî Gazete’de yayımlanan Biruni Üniversitesi Tıp Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinin 15 inci maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "f) BirDeha-BirBilginol ve benzeri kısa formatif sınavların her ders kurulu içindeki toplam ders saatinin her dört saatine bir kısa sınav olacak şekilde yapılması gerekir.",
+      "quote": "18/10/2021 tarihli ve 31632 sayılı Resmî Gazete’de yayımlanan Biruni Üniversitesi Tıp Fakültesi Eğitim-Öğretim ve Sınav Yönetmeliğinin 15 inci maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-22"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesinin yedinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "replace",
+      "place": "yedinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(7) Ders kurulu (komite) başarı notu; ders kurulu (komite) sınav notunun %90’ı ile ilgili kurulda yapılan kısa sınavlar ve benzeri formatif sınavların ortalamasının %10’u toplanarak elde edilir. PDÖ bulunan kurullarda komite notlarının hesaplanması; komite notunun %80’i, kısa sınav notunun %10’u ve PDÖ notunun %10’u olacak şekilde yapılır. Puanlama oranlarında değişiklik eğitim komisyonunun önerisi üzerine Fakülte Kurulu kararı ile yapılabilir.",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin yedinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-22"
+   }
+  ]
+ }
+]

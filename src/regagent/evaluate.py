@@ -58,7 +58,7 @@ def score(changes: list[rules.Change], cur: current.Current, issue: str) -> dict
 
 READ_ON = "2026-12-23"  # the day the official texts were downloaded
 # Rules were written on "dev". A few sentences from "test" had been seen while exploring the data,
-# so "clean" (issues nobody opened before the rules were frozen at commit 2a09d5f) is the number to quote.
+# so "clean" (issues nobody opened before the rules were frozen, git tag rules-frozen) is the number to quote.
 PARTS = {"clean": ("2026-04-22", "2026-06-22"), "dev": ("2026-06-22", "2026-10-23"), "test": ("2026-10-23", "2026-12-23")}
 
 

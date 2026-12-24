@@ -1,0 +1,57 @@
+[
+ {
+  "day": "2026-06-30",
+  "file": "20260630-1.htm",
+  "issue": "33296",
+  "regulation": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ ÖN LİSANS VE LİSANS EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260630-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41307&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "23/2/2025 tarihli ve 32822 sayılı Resmî Gazete’de yayımlanan Nevşehir Hacı Bektaş Veli Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 22 nci maddesinin birinci fıkrasının (d) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "birinci fıkrasının (d) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "d) Tek ders sınavı: Sınıf geçme sistemi uygulanan akademik birimlerde bir üst sınıfa geçebilmek için tek dersi kalmış öğrenciler için yapılan sınavdır.",
+      "quote": "23/2/2025 tarihli ve 32822 sayılı Resmî Gazete’de yayımlanan Nevşehir Hacı Bektaş Veli Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 22 nci maddesinin birinci fıkrasının (d) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "i) Mezuniyet için üç ders sınavları: Bir dersin dönem sonu veya yılsonu sınavına girme şartlarını daha önce yerine getirmiş olmak kaydıyla mezun olmak için en fazla üç dersten başarısız olan öğrenciler için yapılan sınavdır. Üç ders sınavı, bütünleme/yaz okulu sınavlarından sonra, sınıf geçme sistemi uygulanan akademik birimlerde ise bütünleme sınavlarından sonra yapılır. Üç ders sınavında ders başarı notunun belirlenmesinde ara sınav notu dikkate alınmaz. Bu sınavda başarılı sayılmak için 100 tam puan üzerinden Senato tarafından belirlenen en az ders başarı notunun alınması gerekmektedir. Üç ders sınavından başarılı olamayan öğrenciler, istekleri hâlinde ilgili mevzuat hükümleri çerçevesinde belirtilen süreler içerisinde bu dersi tekrar ederler veya sonraki dönemlerde üç ders sınavı hakkını kullanabilirler. Üç dersi kalan öğrenciler, stajlarını yapmamış olsalar dahi üç ders sınavı hakkından yararlanırlar.",
+      "quote": "23/2/2025 tarihli ve 32822 sayılı Resmî Gazete’de yayımlanan Nevşehir Hacı Bektaş Veli Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 22 nci maddesinin birinci fıkrasının (d) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin ikinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "add",
+      "place": "ikinci fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Kayıt dondurma başvurularının yarıyılın/yılın başlangıcından itibaren bir ay içinde yapılması gerekir.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin ikinci fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-30"
+   }
+  ]
+ }
+]

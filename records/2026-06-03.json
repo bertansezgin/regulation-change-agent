@@ -1,0 +1,125 @@
+[
+ {
+  "day": "2026-06-03",
+  "file": "20260603-1.htm",
+  "issue": "33269",
+  "regulation": "DOĞUŞ ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260603-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39649&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "1/8/2022 tarihli ve 31910 sayılı Resmî Gazete’de yayımlanan Doğuş Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (o) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (o) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "o) Proje değerlendirme komisyonu: Dönem projelerini değerlendirip sonuçlandıran komisyonu,",
+      "quote": "1/8/2022 tarihli ve 31910 sayılı Resmî Gazete’de yayımlanan Doğuş Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (o) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrasının (a) bendinin (7) numaralı alt bendi ile aynı fıkranın (b) bendinin (5) numaralı alt bendinde yer alan “6” ibareleri “2” şeklinde değiştirilmiş ve ikinci fıkrasının (b) bendinin (3) numaralı alt bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının (a) bendinin (7) numaralı alt bendi ile aynı fıkranın (b) bendinin (5) numaralı alt bendinde yer alan “…” ibareleri “…” şeklinde değiştirilmiş",
+      "old": "6",
+      "new": "2",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrasının (a) bendinin (7) numaralı alt bendi ile aynı fıkranın (b) bendinin (5) numaralı alt bendinde yer alan “6” ibareleri “2” şeklinde değiştirilmiş ve ikinci fıkrasının (b) bendinin (3) numaralı alt bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "15",
+      "action": "repeal",
+      "place": "ve ikinci fıkrasının (b) bendinin (3) numaralı alt bendi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrasının (a) bendinin (7) numaralı alt bendi ile aynı fıkranın (b) bendinin (5) numaralı alt bendinde yer alan “6” ibareleri “2” şeklinde değiştirilmiş ve ikinci fıkrasının (b) bendinin (3) numaralı alt bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 35 inci maddesinin birinci, ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "35",
+      "action": "replace",
+      "place": "birinci, ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Tezsiz yüksek lisans programının amacı, öğrenciye mesleki konuda bilgi kazandırmak ve mevcut bilginin uygulamada nasıl kullanılacağını göstermektir. Tezsiz yüksek lisans programı, toplam 30 krediden ve 60 AKTS’den az olmamak koşuluyla en az on ders ile dönem projesi dersinden oluşur. Öğrenci, dönem projesi dersinin alındığı yarıyılda dönem projesi dersine kayıt yaptırmak ve yarıyıl sonunda yazılı proje ve/veya rapor vermek zorundadır. Dönem projesi dersi kredisiz olup başarılı veya başarısız olarak değerlendirilir.\n(2) Öğrencinin alacağı derslerin en çok üçü, lisans öğrenimi sırasında alınmamış olması koşuluyla, lisans derslerinden seçilebilir.\n(3) Senato tarafından belirlenen esaslara göre tezsiz yüksek lisans programının sonunda yeterlik sınavı uygulanabilir.",
+      "quote": "Aynı Yönetmeliğin 35 inci maddesinin birinci, ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 37 nci maddesinin birinci fıkrasında yer alan “yüksek lisans projesinin” ibaresi “dönem projesinin” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "37",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "yüksek lisans projesinin",
+      "new": "dönem projesinin",
+      "quote": "Aynı Yönetmeliğin 37 nci maddesinin birinci fıkrasında yer alan “yüksek lisans projesinin” ibaresi “dönem projesinin” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 38 inci maddesinin başlığı “Dönem projesinin sonuçlanması” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "38",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Dönem projesinin sonuçlanması",
+      "quote": "Aynı Yönetmeliğin 38 inci maddesinin başlığı “Dönem projesinin sonuçlanması” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-03"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 39 uncu maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "39",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Tezsiz yüksek lisans programına devam edenler, başvurdukları yükseköğretim kurumunca tezli yüksek lisans programı için belirlenmiş olan asgari şartları yerine getirmek kaydıyla, tezli yüksek lisans programına geçiş yapabilirler. Bu durumda tezsiz yüksek lisans programında alınan dersler Enstitü Yönetim Kurulu kararıyla tezli yüksek lisans programındaki derslerin yerine sayılabilir.",
+      "quote": "Aynı Yönetmeliğin 39 uncu maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-03"
+   }
+  ]
+ }
+]

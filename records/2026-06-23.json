@@ -1,0 +1,813 @@
+[
+ {
+  "day": "2026-06-23",
+  "file": "20260623-2.htm",
+  "issue": "33289",
+  "regulation": "SİGORTA BİLGİ VE GÖZETİM MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260623-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12342&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmeliğin; a) 16 ncı maddesi 1/8/2026 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "9/8/2008 tarihli ve 26962 sayılı Resmî Gazete’de yayımlanan Sigorta Bilgi ve Gözetim Merkezi Yönetmeliğinin 3 üncü maddesinin birinci fıkrasının (h) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (ö) bendinde yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "birinci fıkrasının (h) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "h) Kurum: Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumunu,",
+      "quote": "9/8/2008 tarihli ve 26962 sayılı Resmî Gazete’de yayımlanan Sigorta Bilgi ve Gözetim Merkezi Yönetmeliğinin 3 üncü maddesinin birinci fıkrasının (h) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (ö) bendinde yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "aynı fıkranın (ö) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "9/8/2008 tarihli ve 26962 sayılı Resmî Gazete’de yayımlanan Sigorta Bilgi ve Gözetim Merkezi Yönetmeliğinin 3 üncü maddesinin birinci fıkrasının (h) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (ö) bendinde yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "3",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "p) Özellikli kuruluş: Türkiye Sigorta, Reasürans ve Emeklilik Şirketleri Birliği ve nezdindeki alt kuruluşları, emeklilik gözetim merkezi, Doğal Afet Sigortaları Kurumu, Tarım Sigortaları Havuzu ile sigortacılık ve özel emeklilik alanında faaliyet gösteren diğer kurum ve kuruluşları,\nr) Yetkili kullanıcı: Veri tabanında yer alan verilere sınırlı şekilde erişim yetkisi tanınan, ilgisine göre sigorta, reasürans ve emeklilik şirketleri ve özellikli kuruluş yetkilileri, sigorta acenteleri, sigorta ve reasürans brokerleri, sigorta eksperleri ile diğer kişi ve kuruluşları,",
+      "quote": "9/8/2008 tarihli ve 26962 sayılı Resmî Gazete’de yayımlanan Sigorta Bilgi ve Gözetim Merkezi Yönetmeliğinin 3 üncü maddesinin birinci fıkrasının (h) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (ö) bendinde yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Bu Yönetmelikte belirtilen görevleri yerine getirmek ve idari merkezi İstanbul’da olmak üzere kurulan Merkez, usul ve esasları Yönetim Komitesi kararıyla belirlenmek üzere İstanbul’da veya diğer şehirlerde şube açabilir.",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Tüm sigortalara ilişkin veriler, Kurumca belirlenen esaslara uygun olarak veri tabanında tutulur.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasının (b) bendinde yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde ve aynı maddenin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının (b) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasının (b) bendinde yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde ve aynı maddenin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Yönetim Komitesine Kurum tarafından belirlenen üyelerden biri başkanlık eder. Başkan bu üyeler arasından Yönetim Komitesi tarafından belirlenir.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasının (b) bendinde yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde ve aynı maddenin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasının (a) bendinde yer alan “Alt Bilgi Merkezleri” ibaresi “Merkez birimleri” şeklinde ve aynı fıkranın (c) bendinde yer alan “Yönetmelik” ibaresi “Bu Yönetmelik” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "Alt Bilgi Merkezleri",
+      "new": "Merkez birimleri",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasının (a) bendinde yer alan “Alt Bilgi Merkezleri” ibaresi “Merkez birimleri” şeklinde ve aynı fıkranın (c) bendinde yer alan “Yönetmelik” ibaresi “Bu Yönetmelik” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "ve aynı fıkranın (c) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Yönetmelik",
+      "new": "Bu Yönetmelik",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasının (a) bendinde yer alan “Alt Bilgi Merkezleri” ibaresi “Merkez birimleri” şeklinde ve aynı fıkranın (c) bendinde yer alan “Yönetmelik” ibaresi “Bu Yönetmelik” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlığın",
+      "new": "Kurumun",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasının (a) bendinde yer alan “bu verilerin en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ç) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (d) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ğ) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ı) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "bu verilerin en çok bir günlük gecikmeyle",
+      "new": "üretim verilerinin eş zamanlı olarak",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasının (a) bendinde yer alan “bu verilerin en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ç) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (d) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ğ) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ı) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "(b) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle",
+      "new": "güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasının (a) bendinde yer alan “bu verilerin en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ç) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (d) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ğ) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ı) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "(ç) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "bu verilerin en çok bir günlük gecikme ile",
+      "new": "üretim verilerinin eş zamanlı olarak",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasının (a) bendinde yer alan “bu verilerin en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ç) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (d) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ğ) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ı) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "(d) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle",
+      "new": "güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasının (a) bendinde yer alan “bu verilerin en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ç) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (d) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ğ) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ı) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "(ğ) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasının (a) bendinde yer alan “bu verilerin en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ç) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (d) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ğ) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ı) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "(ı) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Müsteşarlığa",
+      "new": "Kuruma",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasının (a) bendinde yer alan “bu verilerin en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ç) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (d) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ğ) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ı) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(4) Trafik kazalarında kusur değerlendirmesi yapmak üzere Birliğin talebine istinaden Merkez bünyesinde yeterli sayıda tutanak değerlendirme komisyonu kurulur. Komisyonun çalışma usul ve esasları Kurum tarafından belirlenir.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasının (a) bendinde yer alan “bu verilerin en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ç) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (d) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (ğ) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ı) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "kayıtların en çok bir gün gecikmeyle",
+      "new": "üretim verilerinin eş zamanlı",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "(b) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle",
+      "new": "güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "(d) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "(f) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlığa",
+      "new": "Kuruma",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "kayıtların en çok bir gün gecikmeyle",
+      "new": "üretim verilerinin eş zamanlı",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14",
+      "action": "replace_phrase",
+      "place": "(b) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle",
+      "new": "güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14",
+      "action": "replace_phrase",
+      "place": "(d) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14",
+      "action": "replace_phrase",
+      "place": "(f) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlığa",
+      "new": "Kuruma",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrasının (a) bendinde yer alan “kayıtların en çok bir gün gecikmeyle” ibaresi “üretim verilerinin eş zamanlı” şeklinde, (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini üye sigorta şirketlerinden en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (d) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (f) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin dördüncü, beşinci, altıncı ve yedinci fıkralarında yer alan “Müsteşarlıkça” ibareleri “Kurumca” şeklinde, aynı maddenin yedinci ve dokuzuncu fıkralarında yer alan “Müsteşarlığın” ibareleri “Kurumun” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "dördüncü, beşinci, altıncı ve yedinci fıkralarında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin dördüncü, beşinci, altıncı ve yedinci fıkralarında yer alan “Müsteşarlıkça” ibareleri “Kurumca” şeklinde, aynı maddenin yedinci ve dokuzuncu fıkralarında yer alan “Müsteşarlığın” ibareleri “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "yedinci ve dokuzuncu fıkralarında yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlığın",
+      "new": "Kurumun",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin dördüncü, beşinci, altıncı ve yedinci fıkralarında yer alan “Müsteşarlıkça” ibareleri “Kurumca” şeklinde, aynı maddenin yedinci ve dokuzuncu fıkralarında yer alan “Müsteşarlığın” ibareleri “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "aynı bentte yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "en çok bir günlük gecikmeyle",
+      "new": "üretim verilerinin eş zamanlı olarak",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "repeal_phrase",
+      "place": "aynı fıkranın (b) bendinde yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "muallâk ve ödenmiş hasar verilerini",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "aynı bentte yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "aynı bentte yer alan “…” ibaresi “…” şeklinde",
+      "old": "güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle",
+      "new": "güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "(c) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "bu verilerin en çok bir günlük gecikme ile",
+      "new": "üretim verilerinin eş zamanlı olarak",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "(ç) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle",
+      "new": "güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "(e) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "(ğ) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlığa",
+      "new": "Kuruma",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasının (a) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “en çok bir günlük gecikmeyle” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “muallâk ve ödenmiş hasar verilerini” ibaresi yürürlükten kaldırılmış, aynı bentte yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı bentte yer alan “güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (c) bendinde yer alan “bu verilerin en çok bir günlük gecikme ile” ibaresi “üretim verilerinin eş zamanlı olarak” şeklinde, (ç) bendinde yer alan “muallâk ve ödenmiş hasar verilerini güncellenmiş ve günlük olarak en çok bir günlük gecikmeyle” ibaresi “güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı” şeklinde, (e) bendinde yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, (ğ) bendinde yer alan “Müsteşarlığa” ibaresi “Kuruma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin dördüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlığın",
+      "new": "Kurumun",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin dördüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "17",
+      "action": "replace_phrase",
+      "place": "beşinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin dördüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 18 inci maddesinin başlığında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” ve “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "replace_phrase",
+      "place": "başlığında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin başlığında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” ve “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "18",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” , “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin başlığında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” ve “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "18",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” , “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin başlığında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” ve “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "18",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” ve “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin başlığında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” ve “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "18",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” ve “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık,",
+      "new": "Kurum,",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin başlığında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” ve “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "18",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlığın",
+      "new": "Kurumun",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin başlığında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” ve “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 21 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 21- (1) Bu Yönetmelikle Merkeze verilen görevleri yerine getirmek üzere yapılacak giderler; üye sigorta şirketlerinin üyelik katılım paylarından, yatırım gelirlerinden, 22 nci maddede tanımlanan aşım bedellerinden, Merkez tarafından sağlanan hizmetler karşılığında elde edilen gelirlerden ve varsa Merkez nezdindeki iktisadi işletmenin gelirleri ile diğer gelirlerden karşılanır.",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde değiştirilmiş",
+      "old": "",
+      "new": "Katılım payı ve aşım bedeli",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” , “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” , “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık,",
+      "new": "Kurum,",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” , “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlığın",
+      "new": "Kurumun",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” , “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "katkı",
+      "new": "katılım",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” , “…” ibaresi “…” , “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” , “…” ibaresi “…” , “…” ibaresi “…” şeklinde",
+      "old": "katkı",
+      "new": "katılım",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” , “…” ibaresi “…” , “…” ibaresi “…” şeklinde",
+      "old": "katılma",
+      "new": "katılım",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "beşinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Müsteşarlığın",
+      "new": "Kurumun",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "22",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "(6) Üye sigorta şirketlerinin, yetkili kullanıcıların ve özellikli kuruluşların, Yönetim Komitesinin kararı ve Kurum onayıyla belirlenecek usul ve esaslarda öngörülen sınırları aşacak şekilde Merkez sistemlerini kullandığının tespit edilmesi halinde, üye sigorta şirketleri, yetkili kullanıcılar ve özellikli kuruluşlardan mezkur usul ve esaslarda belirlenen yöntem ve kriterlere göre aşım bedeli alınabilir.\n(7) Üye sigorta şirketleri, yetkili kullanıcılar ve özellikli kuruluşlar tarafından altıncı fıkrada belirlenen sınırların sürekli olarak aşılması halinde, Merkez, 18/10/2022 tarihli ve 31987 sayılı Resmî Gazete’de yayımlanan Sigortacılık Verilerinin Toplanması, Saklanması ve Paylaşılmasına Dair Yönetmeliğin 13 üncü maddesi kapsamında işlem tesis eder.\n(8) Altıncı fıkra kapsamında tahakkuk ettirilen aşım bedellerine ilişkin itirazlar, tebliğ tarihinden itibaren on beş gün içinde Merkeze yapılır. Yönetim Komitesi, itirazları en geç otuz gün içinde karara bağlar.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin başlığı “Katılım payı ve aşım bedeli” şeklinde değiştirilmiş, aynı maddenin birinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “Müsteşarlık,” ibaresi “Kurum,” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun”, “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “katkı” ibareleri “katılım” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca”, “katkı” ibaresi “katılım”, “katılma” ibaresi “katılım” şeklinde, aynı maddenin beşinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesinin birinci, ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiş ve aynı maddenin beşinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "replace",
+      "place": "birinci, ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Üye sigorta şirketleri ile özellikli kuruluşlar, Merkez tarafından kendilerinden istenen tüm bilgileri, doğru ve eksiksiz olarak belirlenen şekilde ve sürelerde Merkeze iletmekle yükümlüdür. Kurum, gerek görmesi halinde verilerin şekli ve içeriğine ilişkin sınırlamalar getirebilir.\n(2) Üye sigorta şirketleri, sigorta sözleşmelerine ilişkin üretim verilerini eş zamanlı olarak Merkeze iletmekle yükümlüdür.\n(3) Üye sigorta şirketleri, güncel muallak tazminat verilerini gün sonuna kadar, diğer hasar verilerini eş zamanlı olarak Merkeze iletmek ve gereken hallerde güncellemekle yükümlüdür. Yargı mercilerinde verilen kararlar doğrultusunda hasar verilerinin değişmesi halinde veri tabanında gerekli güncellemeler üye sigorta şirketi tarafından yapılır.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci, ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiş ve aynı maddenin beşinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "23",
+      "action": "replace_phrase",
+      "place": "beşinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci, ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiş ve aynı maddenin beşinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibareleri “Kurumun” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlıkça",
+      "new": "Kurumca",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibareleri “Kurumun” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibareleri “…” şeklinde",
+      "old": "Müsteşarlığın",
+      "new": "Kurumun",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibareleri “Kurumun” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin ikinci fıkrasında yer alan “Müsteşarlıkça” ibaresi “Kurumca” şeklinde, aynı maddenin üçüncü fıkrasında yer alan “Müsteşarlığın” ibareleri “Kurumun” şeklinde, aynı maddenin dördüncü fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 25 inci maddesinin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "25",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşarlık",
+      "new": "Kurum",
+      "quote": "Aynı Yönetmeliğin 25 inci maddesinin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "25",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlığın",
+      "new": "Kurumun",
+      "quote": "Aynı Yönetmeliğin 25 inci maddesinin birinci fıkrasında yer alan “Müsteşarlık” ibaresi “Kurum” şeklinde, aynı maddenin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin ek 1 inci maddesinin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "ek 1",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşarlığın",
+      "new": "Kurumun",
+      "quote": "Aynı Yönetmeliğin ek 1 inci maddesinin ikinci fıkrasında yer alan “Müsteşarlığın” ibaresi “Kurumun” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasında yer alan “Hazine Müsteşarlığının bağlı olduğu Bakan” ibaresi “Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanı” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "28",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Hazine Müsteşarlığının bağlı olduğu Bakan",
+      "new": "Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanı",
+      "quote": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasında yer alan “Hazine Müsteşarlığının bağlı olduğu Bakan” ibaresi “Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-23"
+   }
+  ]
+ }
+]

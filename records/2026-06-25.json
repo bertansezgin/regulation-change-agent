@@ -1,0 +1,285 @@
+[
+ {
+  "day": "2026-06-25",
+  "file": "20260625-1.htm",
+  "issue": "33291",
+  "regulation": "ELEKTRİK PİYASASI BAĞLANTI VE SİSTEM KULLANIM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260625-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19357&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "28/1/2014 tarihli ve 28896 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Bağlantı ve Sistem Kullanım Yönetmeliğinin 20 nci maddesinin dördüncü fıkrasında yer alan “sabitlenerek,” ibaresi yürürlükten kaldırılmış, aynı maddeye beşinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "repeal_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "sabitlenerek,",
+      "new": "",
+      "quote": "28/1/2014 tarihli ve 28896 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Bağlantı ve Sistem Kullanım Yönetmeliğinin 20 nci maddesinin dördüncü fıkrasında yer alan “sabitlenerek,” ibaresi yürürlükten kaldırılmış, aynı maddeye beşinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "add",
+      "place": "beşinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş",
+      "old": "",
+      "new": "(6) Metodoloji çerçevesinde TEİAŞ tarafından hesaplanan geri ödemeye esas yatırım tutarı, Tüketici Fiyat Endeksi değerleri kullanılmak suretiyle geri ödemenin başlamasını takiben TEİAŞ tarafından güncellenir. Güncelleme, yılda bir defa olmak üzere her ocak ayında, temel endeks değeri olarak son güncellemenin yapıldığı aydan bir önceki aralık ayına ilişkin endeks değeri, güncel endeks değeri olarak ise güncellemenin yapıldığı ocak ayından bir önceki aralık ayına ilişkin endeks değeri kullanılmak suretiyle yapılır. Güncelleme, bakiye geri ödemeye esas yatırım tutarı üzerinden yapılır. İlk güncelleme, geri ödemenin başladığı aydan sonraki ilk ocak ayında yapılır ve bu güncellemede temel endeks değeri olarak bağlantı anlaşmasında yer alan iletim varlıklarının en son geçici kabul onayının yapıldığı aya ilişkin endeks değeri kullanılır.",
+      "quote": "28/1/2014 tarihli ve 28896 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Bağlantı ve Sistem Kullanım Yönetmeliğinin 20 nci maddesinin dördüncü fıkrasında yer alan “sabitlenerek,” ibaresi yürürlükten kaldırılmış, aynı maddeye beşinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 13 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 13",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(2) 20 nci maddenin altıncı fıkrası kapsamında yapılacak güncelleme işlemleri, geçici kabulü 27/1/2026 tarihinde ve bu tarihten sonra onaylanan iletim tesisleri için yapılır.",
+      "quote": "Aynı Yönetmeliğin geçici 13 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-25",
+  "file": "20260625-3.htm",
+  "issue": "33291",
+  "regulation": "TÜRKİYE ENERJİ, NÜKLEER VE MADEN ARAŞTIRMA KURUMU ÖDÜL PROGRAMI VE ETKİNLİK DESTEKLERİNE İLİŞKİN YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260625-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39696&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "2/9/2022 tarihli ve 31941 sayılı Resmî Gazete’de yayımlanan Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu Ödül Programı ve Etkinlik Desteklerine İlişkin Yönetmeliğin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 3- (1) Bu Yönetmelik, 9/7/1982 tarihli ve 2690 sayılı Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu ile İlgili Bazı Düzenlemeler Yapılması Hakkında Kanunun ek 4 üncü maddesinin ikinci fıkrası ile 4 sayılı Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 681 inci maddesinin birinci fıkrasının (b), (ı) ve (m) bentlerine dayanılarak hazırlanmıştır.",
+      "quote": "2/9/2022 tarihli ve 31941 sayılı Resmî Gazete’de yayımlanan Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu Ödül Programı ve Etkinlik Desteklerine İlişkin Yönetmeliğin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) TENMAK Bilim Ödülü verilecek kişi sayısı ve kişi başına ödül miktarı, Cumhurbaşkanı tarafından belirlenen üst limitleri aşmamak kaydıyla Başkanın teklifi üzerine Yürütme Kurulu tarafından belirlenir. Ayrıca plaket ve berat verilir. Ödül alanlar arasında derecelendirme yapılmaz.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) TENMAK Hizmet Ödülü verilecek kişi sayısı ve kişi başına ödül miktarı, Cumhurbaşkanı tarafından belirlenen üst limitleri aşmamak kaydıyla Başkanın teklifi üzerine Yürütme Kurulu tarafından belirlenir. Ayrıca plaket ve berat verilir. Ödül alanlar arasında derecelendirme yapılmaz. Hayatta olmayan bilim insanlarının ödülleri kanuni mirasçılarına verilir.",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasında yer alan “kırk yaşını tamamlamamış” ibaresinden sonra gelmek üzere “olan hayattaki” ibaresi eklenmiş ve üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "kırk yaşını tamamlamamış",
+      "new": "olan hayattaki",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasında yer alan “kırk yaşını tamamlamamış” ibaresinden sonra gelmek üzere “olan hayattaki” ibaresi eklenmiş ve üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "ve üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) TENMAK Genç Araştırmacı Ödülü verilecek kişi sayısı ve kişi başına ödül miktarı, Cumhurbaşkanı tarafından belirlenen üst limitleri aşmamak kaydıyla Başkanın teklifi üzerine Yürütme Kurulu tarafından belirlenir. Ayrıca plaket ve berat verilir. Ödül alanlar arasında derecelendirme yapılmaz.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasında yer alan “kırk yaşını tamamlamamış” ibaresinden sonra gelmek üzere “olan hayattaki” ibaresi eklenmiş ve üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin ikinci fıkrasının ikinci cümlesi ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "ikinci fıkrasının ikinci cümlesi ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Bu ödül, aynı kişiye en fazla bir kez verilebilir.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin ikinci fıkrasının ikinci cümlesi ile üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-25",
+  "file": "20260625-4.htm",
+  "issue": "33291",
+  "regulation": "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ MALZEME-TAŞIT-İŞ MAKİNELERİ DEĞERLENDİRME VE SATIŞ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260625-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40697&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "24/2/2024 tarihli ve 32470 sayılı Resmî Gazete’de yayımlanan Elektrik Üretim Anonim Şirketi Genel Müdürlüğü Malzeme-Taşıt-İş Makineleri Değerlendirme ve Satış Yönetmeliğinin 3 üncü maddesinin birinci fıkrasında yer alan “, 3/7/2003 tarihli ve 4916 sayılı Çeşitli Kanunlarda ve Maliye Bakanlığının Teşkilât ve Görevleri Hakkında Kanun Hükmünde Kararnamede Değişiklik Yapılması Hakkında Kanunun 37 nci maddesi” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": ", 3/7/2003 tarihli ve 4916 sayılı Çeşitli Kanunlarda ve Maliye Bakanlığının Teşkilât ve Görevleri Hakkında Kanun Hükmünde Kararnamede Değişiklik Yapılması Hakkında Kanunun 37 nci maddesi",
+      "new": "",
+      "quote": "24/2/2024 tarihli ve 32470 sayılı Resmî Gazete’de yayımlanan Elektrik Üretim Anonim Şirketi Genel Müdürlüğü Malzeme-Taşıt-İş Makineleri Değerlendirme ve Satış Yönetmeliğinin 3 üncü maddesinin birinci fıkrasında yer alan “, 3/7/2003 tarihli ve 4916 sayılı Çeşitli Kanunlarda ve Maliye Bakanlığının Teşkilât ve Görevleri Hakkında Kanun Hükmünde Kararnamede Değişiklik Yapılması Hakkında Kanunun 37 nci maddesi” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (c) bendine “237 sayılı Kanun gereği” ibaresinden sonra gelmek üzere “traktör, arazöz, hava taşıtları, motorlu ziraat ve iş makineleri hariç olmak üzere” ibaresi eklenmiş, (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (c) bendine “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "237 sayılı Kanun gereği",
+      "new": "traktör, arazöz, hava taşıtları, motorlu ziraat ve iş makineleri hariç olmak üzere",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (c) bendine “237 sayılı Kanun gereği” ibaresinden sonra gelmek üzere “traktör, arazöz, hava taşıtları, motorlu ziraat ve iş makineleri hariç olmak üzere” ibaresi eklenmiş, (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "(ç) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "ç) 237 sayılı Kanun kapsamına girmeyen ekonomik ömrünü doldurmuş veya hurda traktör, arazöz, hava taşıtları, motorlu ziraat ve iş makineleri tespit ve değer takdir komisyonu; merkez ve taşra teşkilatında taşıtın veya iş makinesinin ait olduğu birim tarafından görevlendirilecek iki teknik personel ve bir mali üye olmak üzere üç üyenin katılımlarıyla oluşur.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (c) bendine “237 sayılı Kanun gereği” ibaresinden sonra gelmek üzere “traktör, arazöz, hava taşıtları, motorlu ziraat ve iş makineleri hariç olmak üzere” ibaresi eklenmiş, (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-25"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin EK-7’si ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-06-25",
+  "file": "20260625-5.htm",
+  "issue": "33291",
+  "regulation": "ÇAY İŞLETMELERİ GENEL MÜDÜRLÜĞÜ SATINALMA VE İHALE YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260625-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=14563&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinden bir ay sonra yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "30/12/2010 tarihli ve 27801 sayılı Resmî Gazete’de yayımlanan Çay İşletmeleri Genel Müdürlüğü Satınalma ve İhale Yönetmeliğinin 73 üncü maddesinin birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "73",
+      "action": "replace",
+      "place": "birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "e) Teslim edilen malda; varsa ayıp ve kusur oranını belirlemek, ayıp ve kusur oranı malzeme bedelinin %8'ini geçtiği takdirde malı reddetmek, ayıp ve kusur oranının %8'i geçmemesi durumunda malın kabulüne veya reddine karar vermek, kabulüne karar verildiği takdirde nefaset kesintisi ve ayrıca kesilen nefaset tutarı kadar firma istihkakından tazminat kesintisi yapmak.",
+      "quote": "30/12/2010 tarihli ve 27801 sayılı Resmî Gazete’de yayımlanan Çay İşletmeleri Genel Müdürlüğü Satınalma ve İhale Yönetmeliğinin 73 üncü maddesinin birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-25"
+   }
+  ]
+ }
+]

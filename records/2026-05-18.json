@@ -1,0 +1,493 @@
+[
+ {
+  "day": "2026-05-18",
+  "file": "20260518-1.htm",
+  "issue": "33257",
+  "regulation": "İZMİR BAKIRÇAY ÜNİVERSİTESİ DİL VE KONUŞMA BOZUKLUKLARI EĞİTİM UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260518-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40917&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/8/2024 tarihli ve 32630 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Dil ve Konuşma Bozuklukları Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesinin birinci fıkrasının (c) bendinde yer alan “eğitim-öğretim,” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasının (c) bendinde yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "eğitim-öğretim,",
+      "new": "",
+      "quote": "12/8/2024 tarihli ve 32630 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Dil ve Konuşma Bozuklukları Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesinin birinci fıkrasının (c) bendinde yer alan “eğitim-öğretim,” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (e) bendinde yer alan “kamu kurum ve kuruluşlarına” ibaresi “ilgililere” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (e) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "kamu kurum ve kuruluşlarına",
+      "new": "ilgililere",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (e) bendinde yer alan “kamu kurum ve kuruluşlarına” ibaresi “ilgililere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 8- (1) Müdür, Merkezin faaliyet alanları ile ilgili çalışmaları bulunan Üniversite Sağlık Bilimleri Fakültesi Dil ve Konuşma Terapisi Bölümü öğretim elemanları arasından Rektör tarafından üç yıllık süre için görevlendirilir. Görev süresi dolan Müdür aynı usulle yeniden görevlendirilebilir. Müdürün görevi başında olmadığı zamanlarda müdür yardımcısı Müdüre vekalet eder.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "c) Merkezde yürütülecek araştırma ve proje çalışmalarının koordinasyonunu ve denetimini sağlamak.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Müdüre çalışmalarında yardımcı olmak üzere, Merkezin faaliyet alanları ile ilgili çalışmaları bulunan Üniversitenin Sağlık Bilimleri Fakültesi Dil ve Konuşma Terapisi Bölümü öğretim elemanları arasından bir kişi, Müdürün önerisi üzerine Rektör tarafından üç yıllık süre için müdür yardımcısı olarak görevlendirilir.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Yönetim Kurulu; Müdürün başkanlığında, müdür yardımcısı ile Müdürün önerisi üzerine en az üçü Üniversite Sağlık Bilimleri Fakültesi Dil ve Konuşma Terapisi Bölümünden olmak üzere Merkezin faaliyet alanları ile ilgili çalışmaları bulunan öğretim elemanları arasından Rektör tarafından üç yıl süreyle görevlendirilen beş üye olmak üzere toplam yedi üyeden oluşur. Görev süresi sona eren üyeler aynı usulle yeniden görevlendirilebilir.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-05-18",
+  "file": "20260518-2.htm",
+  "issue": "33257",
+  "regulation": "İZMİR BAKIRÇAY ÜNİVERSİTESİ FİZYOTERAPİ VE REHABİLİTASYON UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260518-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40916&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/8/2024 tarihli ve 32630 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Fizyoterapi ve Rehabilitasyon Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 5- (1) Merkezin amaçları şunlardır:\na) Fizyoterapi ve rehabilitasyon bölümünün çalışma alanlarında uygulama ve araştırma altyapısı sağlamak.\nb) Ulusal ve uluslararası düzeyde bilimsel araştırma, inovasyon ve yayın faaliyetleri yürüterek literatüre katkıda bulunmak.\nc) Toplumun sağlıklı yaşam bilincini artırmak, koruyucu sağlık hizmetlerini yaygınlaştırmak ve toplumsal farkındalık oluşturmak.\nç) Üniversite bünyesindeki birimler ve bölümler ile kamu ve özel sektörle iş birliği yapmak.\nd) Öğrencilerin teorik ve uygulamalı eğitimlerine destek ve katkı sunmak.",
+      "quote": "12/8/2024 tarihli ve 32630 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Fizyoterapi ve Rehabilitasyon Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 6- (1) Merkezin faaliyet alanları şunlardır:\na) Fizyoterapi ve rehabilitasyon bölümü lisans ve lisansüstü öğrencilerine ve öğretim elemanlarına uygulama ve araştırma ortamı sunmak.\nb) Sağlık ve teknoloji entegrasyonuna dayalı interdisipliner ve multidisipliner fizyoterapi metodolojileri geliştirmek.\nc) İlgili mevzuat hükümleri kapsamında fizyoterapi ve rehabilitasyon alanında ulusal ve uluslararası düzeyde sertifikalı kurslar, seminer, konferans ve kongreler düzenlemek.\nç) Ulusal ve uluslararası düzeyde kamu kurum ve kuruluşları ve özel kurum ve kuruluşlarla iş birliği yapmak, projeler üretmek, bilgi ve hizmet paylaşımında bulunmak.\nd) İlgili mevzuat hükümleri kapsamında toplum sağlığına yönelik bilgilendirme toplantıları düzenlemek, elektronik iletişim ağı kurmak ve toplumsal farkındalığın arttırılması için kamuoyuna yönelik basılı ya da görsel yayınlar hazırlamak.\ne) İlgili mevzuat hükümleri kapsamında sağlıklı yaşam ve egzersiz konularında bireysel veya kurumsal danışmanlık hizmeti ile fizyoterapi ve rehabilitasyon hizmeti vermek.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "c) Merkezde yönetilecek araştırma ve proje çalışmalarının koordinasyonunu ve denetimini sağlamak.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrasında yer alan “Üniversite öğretim elemanları arasından bir kişi” ibaresi “Üniversitenin Sağlık Bilimleri Fakültesi, Fizyoterapi ve Rehabilitasyon Bölümü öğretim elemanları arasından bir kişi” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Üniversite öğretim elemanları arasından bir kişi",
+      "new": "Üniversitenin Sağlık Bilimleri Fakültesi, Fizyoterapi ve Rehabilitasyon Bölümü öğretim elemanları arasından bir kişi",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrasında yer alan “Üniversite öğretim elemanları arasından bir kişi” ibaresi “Üniversitenin Sağlık Bilimleri Fakültesi, Fizyoterapi ve Rehabilitasyon Bölümü öğretim elemanları arasından bir kişi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Yönetim Kurulu; Müdürün başkanlığında, müdür yardımcısı ile Müdürün önerisi üzerine en az üçü Üniversite Sağlık Bilimleri Fakültesi, Fizyoterapi ve Rehabilitasyon Bölümünden olmak üzere Merkezin faaliyet alanları ile ilgili çalışmaları bulunan öğretim elemanları arasından Rektör tarafından üç yıl süreyle görevlendirilen beş üye olmak üzere toplam yedi üyeden oluşur. Görev süresi sona eren üyeler aynı usulle yeniden görevlendirilebilir.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-05-18",
+  "file": "20260518-3.htm",
+  "issue": "33257",
+  "regulation": "İZMİR BAKIRÇAY ÜNİVERSİTESİ İŞİTME VE DENGE BOZUKLUKLARI EĞİTİM UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260518-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40874&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "24/7/2024 tarihli ve 32611 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi İşitme ve Denge Bozuklukları Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesinin birinci fıkrasının (c) bendinde yer alan “eğitim-öğretimi,” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasının (c) bendinde yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "eğitim-öğretimi,",
+      "new": "",
+      "quote": "24/7/2024 tarihli ve 32611 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi İşitme ve Denge Bozuklukları Eğitim Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesinin birinci fıkrasının (c) bendinde yer alan “eğitim-öğretimi,” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (e) bendinde yer alan “kamu kurumlarına ve özel sektör kuruluşlarına” ibaresi “ilgililere” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (e) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "kamu kurumlarına ve özel sektör kuruluşlarına",
+      "new": "ilgililere",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (e) bendinde yer alan “kamu kurumlarına ve özel sektör kuruluşlarına” ibaresi “ilgililere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 8- (1) Müdür, Üniversite Sağlık Bilimleri Fakültesi Odyoloji Bölümünde görev yapan öğretim üyeleri arasından Rektör tarafından üç yıllık süre için görevlendirilir. Görev süresi dolan Müdür aynı usulle yeniden görevlendirilebilir. Müdürün görevi başında olmadığı zamanlarda müdür yardımcısı Müdüre vekalet eder.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "c) Araştırma ve proje çalışmalarının koordinasyonunu ve denetimini sağlamak, birim faaliyetlerini düzenlemek, yürütmek, denetlemek ve yıllık faaliyet raporunu hazırlamak.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Müdüre çalışmalarında yardımcı olmak üzere, Üniversite Sağlık Bilimleri Fakültesi Odyoloji Bölümünde görev yapan öğretim elemanları arasından bir kişi Müdürün önerisi üzerine Rektör tarafından üç yıllık süre için müdür yardımcısı olarak görevlendirilir.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Yönetim Kurulu; Müdürün başkanlığında, müdür yardımcısı ile Müdürün önerisi üzerine en az üçü Üniversite Sağlık Bilimleri Fakültesi, Odyoloji Bölümünden olmak üzere Merkezin faaliyet alanları ile ilgili çalışmaları bulunan öğretim elemanları arasından Rektör tarafından üç yıl süreyle görevlendirilen beş üye olmak üzere toplam yedi üyeden oluşur. Görev süresi sona eren üyeler aynı usulle yeniden görevlendirilebilir.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-05-18",
+  "file": "20260518-4.htm",
+  "issue": "33257",
+  "regulation": "İZMİR BAKIRÇAY ÜNİVERSİTESİ KLİNİK PSİKOLOJİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260518-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41020&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "7/10/2024 tarihli ve 32685 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Klinik Psikoloji Uygulama ve Araştırma Merkezi Yönetmeliğinin 6 ncı maddesinin birinci fıkrasının (a) ve (g) bentlerinde yer alan “psikoterapi,” ibareleri yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasının (a) ve (g) bentlerinde yer alan “…” ibareleri yürürlükten kaldırılmıştır",
+      "old": "psikoterapi,",
+      "new": "",
+      "quote": "7/10/2024 tarihli ve 32685 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Klinik Psikoloji Uygulama ve Araştırma Merkezi Yönetmeliğinin 6 ncı maddesinin birinci fıkrasının (a) ve (g) bentlerinde yer alan “psikoterapi,” ibareleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 8- (1) Müdür, Merkezin faaliyet alanları ile ilgili çalışmaları bulunan Üniversite Psikoloji bölümü öğretim üyeleri arasından Rektör tarafından üç yıl için görevlendirilir. Görev süresi sona eren Müdür tekrar görevlendirilebilir. Müdürün görevi başında olmadığı zamanlarda belirlenen müdür yardımcısı Müdüre vekâlet eder.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Müdüre çalışmalarında yardımcı olmak üzere, Üniversite Psikoloji bölümü öğretim üyeleri arasından bir kişi, Müdürün önerisi üzerine Rektör tarafından üç yıllık süre için müdür yardımcısı olarak görevlendirilir. Rektör gerektiğinde aynı usulle müdür yardımcısını değiştirebilir. Müdürün görev süresi sona erdiğinde müdür yardımcısının da görevi sona erer.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 12- (1) Yönetim Kurulu; Müdürün başkanlığında, müdür yardımcısı ve en az ikisi Psikoloji bölümünden olmak üzere Merkezin faaliyet alanları ile ilgili çalışmaları bulunan öğretim elemanları arasından Rektör tarafından üç yıllığına görevlendirilen beş üye olmak üzere toplam yedi üyeden oluşur. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan üyenin yerine kalan süreyi tamamlamak üzere aynı usulle yeni üye görevlendirilir.\n(2) Yönetim Kurulu, Müdürün daveti üzerine yılda en az bir kez üye tam sayısının salt çoğunluğuyla toplanır. Kararlar toplantıya katılanların oy çokluğuyla alınır.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 16- (1) Merkez tarafından yürütülen çalışmalar kapsamında alınan her türlü alet, donanım, demirbaş ve sarf malzemeler Merkezin demirbaşına kaydedilerek kullanımına tahsis edilir.",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-05-18",
+  "file": "20260518-5.htm",
+  "issue": "33257",
+  "regulation": "İZMİR BAKIRÇAY ÜNİVERSİTESİ NÖROBİLİM VE BİLİŞSEL ARAŞTIRMALAR UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260518-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40914&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/8/2024 tarihli ve 32630 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Nörobilim ve Bilişsel Araştırmalar Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 5- (1) Merkezin amaçları şunlardır:\na) Nörobilim, bilişsel bilim ve bu disiplinlerle ilişkili alanlar ve alt alanlarda öncü ve saygın bir araştırma merkezi olmak.\nb) Nörobilim ve bilişsel bilim alanlarında üretilen bilimsel bilginin paylaşımını desteklemek, toplumu bilgilendirmek ve bilimsel farkındalığı artırmak.\nc) Sinirbilimsel ve bilişsel süreçleri disiplinler arası bir çerçevede ele almak ve araştırmak.\nç) Ulusal ve uluslararası düzeyde özgün ve nitelikli bilimsel araştırmalar yoluyla alan yazınına katkı sağlamak.\nd) Toplumun ve bilim dünyasının güncel sorunlarına yönelik bilimsel temelli yaklaşımlar geliştirmek ve çözüm üretmeye katkıda bulunmak.\ne) Merkezin çalışma alanları doğrultusunda, Üniversite bünyesindeki birimler ile ulusal ve uluslararası üniversiteler, araştırma merkezleri ve ilgili kurumlarla bir iletişim ağı kurmak ve iş birliği yapmak.\nf) Merkezin çalışma alanları doğrultusunda, araştırmacıların ve akademisyenlerin bilimsel gelişimine katkı sağlamak.",
+      "quote": "12/8/2024 tarihli ve 32630 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Nörobilim ve Bilişsel Araştırmalar Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 6- (1) Merkezin faaliyet alanları şunlardır:\na) Nörobilim, bilişsel bilim ve bu disiplinlerle ilişkili alanlar ve alt alanlarda proje geliştirmek, araştırmalar yürütmek ve ortak araştırmalara katılmak.\nb) İlgili mevzuat hükümleri kapsamında nörobilim, bilişsel bilim ve ilişkili alt alanlarda, araştırmacı ve uygulayıcıların bilgi ve becerilerini geliştirmeye yönelik olarak ulusal ve uluslararası düzeyde eğitim, kurs ve atölye çalışmaları düzenlemek.\nc) Üniversiteye bağlı birimler ve diğer araştırma merkezleri ile ortak araştırma faaliyetleri yürütmek.\nç) Yurt içi ve yurt dışındaki üniversiteler, araştırma merkezleri, kamu kurumları, sanayi kuruluşları ve bilimsel kuruluşlarla iş birliği yapmak ve ortak projeler geliştirmek.\nd) Üniversitedeki ilgili lisansüstü programlara, Merkezin çalışma alanları doğrultusunda bilimsel ve araştırma altyapısı desteği sağlamak.\ne) Merkezin faaliyet alanlarıyla ilgili konularda toplumun bilgilendirilmesine yönelik çalışmalar yürütmek, bilimsel farkındalık oluşturmak.\nf) İlgili kamu kurum ve kuruluşlarının ihtiyaçları doğrultusunda bilimsel araştırmalar yapmak, proje geliştirmek ve bilimsel danışmanlık kapsamında görüş bildirmek.\ng) İlgili mevzuat hükümleri kapsamında Merkezin çalışma alanlarıyla ilgili olarak kurs, seminer, çalıştay, konferans, kongre ve sempozyum gibi bilimsel etkinlikler düzenlemek.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-05-18",
+  "file": "20260518-6.htm",
+  "issue": "33257",
+  "regulation": "İZMİR BAKIRÇAY ÜNİVERSİTESİ VERİ ANALİTİĞİ VE MEKÂNSAL VERİ MODELLEME UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260518-6.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40899&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "5/8/2024 tarihli ve 32623 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Veri Analitiği ve Mekânsal Veri Modelleme Uygulama ve Araştırma Merkezi Yönetmeliğinin 15 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 15- (1) Merkez tarafından desteklenen araştırmalar kapsamında alınan her türlü alet, ekipman ve demirbaş Merkezin demirbaşına kaydedilerek kullanımına tahsis edilir. Merkez demirbaşına kayıtlı her türlü alet, ekipman ve demirbaşın takibi Merkez tarafından yapılır.",
+      "quote": "5/8/2024 tarihli ve 32623 sayılı Resmî Gazete’de yayımlanan İzmir Bakırçay Üniversitesi Veri Analitiği ve Mekânsal Veri Modelleme Uygulama ve Araştırma Merkezi Yönetmeliğinin 15 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-18"
+   }
+  ]
+ }
+]

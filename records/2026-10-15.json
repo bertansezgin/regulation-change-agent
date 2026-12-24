@@ -1,0 +1,56 @@
+[
+ {
+  "day": "2026-10-15",
+  "file": "20261015-1.htm",
+  "issue": "33401",
+  "regulation": "PERAKENDE TİCARETTE UYGULANACAK İLKE VE KURALLAR HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261015-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=22722&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "6/8/2016 tarihli ve 29793 sayılı Resmî Gazete'de yayımlanan Perakende Ticarette Uygulanacak İlke ve Kurallar Hakkında Yönetmeliğin 12/B maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiş; aynı maddenin üçüncü, dördüncü ve beşinci fıkraları yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "12/b",
+      "action": "replace",
+      "place": "birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Bakanlık, mal veya hizmet satışı sonrası belli bir ücret karşılığı borcun taksitlendirilmesi veya ödemenin ertelendiği dönemler dahil olmak üzere, kıymetli evrak düzenlenerek veya düzenlenmeksizin gerçekleştirilen, konut satışı haricindeki taksitli mal ve hizmet satışlarında taksitlendirme sürelerini belirlemeye veya bu konuda ilave sınırlamalar getirmeye yönelik karar almaya yetkilidir.\n(2) Birinci fıkra kapsamında alınan kararlar, Bakanlığın internet sitesinde ilan edilir ve üst meslek kuruluşlarına gönderilir.",
+      "quote": "6/8/2016 tarihli ve 29793 sayılı Resmî Gazete'de yayımlanan Perakende Ticarette Uygulanacak İlke ve Kurallar Hakkında Yönetmeliğin 12/B maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiş; aynı maddenin üçüncü, dördüncü ve beşinci fıkraları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12/b",
+      "action": "repeal",
+      "place": "üçüncü, dördüncü ve beşinci fıkraları yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "6/8/2016 tarihli ve 29793 sayılı Resmî Gazete'de yayımlanan Perakende Ticarette Uygulanacak İlke ve Kurallar Hakkında Yönetmeliğin 12/B maddesinin birinci ve ikinci fıkraları aşağıdaki şekilde değiştirilmiş; aynı maddenin üçüncü, dördüncü ve beşinci fıkraları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-15"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-15",
+  "file": "20261015-2.htm",
+  "issue": "33401",
+  "regulation": "TÜRKİYE ŞEKER FABRİKALARI A.Ş. GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ PERSONELİ SİCİL AMİRLERİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261015-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16297&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "28/6/2012 tarihli ve 28337 sayılı Resmî Gazete’de yayımlanan Türkiye Şeker Fabrikaları A.Ş. Genel Müdürlüğü Sözleşmeli Personeli Sicil Amirleri Yönetmeliğinin Ek-1’i ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ }
+]

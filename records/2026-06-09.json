@@ -1,0 +1,364 @@
+[
+ {
+  "day": "2026-06-09",
+  "file": "20260609-1.htm",
+  "issue": "33275",
+  "regulation": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI PERSONELİNİN ATAMA VE YER DEĞİŞTİRME YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260609-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16051&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/4/2012 tarihli ve 28262 sayılı Resmî Gazete’de yayımlanan Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Personelinin Atama ve Yer Değiştirme Yönetmeliğinin 2 nci maddesinin birinci fıkrasında yer alan “657 sayılı” ibaresi “14/7/1965 tarihli ve 657 sayılı” şeklinde ve aynı fıkranın (a) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “şehir plancısı,” ibaresinden sonra gelmek üzere “peyzaj mimarı, iç mimar,” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "657 sayılı",
+      "new": "14/7/1965 tarihli ve 657 sayılı",
+      "quote": "12/4/2012 tarihli ve 28262 sayılı Resmî Gazete’de yayımlanan Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Personelinin Atama ve Yer Değiştirme Yönetmeliğinin 2 nci maddesinin birinci fıkrasında yer alan “657 sayılı” ibaresi “14/7/1965 tarihli ve 657 sayılı” şeklinde ve aynı fıkranın (a) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “şehir plancısı,” ibaresinden sonra gelmek üzere “peyzaj mimarı, iç mimar,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "2",
+      "action": "replace",
+      "place": "ve aynı fıkranın (a) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "a) Çevre, şehircilik ve iklim değişikliği il müdürlükleri ile temiz hava merkezi müdürlüklerinde görev yapan bölge temiz hava merkezi müdürü, çevre ve şehircilik il müdür yardımcısı, bölge temiz hava merkezi müdür yardımcısı ve şube müdürü,",
+      "quote": "12/4/2012 tarihli ve 28262 sayılı Resmî Gazete’de yayımlanan Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Personelinin Atama ve Yer Değiştirme Yönetmeliğinin 2 nci maddesinin birinci fıkrasında yer alan “657 sayılı” ibaresi “14/7/1965 tarihli ve 657 sayılı” şeklinde ve aynı fıkranın (a) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “şehir plancısı,” ibaresinden sonra gelmek üzere “peyzaj mimarı, iç mimar,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "2",
+      "action": "add_phrase",
+      "place": "aynı fıkranın (b) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "şehir plancısı,",
+      "new": "peyzaj mimarı, iç mimar,",
+      "quote": "12/4/2012 tarihli ve 28262 sayılı Resmî Gazete’de yayımlanan Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Personelinin Atama ve Yer Değiştirme Yönetmeliğinin 2 nci maddesinin birinci fıkrasında yer alan “657 sayılı” ibaresi “14/7/1965 tarihli ve 657 sayılı” şeklinde ve aynı fıkranın (a) bendi aşağıdaki şekilde değiştirilmiş, aynı fıkranın (b) bendinde yer alan “şehir plancısı,” ibaresinden sonra gelmek üzere “peyzaj mimarı, iç mimar,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 3 üncü maddesinin birinci fıkrasında yer alan “Bu Yönetmelik,” ibaresinden sonra gelmek üzere “14/7/1965 tarihli ve” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "Bu Yönetmelik,",
+      "new": "14/7/1965 tarihli ve",
+      "quote": "Aynı Yönetmeliğin 3 üncü maddesinin birinci fıkrasında yer alan “Bu Yönetmelik,” ibaresinden sonra gelmek üzere “14/7/1965 tarihli ve” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (d) ve (m) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (d) ve (m) bentleri aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "d) Doğrudan merkeze bağlı taşra teşkilatı hizmet birimleri: Temiz Hava Merkezi Müdürlüklerini,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (d) ve (m) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "m) Yönetici personel: Bölge temiz hava merkezi müdürü, çevre ve şehircilik il müdür yardımcısı, bölge temiz hava merkezi müdür yardımcısı ve şube müdürünü,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (d) ve (m) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin başlığı “Yer değiştirme suretiyle atama, atama dönemi ve başvuru” şeklinde ve aynı maddenin altıncı fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde",
+      "old": "",
+      "new": "Yer değiştirme suretiyle atama, atama dönemi ve başvuru",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin başlığı “Yer değiştirme suretiyle atama, atama dönemi ve başvuru” şeklinde ve aynı maddenin altıncı fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "altıncı fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(6) 2 nci maddenin birinci fıkrasının (a) bendi ile bu maddenin beşinci fıkrasının (ç) ve (d) bentleri ile 10, 12, 13 üncü maddeleri kapsamında yapılan atamalar hariç diğer atamaların Haziran, Temmuz ve Ağustos aylarında yapılması esastır.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin başlığı “Yer değiştirme suretiyle atama, atama dönemi ve başvuru” şeklinde ve aynı maddenin altıncı fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "9",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(7) Bu Yönetmelik kapsamında ataması yapılan personelin ilişik kesme işlemi, atamanın ilgili birime ulaşmasından itibaren en geç bir hafta içinde personele tebliğ edilerek personelin görevden ayrılışı sağlanır. İlgili birimin talebi doğrultusunda bu süre bir aya kadar uzatılabilir.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin başlığı “Yer değiştirme suretiyle atama, atama dönemi ve başvuru” şeklinde ve aynı maddenin altıncı fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17/A maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17/a",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 17/A- (1) Bölge temiz hava merkezi müdürü, çevre ve şehircilik il müdür yardımcısı ile bölge temiz hava merkezi müdür yardımcısı unvanlı kadrolara atanabilmek için, üniversitelerin mühendislik, mimarlık, peyzaj mimarlığı, iç mimarlık, şehir ve bölge planlama bölümleri ile fen fakültelerinin kimya ve biyoloji bölümlerinden ya da öğrenim süresi en az dört yıl olup bu bölümlere denkliği Yükseköğretim Kurulunca kabul edilen diğer fakülte veya yüksekokulların ilgili bölümlerinden mezun olma şartı aranır.",
+      "quote": "Aynı Yönetmeliğin 17/A maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "19",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Memurun kadrosunun bulunduğu yerin bölge hizmetinden sayılacak süreler aşağıda gösterilmiştir:\na) 657 sayılı Kanunun 102 nci, 103 üncü ve 104 üncü maddelerinde öngörülen izinlerin tamamı ile 105 inci maddesi gereğince verilen izinlerin toplamının altı ayı geçmeyen kısmı.\nb) Görevden uzaklaştırılan ve görevleri ile ilgili olsun veya olmasın herhangi bir suçtan tutuklanan veya gözaltına alınan memurların 657 sayılı Kanunun 143 üncü maddesinde sayılan durumların gerçekleşmesi halinde bu sürelerin tamamı.\nc) Yılda toplam 90 günü geçmeyen geçici görev süreleri.\nç) Hizmet içi eğitimde başarılı geçen sürelerin tamamı.",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "19",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(3) Yılda toplam 90 günü aşan geçici görev süreleri, aynı unvanda aday memur olarak geçen süreler ile başka yerdeki bir görevin 657 sayılı Kanunun 86 ncı maddesi uyarınca memura vekaleten gördürülmesi halinde bu sürelerin tamamı geçirildiği yerin bölge hizmetinden sayılır.",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 20- (1) Bölge hizmetinden sayılmayacak süreler aşağıda gösterilmiştir:\na) 657 sayılı Kanun veya diğer kanunlar uyarınca aylıksız izin almak suretiyle geçirilen süreler.\nb) Yetiştirilmek amacıyla yurt dışına gönderilen memurların yurt dışında geçirdiği süreler.\nc) 657 sayılı Kanunun 105 inci maddesi gereğince verilen izinlerin altı ayı aşan kısmı.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasının (c) bendinde yer alan “Kamu Personeli Yabancı Dil Bilgisi Seviye Tespit Sınavında” ibaresi “Yabancı Dil Bilgisi Seviye Tespit Sınavında” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (c) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Kamu Personeli Yabancı Dil Bilgisi Seviye Tespit Sınavında",
+      "new": "Yabancı Dil Bilgisi Seviye Tespit Sınavında",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasının (c) bendinde yer alan “Kamu Personeli Yabancı Dil Bilgisi Seviye Tespit Sınavında” ibaresi “Yabancı Dil Bilgisi Seviye Tespit Sınavında” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasında yer alan “Devlet Memurlarının Yer Değiştirme Suretiyle Atanmalarına İlişkin Yönetmelik” ibaresi “657 sayılı Kanunun ilgili hükümleri ile Devlet Memurlarının Yer Değiştirme Suretiyle Atanmalarına İlişkin Yönetmelik” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Devlet Memurlarının Yer Değiştirme Suretiyle Atanmalarına İlişkin Yönetmelik",
+      "new": "657 sayılı Kanunun ilgili hükümleri ile Devlet Memurlarının Yer Değiştirme Suretiyle Atanmalarına İlişkin Yönetmelik",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasında yer alan “Devlet Memurlarının Yer Değiştirme Suretiyle Atanmalarına İlişkin Yönetmelik” ibaresi “657 sayılı Kanunun ilgili hükümleri ile Devlet Memurlarının Yer Değiştirme Suretiyle Atanmalarına İlişkin Yönetmelik” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-09",
+  "file": "20260609-2.htm",
+  "issue": "33275",
+  "regulation": "JANDARMA VE SAHİL GÜVENLİK AKADEMİSİ EĞİTİM MERKEZİ KOMUTANLIĞI EĞİTİM-ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260609-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34475&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "30/4/2020 tarihli ve 31114 sayılı Resmî Gazete’de yayımlanan Jandarma ve Sahil Güvenlik Akademisi Eğitim Merkezi Komutanlığı Eğitim-Öğretim Yönetmeliğinin 25 inci, 26 ncı ve 27 nci maddeleri yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "25",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "30/4/2020 tarihli ve 31114 sayılı Resmî Gazete’de yayımlanan Jandarma ve Sahil Güvenlik Akademisi Eğitim Merkezi Komutanlığı Eğitim-Öğretim Yönetmeliğinin 25 inci, 26 ncı ve 27 nci maddeleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "26",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "30/4/2020 tarihli ve 31114 sayılı Resmî Gazete’de yayımlanan Jandarma ve Sahil Güvenlik Akademisi Eğitim Merkezi Komutanlığı Eğitim-Öğretim Yönetmeliğinin 25 inci, 26 ncı ve 27 nci maddeleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "27",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "30/4/2020 tarihli ve 31114 sayılı Resmî Gazete’de yayımlanan Jandarma ve Sahil Güvenlik Akademisi Eğitim Merkezi Komutanlığı Eğitim-Öğretim Yönetmeliğinin 25 inci, 26 ncı ve 27 nci maddeleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-09",
+  "file": "20260609-3.htm",
+  "issue": "33275",
+  "regulation": "JANDARMA VE SAHİL GÜVENLİK AKADEMİSİ LİSANS VE ÖN LİSANS EĞİTİM-ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260609-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23993&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "18/10/2017 tarihli ve 30214 sayılı Resmî Gazete’de yayımlanan Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliğinin 28 inci maddesinin ikinci ve üçüncü fıkraları yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "28",
+      "action": "repeal",
+      "place": "ikinci ve üçüncü fıkraları yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "18/10/2017 tarihli ve 30214 sayılı Resmî Gazete’de yayımlanan Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliğinin 28 inci maddesinin ikinci ve üçüncü fıkraları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   }
+  ]
+ },
+ {
+  "day": "2026-06-09",
+  "file": "20260609-5.htm",
+  "issue": "33275",
+  "regulation": "TÜRK MÜHENDİS VE MİMAR ODALARI BİRLİĞİ FİZİK MÜHENDİSLERİ ODASI ANA YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260609-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7492&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "14/2/2005 tarihli ve 25727 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Fizik Mühendisleri Odası Ana Yönetmeliğinin 11 inci maddesinde yer alan “, ancak Genel Kurulda belirlenen Öğrenci Üye Kayıt ve Kimlik ücreti alınır” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "repeal_phrase",
+      "place": "yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": ", ancak Genel Kurulda belirlenen Öğrenci Üye Kayıt ve Kimlik ücreti alınır",
+      "new": "",
+      "quote": "14/2/2005 tarihli ve 25727 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Fizik Mühendisleri Odası Ana Yönetmeliğinin 11 inci maddesinde yer alan “, ancak Genel Kurulda belirlenen Öğrenci Üye Kayıt ve Kimlik ücreti alınır” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin son cümlesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "repeal",
+      "place": "son cümlesi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin son cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 74 üncü maddesinin son cümlesinde yer alan “Şube Yönetim Kurulunca günlük bir gazetenin Türkiye baskısında ilan eder” ibaresi “odanın web sayfasında ve sosyal medya hesaplarında yayınlar” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "74",
+      "action": "replace_phrase",
+      "place": "son cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Şube Yönetim Kurulunca günlük bir gazetenin Türkiye baskısında ilan eder",
+      "new": "odanın web sayfasında ve sosyal medya hesaplarında yayınlar",
+      "quote": "Aynı Yönetmeliğin 74 üncü maddesinin son cümlesinde yer alan “Şube Yönetim Kurulunca günlük bir gazetenin Türkiye baskısında ilan eder” ibaresi “odanın web sayfasında ve sosyal medya hesaplarında yayınlar” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-09"
+   }
+  ]
+ }
+]

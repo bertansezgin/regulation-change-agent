@@ -1,0 +1,40 @@
+[
+ {
+  "day": "2026-11-11",
+  "file": "20261111-2.htm",
+  "issue": "33427",
+  "regulation": "",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-2.htm",
+  "official": null,
+  "start_quote": "",
+  "items": []
+ },
+ {
+  "day": "2026-11-11",
+  "file": "20261111-3.htm",
+  "issue": "33427",
+  "regulation": "İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2025/4)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-3.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "20/2/2025 tarihli ve 32819 sayılı Resmî Gazete’de yayımlanan İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2025/4)’in 4 üncü maddesinin ikinci fıkrasında yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "ikinci fıkrasında yer alan tablo aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "GTİP\nEşya\nTanımı\nMenşe Ülke\nFirma Unvanı\nDampinge\nKarşı Önlem (CIF\nBedelin Yüzdesi, ABD\nDoları/kg/brüt)\n9021.29.00.00.00\nDiğerleri\n(Protez\ndişlerin\nbağlantı\nparçaları)\nKore\nCumhuriyeti\nACH Medical Co. Ltd.\n%15\nBiotem Co. Ltd.\n%15\nCowellmedi Co. Ltd.\n%15\nDentis Co. Ltd.\n%15\nDentium Co. Ltd.\n%15\nDio Corporation\n140 ABD Doları/kg/brüt\nEvidence Implant Inc.\n320 ABD Doları/kg/brüt\nKJ Meditech Co. Ltd.\n%15\nMegagen Implant Co. Ltd.\n320 ABD Doları/kg/brüt\nNeobiotech Co. Ltd.\n%15\nOsstem Implant Co. Ltd.\n%15\nDiğerleri\n%25",
+      "quote": "20/2/2025 tarihli ve 32819 sayılı Resmî Gazete’de yayımlanan İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2025/4)’in 4 üncü maddesinin ikinci fıkrasında yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-11-11"
+   }
+  ]
+ }
+]

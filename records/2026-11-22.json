@@ -1,0 +1,30 @@
+[
+ {
+  "day": "2026-11-22",
+  "file": "20261122-1.htm",
+  "issue": "33438",
+  "regulation": "AĞRI İBRAHİM ÇEÇEN ÜNİVERSİTESİ TEKNOLOJİ TRANSFER OFİSİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261122-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34048&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "20/12/2019 tarihli ve 30984 sayılı Resmî Gazete’de yayımlanan Ağrı İbrahim Çeçen Üniversitesi Teknoloji Transfer Ofisi Uygulama ve Araştırma Merkezi Yönetmeliğinin 8 inci maddesinin ikinci fıkrasında yer alan “en çok iki kişi müdür yardımcısı olarak görevlendirilir” ibaresi “en çok dört kişi müdür yardımcısı olarak görevlendirilir” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "en çok iki kişi müdür yardımcısı olarak görevlendirilir",
+      "new": "en çok dört kişi müdür yardımcısı olarak görevlendirilir",
+      "quote": "20/12/2019 tarihli ve 30984 sayılı Resmî Gazete’de yayımlanan Ağrı İbrahim Çeçen Üniversitesi Teknoloji Transfer Ofisi Uygulama ve Araştırma Merkezi Yönetmeliğinin 8 inci maddesinin ikinci fıkrasında yer alan “en çok iki kişi müdür yardımcısı olarak görevlendirilir” ibaresi “en çok dört kişi müdür yardımcısı olarak görevlendirilir” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-22"
+   }
+  ]
+ }
+]

@@ -1,0 +1,654 @@
+[
+ {
+  "day": "2026-10-05",
+  "file": "20261005-2.htm",
+  "issue": "33391",
+  "regulation": "BEYKOZ ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=43932&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "19/1/2026 tarihli ve 33142 sayılı Resmî Gazete’de yayımlanan Beykoz Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 10 uncu maddesinin birinci fıkrasında yer alan “CD ya da” ibaresi yürürlükten kaldırılmış ve aynı maddenin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "CD ya da",
+      "new": "",
+      "quote": "19/1/2026 tarihli ve 33142 sayılı Resmî Gazete’de yayımlanan Beykoz Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 10 uncu maddesinin birinci fıkrasında yer alan “CD ya da” ibaresi yürürlükten kaldırılmış ve aynı maddenin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Tezli yüksek lisans programı öğrencilerinin mezun olabilmeleri için, tez çalışmasından üretilmiş bir bilimsel çalışmanın ulusal veya uluslararası bir bilimsel toplantıya bildiri olarak ya da bilimsel bir dergiye makale olarak gönderilmiş olması ve bu durumun belgelendirilmesi şartı Senato kararıyla talep edilebilir.",
+      "quote": "19/1/2026 tarihli ve 33142 sayılı Resmî Gazete’de yayımlanan Beykoz Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 10 uncu maddesinin birinci fıkrasında yer alan “CD ya da” ibaresi yürürlükten kaldırılmış ve aynı maddenin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrasında yer alan “CD ya da” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "repeal_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "CD ya da",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrasında yer alan “CD ya da” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin dokuzuncu fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "repeal",
+      "place": "dokuzuncu fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin dokuzuncu fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 27 nci maddesinin dördüncü fıkrasında yer alan “CD ya da” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "27",
+      "action": "repeal_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "CD ya da",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 27 nci maddesinin dördüncü fıkrasında yer alan “CD ya da” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasında yer alan “CD ya da” ibaresi ve aynı maddenin üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "29",
+      "action": "repeal_phrase",
+      "place": "üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır",
+      "old": "CD ya da",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasında yer alan “CD ya da” ibaresi ve aynı maddenin üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 30 uncu maddesinin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "repeal",
+      "place": "üçüncü fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 39 uncu maddesinin birinci fıkrasında yer alan “CD ya da” ibaresi ve aynı maddenin üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "39",
+      "action": "repeal_phrase",
+      "place": "üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır",
+      "old": "CD ya da",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 39 uncu maddesinin birinci fıkrasında yer alan “CD ya da” ibaresi ve aynı maddenin üçüncü fıkrasının son cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 53 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "53",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 53- (1) Öğrenciler derslere, sınavlara, uygulamalara, laboratuvar ve bunların gerektirdiği diğer akademik faaliyetlere katılmak zorundadır.\n(2) Lisansüstü programlarda öğrencilerin derse devam oranı, dersin teorik saatlerinde %70, uygulamalı saatlerinde ise %80’dir. Bir derste bu oranlardan herhangi birisini sağlayamayan öğrenci o dersten devamsızlık nedeni ile başarısız sayılır.\n(3) Öğrencinin hastanede yatarak tedavi gördüğünü, cerrahi müdahale nedeniyle derslere katılamadığını veya yedi gün süreyle tedavi ya da istirahat gerektiren ciddi bir sağlık sorununun bulunduğunu sağlık kurulu raporuyla belgelendirmesi hâlinde, raporlu olduğu süreler Enstitü tarafından yapılacak idari kontrol sonucunda mazeretli devamsızlık olarak değerlendirilir. Bu kapsamda olmayan tek hekim raporlarında belirtilen süreler mazeretli devamsızlık olarak değerlendirilmez.\n(4) Üçüncü fıkra kapsamındaki mazeretli süreler ile öğrencinin diğer devamsızlıklarının toplamı; teorik derslerde toplam ders saatinin %36’sını, uygulamalı derslerde ise %27’sini geçemez.\n(5) Üniversiteyi veya Türkiye’yi temsilen yurt içinde veya yurt dışında bilimsel, kültürel, sanatsal ya da sportif etkinliklere katılması Rektörlük tarafından uygun görülen öğrenciler, görevlendirildikleri sürelerde izinli sayılır ve bu süreler devamsızlık hesabına katılmaz. Görevlendirmenin ilgili akademik veya idari birim tarafından Enstitüye ve dersin öğretim elemanına resmî olarak bildirilmesi zorunludur.\n(6) Beşinci fıkra kapsamında izinli sayılan öğrenciler, katılamadıkları uygulama, proje, laboratuvar, atölye ve benzeri akademik faaliyetlere ilişkin yükümlülüklerini dersin öğretim elemanının belirleyeceği şekilde tamamlamak zorundadır. Görevlendirme süresinin dersin öğrenme çıktılarının kazanılmasını engelleyecek düzeyde olması hâlinde öğrencinin durumu Enstitü Yönetim Kurulu tarafından değerlendirilir.\n(7) Uzaktan öğretim programları ve örgün öğretim kapsamında uzaktan öğretim yoluyla verilen dersler için ilgili mevzuat hükümleri uygulanır.\n(8) Devam koşulunu sağlamayan öğrenciler, ilgili dersin yarıyıl sonu ve bütünleme sınavlarına giremez ve bu öğrencilere DZ notu verilir.\n(9) Devam koşulunu sağladığı hâlde bir dersten başarısız olan öğrenciler, dersi tekrar aldıklarında devam yükümlülüğünden muaf tutulur; ancak yarıyıl içi ve yarıyıl sonu ölçme ve değerlendirme yükümlülüklerini yerine getirmek zorundadır.\n(10) Eğitim-öğretim programında yapılan değişiklik sonucunda, öğrencinin daha önce devam yükümlülüğünü sağlayarak başarısız olduğu bir dersin yerine eş değer bir ders belirlenmesi hâlinde, öğrencinin eş değer derse devam yükümlülüğü bulunmaz.\n(11) Zorunlu hazırlık programlarında başarısız olan öğrenciler, hazırlık programını tekrar ettiklerinde derslere yeniden devam etmek zorundadır.\n(12) Yaz öğretiminde derslere devam zorunludur. Dersin daha önce alınmış ve devam koşulunun sağlanmış olması bu yükümlülüğü ortadan kaldırmaz.",
+      "quote": "Aynı Yönetmeliğin 53 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 54 üncü maddesinin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "54",
+      "action": "replace",
+      "place": "ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Bir yarıyılda en az bir ara sınav, bir dönem içi değerlendirme ve bir dönem sonu sınavı yapılır. Dersin durumuna göre bu sınavlardan biri ödev, proje, laboratuvar raporu, sergi, gösteri veya benzeri bir uygulama çalışması biçiminde gerçekleştirilebilir. Ayrıca, dönem sonu sınavına giremeyen veya başarısız olan öğrenciler için bütünleme sınavı; tezsiz programlarda programı tamamlamak, tezli programlarda ise en geç dördüncü yarıyıl sonunda tüm derslerini tamamlamak amacıyla yalnızca bir dersten başarısız olan öğrenciler için tek ders sınavı yapılır. Öğrencinin tek ders sınavına girebilmesi için ilgili dersi daha önce almış ve devam koşulunu sağlamış olması gerekir. Devamsızlık nedeniyle DZ notuyla başarısız olan öğrenciler tek ders sınavı hakkından yararlanamaz. Tez, dönem projesi, süpervizyon ve seminer dersleri için tek ders sınavı yapılmaz.\n(3) Örgün programlarda öğrencilerin bir ders ile ilgili başarı notu; ara sınav notunun %25’i, dönem içi diğer faaliyetlerden alınan notların %15’i ve yarıyıl sonu sınavı notunun %60’ı esas alınarak hesaplanır.",
+      "quote": "Aynı Yönetmeliğin 54 üncü maddesinin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 62 nci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "62",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(6) Doğum yapan lisansüstü kadın öğrencilere, talep etmeleri hâlinde doğum tarihinden itibaren iki yarıyıl ek süre verilebilir. Verilen ek süreler azami öğrenim süresinin hesabında dikkate alınmaz.",
+      "quote": "Aynı Yönetmeliğin 62 nci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 63 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "63",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 63- (1) Aşağıda belirtilen hallerde Enstitü Yönetim Kurulu kararı ile lisansüstü programlara kayıtlı öğrencilerin kaydı silinir:\na) 2547 sayılı Kanun, 20/4/2016 tarihli ve 29690 sayılı Resmî Gazete’de yayımlanan Lisansüstü Eğitim ve Öğretim Yönetmeliği, bu Yönetmelik ve ilgili diğer mevzuat hükümleri uyarınca yerine getirilmesi gereken yükümlülüklerin süresi içinde yerine getirilmemesi.\nb) Öğrencinin başka bir yükseköğretim kurumundaki diploma programına yatay geçiş yapması.\nc) Öğrencinin, tezsiz yüksek lisans programları hariç olmak üzere, aynı anda birden fazla lisansüstü programa kayıtlı olduğunun tespit edilmesi.\nç) Kesin kayıt için gerekli şartların taşınmadığının veya kesin kayıt sırasında sunulan bilgi ve belgelerin gerçeğe aykırı, geçersiz ya da mevzuata aykırı olduğunun tespit edilmesi.\nd) Öğrencinin 2547 sayılı Kanunun 54 üncü maddesi uyarınca yükseköğretim kurumundan çıkarma cezası alması.\ne) 2547 sayılı Kanun, Lisansüstü Eğitim ve Öğretim Yönetmeliği veya diğer ilgili mevzuat hükümleri uyarınca öğrencinin Üniversite ile ilişiğinin kesilmesini gerektiren diğer hâllerin gerçekleşmesi.\n(2) Aşağıdaki hâllerde, öğrencinin lisansüstü eğitim yükümlülüklerini süresi içinde yerine getirmemesi nedeniyle Üniversite ile ilişiği kesilir:\na) Bilimsel hazırlık programına tabi öğrencinin, bilimsel hazırlık programını iki yarıyıl içinde başarıyla tamamlayamaması.\nb) Tezli yüksek lisans öğrencisinin, Lisansüstü Eğitim ve Öğretim Yönetmeliğinde ve bu Yönetmelikte öngörülen azami öğrenim süresi içinde gerekli dersleri, semineri ve diğer yükümlülükleri başarıyla tamamlayamaması.\nc) Tezli yüksek lisans öğrencisinin, azami öğrenim süresi içinde tezini tamamlayamaması, tez sınavına girmemesi veya tezinin başarısız bulunması.\nç) Tezsiz yüksek lisans öğrencisinin, Lisansüstü Eğitim ve Öğretim Yönetmeliğinde öngörülen azami süre içinde programı başarıyla tamamlayamaması.\nd) Doktora öğrencisinin, öngörülen süreler içinde gerekli dersleri ve kredileri başarıyla tamamlayamaması veya gerekli akademik başarı koşullarını sağlayamaması.\ne) Doktora öğrencisinin, azami öğrenim süresi içinde yeterlik, tez önerisi ve tez çalışmasına ilişkin yükümlülüklerini yerine getirememesi veya tezini başarıyla tamamlayamaması.\nf) Sanatta yeterlik öğrencisinin, Lisansüstü Eğitim ve Öğretim Yönetmeliğinde ve bu Yönetmelikte öngörülen süreler içinde ders, kredi, yeterlik, tez veya sanatta yeterlik çalışmasına ilişkin yükümlülüklerini başarıyla tamamlayamaması.\ng) İlgili lisansüstü program için mevzuatta belirlenen azami sürelerin sonunda öğrencinin mezuniyet için öngörülen koşulları sağlayamaması.\n(3) Öğrencinin Üniversite ile ilişiğinin kesilmesini gerektiren hâllerin tespit edilmesi hâlinde, ilgili Enstitü Yönetim Kurulu tarafından gerekli işlemler yürütülür ve alınan karar ilgili birimlere bildirilir.\n(4) Öğrenci, kendi isteğiyle Üniversiteden ilişiğini kesmek istemesi hâlinde, Eğitim-Öğretim Bilgi Sistemi (EÖBS) üzerinden ilişik kesme başvurusunda bulunur. İlgili birim tarafından başvurunun onaylanmasıyla öğrencinin ilişik kesme işlemi tamamlanır. Öğrenciye veya noter onaylı vekiline, Üniversiteye teslim etmiş olduğu belgeler, varsa teslim-tesellüm işlemleri yapılarak iade edilir.\n(5) Öğrencinin kendi isteğiyle ilişik kesme başvurusunun işleme alınabilmesi için, ilgili akademik yarıyıl veya yıla ve önceki dönemlere ilişkin öğrenim ücreti yükümlülüklerinin yerine getirilmiş olması gerekir. Öğrenim ücretinin ödenmiş olması hâlinde ise ilişik kesme nedeniyle yapılacak ücret iadesi, Üniversite tarafından çıkarılan ilgili usul ve esaslar doğrultusunda gerçekleştirilir.\n(6) Üniversite ile ilişiği kesilen öğrencilerin öğrencilik statüsünden ve buna bağlı tüm haklardan yararlanma durumu sona erer.\n(7) Bu maddede belirtilen hâller dışında, 2547 sayılı Kanun, Lisansüstü Eğitim ve Öğretim Yönetmeliği ve diğer ilgili mevzuat hükümlerinde öğrencinin Üniversite ile ilişiğinin kesilmesini öngören hâller saklıdır.",
+      "quote": "Aynı Yönetmeliğin 63 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 66 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "66",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 66- (1) Bu Yönetmelikte hüküm bulunmayan hâllerde; 2547 sayılı Kanun, Lisansüstü Eğitim ve Öğretim Yönetmeliği, ilgili diğer mevzuat hükümleri ve YÖK kararları uygulanır.",
+      "quote": "Aynı Yönetmeliğin 66 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-05",
+  "file": "20261005-3.htm",
+  "issue": "33391",
+  "regulation": "BEYKOZ ÜNİVERSİTESİ ÖN LİSANS VE LİSANS EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42614&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "21/9/2025 tarihli ve 33024 sayılı Resmî Gazete’de yayımlanan Beykoz Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (ğ) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (ğ) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "ğ) İşletmede mesleki eğitim: Yükseköğretim Kurulu tarafından belirlenen programlarda, öğrencilerin bilgi, beceri ve yetkinliklerini gerçek iş ortamında geliştirmeleri amacıyla en az bir eğitim-öğretim yarıyılı süreyle işletmelerde yürütülen ve ilgili mevzuatta belirlenen usul ve esaslara tabi uygulamalı eğitimi,",
+      "quote": "21/9/2025 tarihli ve 33024 sayılı Resmî Gazete’de yayımlanan Beykoz Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (ğ) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "ü) İş yerinde uygulama eğitimi: Öğrencilerin mesleki bilgi, beceri ve yetkinliklerini gerçek iş ortamında geliştirmeleri amacıyla bir eğitim-öğretim yarıyılı süreyle işletmelerde yürütülen uygulamalı eğitimi,",
+      "quote": "21/9/2025 tarihli ve 33024 sayılı Resmî Gazete’de yayımlanan Beykoz Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (ğ) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 20- (1) Öğrencinin bir yarıyıldaki normal ders yükü 30 AKTS’dir. Öğrencinin bir yarıyılda alabileceği toplam ders yükü 42 AKTS’yi geçemez.\n(2) Öğrenciler, ön koşul hükümleri saklı kalmak üzere, ders kayıtlarında öncelikle alt yarıyıllardan almadıkları veya başarısız oldukları zorunlu dersleri alırlar. Ders programında çakışma bulunması hâlinde alt yarıyıla ait zorunlu derse öncelik verilir.\n(3) Birinci yarıyıl öğrencileri, muaf oldukları derslerin yerine bir üst yarıyıldan ders alabilirler. Ancak bu öğrencilerin toplam ders yükü 30 AKTS’yi geçemez.\n(4) Genel not ortalaması oluşmuş öğrencilerin, danışman onayıyla bir yarıyılda alabilecekleri toplam ders yükü aşağıdaki şekilde belirlenir:\na) GNO’su 2,00’nin altında olan öğrenciler en fazla 30 AKTS.\nb) GNO’su 2,00-2,99 arasında olan öğrenciler en fazla 36 AKTS.\nc) GNO’su 3,00 ve üzerinde olan öğrenciler en fazla 42 AKTS.\n(5) İlgili yarıyılda alacağı dersleri başarıyla tamamlaması hâlinde kayıtlı olduğu programın mezuniyet koşullarını yerine getirebilecek öğrenciler, genel not ortalamalarına bakılmaksızın, mezuniyet durumlarının ve alacakları derslerin mezuniyet için gerekli olduğunun danışmanları tarafından onaylanması üzerine 42 AKTS’ye kadar ders alabilirler.\n(6) Çift anadal veya yandal programına kayıtlı öğrencilerin anadal ve çift anadal veya yandal programları kapsamında bir yarıyılda alabilecekleri toplam ders yükü 42 AKTS’yi geçemez.",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 26 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "26",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 26- (1) Öğrencilerin kayıtlı oldukları derslerin teorik ve uygulamalı kısımlarına devam etmeleri zorunludur. Teorik derslerde ve uygulama içermeyen derslerde devam zorunluluğu %70, uygulamalı dersler (proje, atölye, proje odaklı dersler, laboratuvar, mutfak ve benzeri) ile zorunlu İngilizce hazırlık programı derslerinde ise %80’dir.\n(2) Öğrencinin hastanede yatarak tedavi gördüğünü, cerrahi müdahale nedeniyle derslere katılamadığını veya en az yedi gün süreyle tedavi ya da istirahat gerektiren ciddi bir sağlık sorununun bulunduğunu sağlık kurulu raporuyla belgelendirmesi hâlinde, raporlu olduğu süreler ilgili akademik birim tarafından yapılacak idari kontrol sonucunda mazeretli devamsızlık olarak değerlendirilir. Bu kapsamda olmayan tek hekim raporlarında belirtilen süreler mazeretli devamsızlık olarak değerlendirilmez.\n(3) İkinci fıkra kapsamındaki mazeretli süreler ile öğrencinin diğer devamsızlıklarının toplamı; teorik dersler ve uygulama içermeyen derslerde toplam ders saatinin %36’sını, uygulamalı derslerde ise %27’sini geçemez.\n(4) Üniversiteyi veya Türkiye’yi temsilen yurt içinde veya yurt dışında bilimsel, kültürel, sanatsal ya da sportif etkinliklere katılması Rektörlük tarafından uygun görülen öğrenciler, görevlendirildikleri sürelerde izinli sayılır ve bu süreler devamsızlık hesabına katılmaz. Görevlendirmenin ilgili akademik veya idari birim tarafından ilgili akademik birime ve dersin öğretim elemanına resmî olarak bildirilmesi zorunludur.\n(5) Dördüncü fıkra kapsamında izinli sayılan öğrenciler, katılamadıkları uygulama, proje, laboratuvar, atölye ve benzeri akademik faaliyetlere ilişkin yükümlülüklerini dersin öğretim elemanının belirleyeceği şekilde tamamlamak zorundadır. Görevlendirme süresinin dersin öğrenme çıktılarının kazanılmasını engelleyecek düzeyde olması hâlinde öğrencinin durumu ilgili yönetim kurulu tarafından değerlendirilir.\n(6) Devam koşulunu sağlamayan öğrenciler, ilgili dersin yarıyıl sonu ve bütünleme sınavlarına giremez ve bu öğrencilere DZ notu verilir.\n(7) Devam koşulunu sağladığı hâlde bir dersten başarısız olan öğrenciler, dersi tekrar aldıklarında devam yükümlülüğünden muaf tutulur; ancak yarıyıl içi ve yarıyıl sonu ölçme ve değerlendirme yükümlülüklerini yerine getirmek zorundadır.\n(8) Eğitim-öğretim programında yapılan değişiklik sonucunda, öğrencinin daha önce devam koşulunu sağlayarak başarısız olduğu bir dersin yerine eş değer bir ders belirlenmesi hâlinde, öğrencinin eş değer derse devam yükümlülüğü bulunmaz.\n(9) Zorunlu hazırlık programlarında başarısız olan öğrenciler, hazırlık programını tekrar ettiklerinde derslere yeniden devam etmek zorundadır.\n(10) Yaz öğretiminde derslere devam zorunludur. Dersin daha önce alınmış ve devam koşulunun sağlanmış olması bu yükümlülüğü ortadan kaldırmaz.",
+      "quote": "Aynı Yönetmeliğin 26 ncı maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 27 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "27",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 27- (1) Üniversitede uygulamalı eğitim; ilgili programın niteliğine ve öğretim planına göre iş yerinde uygulama eğitimi, işletmede mesleki eğitim, staj veya uygulamalı ders biçiminde yürütülür.\n(2) İş yerinde uygulama eğitimi, öğrencilerin mesleki bilgi, beceri ve yetkinliklerini gerçek iş ortamında geliştirmeleri amacıyla bir eğitim-öğretim yarıyılı süreyle işletmelerde yürütülür.\n(3) Yükseköğretim Kurulu tarafından belirlenen programlarda işletmede mesleki eğitim, ilgili mevzuat ile Senato tarafından kabul edilen uygulama esaslarına göre yürütülür.\n(4) İş yerinde uygulama eğitimi veya işletmede mesleki eğitim uygulanmayan programlarda, programın niteliğine göre staja, uygulamalı derse veya bunların birlikte yer aldığı uygulamalı eğitimlere öğretim planında yer verilebilir.\n(5) Engellilik ve hükümlülük durumu, sağlık koşulları, yabancı uyruklu öğrenciler bakımından çalışma veya izin mevzuatından kaynaklanan sınırlamalar ya da öğrencinin iradesi dışında ortaya çıkan diğer nedenlerle işletmede yürütülen uygulamalı eğitimin olağan usulle gerçekleştirilememesi hâlinde, program öğrenme çıktıları ve ilgili uygulamalı eğitimin öğrenme kazanımları korunmak kaydıyla, ilgili yönetim kurulu kararıyla eş değer uygulamalı eğitim düzenlemeleri yapılabilir.\n(6) Uygulamalı eğitimlerin türü, süresi, AKTS kredisi, öğretim planındaki yeri, devam koşulları, ölçme ve değerlendirme yöntemi ile planlanmasına ve yürütülmesine ilişkin usul ve esaslar Üniversite tarafından belirlenen ilgili yönergelere göre belirlenir.",
+      "quote": "Aynı Yönetmeliğin 27 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 34 üncü maddesinin birinci ve dördüncü fikraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "34",
+      "action": "replace",
+      "place": "birinci ve dördüncü fikraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Tek ders sınavı, kayıtlı olduğu öğretim programındaki tüm dersleri tek ders dışında başarıyla tamamlayan son sınıf öğrencilerine tanınan bir sınav hakkı olup işletmede mesleki eğitim, iş yerinde uygulama eğitimi ve staj bu sınavın kapsamı dışındadır. Uygulamalı dersler, proje dersleri, bitirme projesi ve benzeri nitelikteki dersler ise ilgili akademik birim kurulunun kararıyla kapsam dışında tutulabilir ve bu dersler ders seçim döneminden önce öğrencilere duyurularak ilgili akademik ve idari birimlere bildirilir.",
+      "quote": "Aynı Yönetmeliğin 34 üncü maddesinin birinci ve dördüncü fikraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 38 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "38",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) İşletmede mesleki eğitim, iş yerinde uygulama eğitimi ve staj derslerinin ölçme ve değerlendirme işlemleri ile başarı notlarının belirlenmesine ve not ortalamalarına katılmasına ilişkin hususlar, Üniversite tarafından belirlenen ilgili yönergelere göre yürütülür.",
+      "quote": "Aynı Yönetmeliğin 38 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 40 ıncı maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "40",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(4) İş yerinde uygulama eğitiminin AKTS kredisi ile bu eğitimden alınan harfli başarı notunun YNO ve GNO hesaplarına katılmasında Üniversite tarafından belirlenen düzenlemeler uygulanır.",
+      "quote": "Aynı Yönetmeliğin 40 ıncı maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-05",
+  "file": "20261005-4.htm",
+  "issue": "33391",
+  "regulation": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42486&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer",
+  "items": [
+   {
+    "state": "read",
+    "order": "6/7/2025 tarihli ve 32948 sayılı Resmî Gazete’de yayımlanan Burdur Mehmet Akif Ersoy Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 3 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "y) Eşdeğer diploma programı: İsimleri aynı olan veya enstitü yönetim kurulu tarafından içeriklerinin en az %80’inin aynı olduğu tespit edilen diploma programlarını,",
+      "quote": "6/7/2025 tarihli ve 32948 sayılı Resmî Gazete’de yayımlanan Burdur Mehmet Akif Ersoy Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 3 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "ç) Yükseköğretim kurumlarının yabancı dilde eğitim veren programlarında, YÖK tarafından kabul edilen merkezî yabancı dil sınavlarından en az 55 puan ya da ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puan muadili bir puan almış olmak gerekir. Bu taban puanlar Senato kararı ile yükseltilebilir.",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 12- (1) Başvurusu kabul edilen adayları değerlendirecek sınav jürisi, ilgili EABDAK/EASDAK kararı dikkate alınarak, en az üç asıl ve iki yedek üye olmak üzere EYK kararı ile belirlenir.\n(2) Tezli yüksek lisans programlarına öğrenci kabulünde, ALES puanı, lisans not ortalaması, yabancı dil puanına göre başarı notu hesaplanır. Geçerli bir yabancı dil puanı ibraz etmeyen adayların yabancı dil puanı sıfır (0) olarak kabul edilir. Başarı notu hesaplamasında ALES puanının %50’si, lisans not ortalamasının %40’ı, yabancı dil puanının %10’u dikkate alınarak sıralama yapılır. Başarı notlarının eşit olması halinde sırasıyla ALES puanı, lisans mezuniyet notu, yabancı dil puanı yüksek olan adaya öncelik tanınır. Ancak özel yetenek sınavı ile öğrenci kabul eden programların değerlendirilmesi, yetkili kurulların talep etmeleri halinde ALES puanı, lisans not ortalaması, yabancı dil puanı, yazılı ve/veya sözlü sınav veya uygulamalı sınav sonucuna göre başarı notu hesaplaması yapılır. Başarı notu değerlendirmesinde ALES puanının %50’si, lisans not ortalamasının %20’si, yabancı dil puanının %10’u ve yazılı ve/veya sözlü sınav veya uygulamalı sınav puanının %20’si dikkate alınır ve sıralama yapılır.\n(3) Yüksek lisans programlarına kayıt hakkı kazanan öğrencilerin listeleri ilgili EABD/EASD başkanlığınca sınav/değerlendirmeden sonraki en geç üç iş günü içerisinde enstitüye bildirilir. Kazanan adayların listesi EYK kararıyla kesinleşir ve enstitü müdürlüğü tarafından ilan edilir.\n(4) Adayların kabulü EYK kararı ile kesinleştirilerek kayıt hakkı kazanan asıl adaylar ve başarı sırasına göre asıl adayların iki katına kadar yedek aday listesi enstitü müdürlüğü tarafından ilan edilir.\n(5) Üniversitenin lisans diploma programından öğrenim süresi içerisinde birinci olarak mezun olan öğrenciler, yüksek lisans programına başvuru için istenilen asgari şartları ve birimin başvuru şartlarını sağlaması koşulu ile Üniversitenin yüksek lisans programlarına başvuruda bulunabilirler. Başvuruda bulunan öğrencilere Senato tarafından ayrılan kontenjan dahilinde;\na) Aynı programa birincilik kontenjanından birden fazla başvuran öğrenci bulunması halinde başarı notu yüksek olan adaya öncelik tanınır.\nb) Başvuruda bulunan öğrenciler arasında birincilik kontenjanından yerleşemeyen öğrenciler, aynı program listesine dahil edilerek değerlendirmeye alınır.\n(6) Yabancı dilde eğitim veren tezli yüksek lisans programlarına öğrenci kabulünde, ALES puanı, lisans not ortalaması, yabancı dil puanına göre başarı notu hesaplanır. Başarı notu hesaplamasında ALES puanının %50’si, lisans not ortalamasının %20’si, yabancı dil puanının %30’u dikkate alınarak sıralama yapılır. Başarı notlarının eşit olması halinde sırasıyla ALES puanı, lisans mezuniyet notu, yabancı dil puanı yüksek olan adaya öncelik tanınır.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “üç kopyasını” ibaresinden sonra gelmek üzere “ve belirlenen formatta elektronik nüshasını” ibaresi eklenmiş ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "üç kopyasını",
+      "new": "ve belirlenen formatta elektronik nüshasını",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “üç kopyasını” ibaresinden sonra gelmek üzere “ve belirlenen formatta elektronik nüshasını” ibaresi eklenmiş ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "16",
+      "action": "replace",
+      "place": "ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) Yüksek lisans diploması düzenleninceye kadar öğrencilere; talepleri doğrultusunda diplomanın aslı ile değiştirilmek üzere geçici mezuniyet belgesi verilir. Diploma ve geçici mezuniyet belgesine ilişkin esaslar Senato tarafından belirlenir.",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin birinci fıkrasında yer alan “üç kopyasını” ibaresinden sonra gelmek üzere “ve belirlenen formatta elektronik nüshasını” ibaresi eklenmiş ve dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrasında yer alan “üçüncü yarıyıldan itibaren,” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "repeal_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "üçüncü yarıyıldan itibaren,",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrasında yer alan “üçüncü yarıyıldan itibaren,” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(5) Yükseköğretim Kurulu tarafından belirlenen yükseköğretim kurumlarının Yükseköğretim Kurulunca tespit edilen öncelikli alanlarındaki doktora programlarına Yükseköğretim Kurulu tarafından belirlenen sayı kadar doktora öğrencisi seçimi; Türk vatandaşları için 9/11/2018 tarihli ve 30590 sayılı Resmî Gazete’de yayımlanan Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik hükümleri, yabancı uyruklular için Yükseköğretim Kurulunca belirlenen usul ve esaslar çerçevesinde yapılır.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 30 uncu maddesinin ikinci fıkrasının (c) bendinin ikinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "replace",
+      "place": "ikinci fıkrasının (c) bendinin ikinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Danışman tezin savunulabilir olduğuna ilişkin görüşü ile birlikte söz konusu teze ilişkin intihal yazılım programı raporunu, sayısı enstitü tarafından belirlenen elektronik nüsha ve ciltlenmemiş tezi ile Üniversite adı altında yapılan çalışmasını basılı veya elektronik olarak EABD/EASD başkanlığına teslim eder.",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin ikinci fıkrasının (c) bendinin ikinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 31 inci maddesinin ikinci fıkrasında yer alan “enstitü tarafından belirlenen sayıda kopyasını” ibaresi “en az üç kopyasını” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "31",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "enstitü tarafından belirlenen sayıda kopyasını",
+      "new": "en az üç kopyasını",
+      "quote": "Aynı Yönetmeliğin 31 inci maddesinin ikinci fıkrasında yer alan “enstitü tarafından belirlenen sayıda kopyasını” ibaresi “en az üç kopyasını” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 33 üncü maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "33",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Konservatuvar programları, eğitim fakültesi güzel sanatlar eğitimi bölümü ile sanat ve tasarım fakültelerinin sadece özel yetenek sınavı ile öğrenci kabul eden programlarının enstitülerdeki anasanat ve anabilim dallarına öğrenci kabulünde; lisans not ortalamasının %30’u, yabancı dil puanının %10’u, yazılı ve/veya sözlü uygulama sınavının %60’ı dikkate alınarak ve toplamda en az 65 puan alanlar arasında sıralama yapılır.",
+      "quote": "Aynı Yönetmeliğin 33 üncü maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 38 inci maddesinin altıncı fıkrasında yer alan “60 AKTS’lik” ibaresi “30 AKTS’lik” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "38",
+      "action": "replace_phrase",
+      "place": "altıncı fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "60 AKTS’lik",
+      "new": "30 AKTS’lik",
+      "quote": "Aynı Yönetmeliğin 38 inci maddesinin altıncı fıkrasında yer alan “60 AKTS’lik” ibaresi “30 AKTS’lik” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 41 inci maddesinin birinci fıkrasında yer alan “lisansüstü programları” ibaresi “eşdeğer diploma programları” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "41",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "lisansüstü programları",
+      "new": "eşdeğer diploma programları",
+      "quote": "Aynı Yönetmeliğin 41 inci maddesinin birinci fıkrasında yer alan “lisansüstü programları” ibaresi “eşdeğer diploma programları” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 46 ncı maddesinin birinci fıkrasına “Bu öğrencilerin” ibaresinden sonra gelmek üzere “diğer yükseköğretim kurumlarından” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "46",
+      "action": "add_phrase",
+      "place": "birinci fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "Bu öğrencilerin",
+      "new": "diğer yükseköğretim kurumlarından",
+      "quote": "Aynı Yönetmeliğin 46 ncı maddesinin birinci fıkrasına “Bu öğrencilerin” ibaresinden sonra gelmek üzere “diğer yükseköğretim kurumlarından” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 58 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "58",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(3) Doğum yapan lisansüstü kadın öğrencilere talepleri halinde doğum sonrası iki dönem ek süre verilebilir, verilen bu ek süreler azami öğrenim süresinden sayılmaz.",
+      "quote": "Aynı Yönetmeliğin 58 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-05",
+  "file": "20261005-5.htm",
+  "issue": "33391",
+  "regulation": "BURDUR MEHMET AKİF ERSOY ÜNİVERSİTESİ ÖN LİSANS VE LİSANS EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261005-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10801&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "27/11/2006 tarihli ve 26359 sayılı Resmî Gazete’de yayımlanan Burdur Mehmet Akif Ersoy Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 29 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "29",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 29- (1) Kesin kayıt yaptıran öğrenciye, fotoğraflı bir öğrenci kimlik kartı verilir.\n(2) Öğrenci kimlik kartının kaybedilmesi, tahrif olması veya benzeri nedenlerle değiştirilmesi hâllerinde; Senatonun belirleyeceği esaslar çerçevesinde ve Üniversite Yönetim Kurulunun belirlediği ücret karşılığında yeniden düzenlenir.",
+      "quote": "27/11/2006 tarihli ve 26359 sayılı Resmî Gazete’de yayımlanan Burdur Mehmet Akif Ersoy Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 29 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 38 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "38",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 38- (1) Kendi isteğiyle kayıt sildirmek isteyen öğrencilerin, kayıt sildirme işlemleri Öğrenci Bilgi Sistemi üzerinden yapacakları başvuru doğrultusunda akademik birim yetkililerinin onaylaması ile gerçekleştirilir.\n(2) Birim yönetim kurulu kararıyla;\na) Öğrencinin, 2547 sayılı Kanunun 54 üncü maddesi hükümlerine göre yükseköğretim kurumundan çıkarma cezası almış olması,\nb) Öğrencinin öngörülen kayıt kabul koşullarını yerine getirmediğinin sonradan anlaşılması ve sunduğu belgelerin veya verdikleri bilgilerin yanlış veya eksik olduğunun anlaşılması,\nc) Kontenjan sınırlaması olmayan açık öğretim programları hariç aynı anda iki ön lisans ya da iki lisans programına kayıtlı öğrenci olduğunun belirlenmesi,\nç) Öğretim dili tamamen veya kısmen yabancı dil olan programların hazırlık sınıfını iki yıl içinde başarı ile tamamlayamaması,\nd) Azami öğrenim süreleri sonunda 6 ncı maddenin ikinci fıkrasındaki gereklilikleri sağlayamamaları,\ndurumunda öğrencilerin Üniversite ile ilişiği kesilir.\n(3) Azami süreler içinde katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenmemesi nedeniyle öğrencilerin ilişikleri kesilmez. Ancak dört yıl üst üste katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenmemesi halinde ilgili birim yönetim kurulunun önerisi, Senato kararı ve YÖK onayı ile öğrencinin Üniversite ile ilişiği kesilir.\n(4) İlişiği kesilen öğrenciye varsa lise diplomasının aslı, fotokopisi ilgili birim tarafından alınmak suretiyle verilir. İlişik kesme işlemlerini tamamlamayan öğrencilere dosyalarından herhangi bir belge verilmez.\n(5) Öğrencinin vefatının resmi belge ile yasal temsilcileri tarafından bildirilmesi durumunda ilişiği kesilir ve kişisel dosyasında yer alan belgeler bahse konu kişilere teslim edilir.",
+      "quote": "Aynı Yönetmeliğin 38 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-05"
+   }
+  ]
+ }
+]

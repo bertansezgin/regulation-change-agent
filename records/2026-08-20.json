@@ -1,0 +1,52 @@
+[
+ {
+  "day": "2026-08-20",
+  "file": "20260820-2.htm",
+  "issue": "33346",
+  "regulation": "SAHİL GÜVENLİK KOMUTANLIĞI KIYAFET YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260820-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34399&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "28/3/2020 tarihli ve 31082 sayılı Resmî Gazete’de yayımlanan Sahil Güvenlik Komutanlığı Kıyafet Yönetmeliğinin 5 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) İcra edilen faaliyetlerin koordinesini yapan birimler tarafından faaliyetlerin hangi kıyafetle icra edileceği, günlük, tören, davet, kolluk üniforması, eğitim kıyafeti veya sivil kıyafet, spor kıyafeti ve benzeri şekilde, emirle veya iletişim araçları ile faaliyete katılacak personele duyurulur.",
+      "quote": "28/3/2020 tarihli ve 31082 sayılı Resmî Gazete’de yayımlanan Sahil Güvenlik Komutanlığı Kıyafet Yönetmeliğinin 5 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-20"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin yedinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "yedinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(7) Personel yüz bölgesi, baş bölgesi, tüm boyun ve el parmak uçlarından itibaren dirsekler dâhil kollarda kısa kollu gömlek veya dizinden itibaren etek ile görünecek şekilde dövme yaptıramaz.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin yedinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-20"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin Ek-1’i, Ek-2’si, Ek-3’ü, Ek-4’ü, Ek-5’i, Ek-6’sı, Ek-7’si, Ek-8’i, Ek-9’u ve Ek-10’u ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ }
+]

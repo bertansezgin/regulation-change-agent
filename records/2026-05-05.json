@@ -1,0 +1,235 @@
+[
+ {
+  "day": "2026-05-05",
+  "file": "20260505-1.htm",
+  "issue": "33244",
+  "regulation": "ENERJİ PİYASALARI İŞLETME ANONİM ŞİRKETİ TEŞKİLAT YAPISI VE ÇALIŞMA ESASLARI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260505-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20643&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "1/4/2015 tarihli ve 29313 sayılı Resmî Gazete’de yayımlanan Enerji Piyasaları İşletme Anonim Şirketi Teşkilat Yapısı ve Çalışma Esasları Hakkında Yönetmeliğin 7 nci maddesinin üçüncü fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "add",
+      "place": "üçüncü fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "r) Şirket faaliyetlerinin etkin, verimli ve kesintisiz yürütülmesini teminen bu Yönetmeliğin beşinci bölümünde sayılan mevcut direktörlüklerin görev ve sorumluluklarının aksamamasını sağlamak kaydıyla; direktörlüklerin adlarını değiştirmek, direktörlükler kurmak, birleştirmek veya bölmek, ayrıca direktörlük teşkilatını yeniden kurgulamak ve bu kapsamda ünvanları serbestçe belirlemek.",
+      "quote": "1/4/2015 tarihli ve 29313 sayılı Resmî Gazete’de yayımlanan Enerji Piyasaları İşletme Anonim Şirketi Teşkilat Yapısı ve Çalışma Esasları Hakkında Yönetmeliğin 7 nci maddesinin üçüncü fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-05"
+   }
+  ]
+ },
+ {
+  "day": "2026-05-05",
+  "file": "20260505-3.htm",
+  "issue": "33244",
+  "regulation": "HAVALİMANLARI/HAVAALANLARI YER HİZMETLERİ YÖNETMELİĞİ (SHY-22)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260505-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=22794&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "23/8/2016 tarihli ve 29810 sayılı Resmî Gazete’de yayımlanan Havalimanları/Havaalanları Yer Hizmetleri Yönetmeliği (SHY-22)’nin 4 üncü maddesinin birinci fıkrasının (f) bendinde yer alan “Havalimanı” ibaresi “Havalimanı/havaalanı” şeklinde değiştirilmiş ve (z) bendinde yer alan “yalnızca” ve “yer hizmeti” ibareleri yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (f) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Havalimanı",
+      "new": "Havalimanı/havaalanı",
+      "quote": "23/8/2016 tarihli ve 29810 sayılı Resmî Gazete’de yayımlanan Havalimanları/Havaalanları Yer Hizmetleri Yönetmeliği (SHY-22)’nin 4 üncü maddesinin birinci fıkrasının (f) bendinde yer alan “Havalimanı” ibaresi “Havalimanı/havaalanı” şeklinde değiştirilmiş ve (z) bendinde yer alan “yalnızca” ve “yer hizmeti” ibareleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "repeal_phrase",
+      "place": "ve (z) bendinde yer alan “…” ve “…” ibareleri yürürlükten kaldırılmıştır",
+      "old": "yalnızca / yer hizmeti",
+      "new": "",
+      "quote": "23/8/2016 tarihli ve 29810 sayılı Resmî Gazete’de yayımlanan Havalimanları/Havaalanları Yer Hizmetleri Yönetmeliği (SHY-22)’nin 4 üncü maddesinin birinci fıkrasının (f) bendinde yer alan “Havalimanı” ibaresi “Havalimanı/havaalanı” şeklinde değiştirilmiş ve (z) bendinde yer alan “yalnızca” ve “yer hizmeti” ibareleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin dördüncü fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "add",
+      "place": "dördüncü fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Ancak, bu havalimanlarında/havaalanlarında bu Yönetmeliğin dördüncü bölümünde düzenlenen havalimanı/havaalanı işletmecisi sorumluluğundaki ön izin, çalışma ruhsatı ve anlaşmalar ile ilgili işlemleri DHMİ yürütür.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin dördüncü fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasının (i) bendinin (1) numaralı alt bendinde yer alan “yalnızca” ve “yer hizmeti” ibareleri ve (3) numaralı alt bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasının (i) bendinin (1) numaralı alt bendinde yer alan “…” ve “…” ibareleri ve (3) numaralı alt bendi yürürlükten kaldırılmıştır",
+      "old": "yalnızca / yer hizmeti",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasının (i) bendinin (1) numaralı alt bendinde yer alan “yalnızca” ve “yer hizmeti” ibareleri ve (3) numaralı alt bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe 7 nci maddesinden sonra gelmek üzere aşağıdaki madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "7/a",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "İstisna\nMADDE 7/A- (1) Kargo terminalleri ile A ve B grubu havalimanı/havaalanı terminal işletme ruhsatı olan terminalleri kullanacak hava taşıyıcılarına ve hava araçlarına D grubu çalışma ruhsatıyla yer hizmeti verilemez.\n(2) D grubu çalışma ruhsatına sahip yer hizmeti kuruluşunun aynı havalimanı/havaalanında birden fazla C grubu havalimanı/havaalanı terminal işletme ruhsatına sahip olması durumunda, bu terminalleri kullanacak hava taşıyıcılarına ve hava araçlarına aynı çalışma ruhsatı ile yer hizmeti verilebilir. İlave D grubu çalışma ruhsatı alınmaz.",
+      "quote": "Aynı Yönetmeliğe 7 nci maddesinden sonra gelmek üzere aşağıdaki madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (ç) bendinin (3) numaralı alt bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "birinci fıkrasının (ç) bendinin (3) numaralı alt bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "3) Terminal ofisleri ve işyerleri, atölyeler ve araç park sahaları için yer tahsisi imkânları,",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (ç) bendinin (3) numaralı alt bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 18 inci maddesinin birinci fıkrasının (h) bendine aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "add",
+      "place": "birinci fıkrasının (h) bendine aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Ancak, uçak özel güvenlik hizmet ve denetimi hizmeti için yerli hava taşıyıcılarından bu şart aranmaz.",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin birinci fıkrasının (h) bendine aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrasının (o) bendinin (3) numaralı alt bendinde yer alan “C grubu temsil, gözetim ve yönetim çalışma ruhsatına sahip yer hizmetleri kuruluşunda” ibaresi “C grubu uçuş operasyon, temsil, gözetim ve yönetim çalışma ruhsatına sahip yer hizmetleri kuruluşunda” şeklinde değiştirilmiş ve aynı fıkranın (r) bendinde yer alan “Yer hizmetleri kuruluşu;” ibaresi “Hava taşıyıcıları hariç yer hizmetleri kuruluşu;” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "19",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (o) bendinin (3) numaralı alt bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "C grubu temsil, gözetim ve yönetim çalışma ruhsatına sahip yer hizmetleri kuruluşunda",
+      "new": "C grubu uçuş operasyon, temsil, gözetim ve yönetim çalışma ruhsatına sahip yer hizmetleri kuruluşunda",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrasının (o) bendinin (3) numaralı alt bendinde yer alan “C grubu temsil, gözetim ve yönetim çalışma ruhsatına sahip yer hizmetleri kuruluşunda” ibaresi “C grubu uçuş operasyon, temsil, gözetim ve yönetim çalışma ruhsatına sahip yer hizmetleri kuruluşunda” şeklinde değiştirilmiş ve aynı fıkranın (r) bendinde yer alan “Yer hizmetleri kuruluşu;” ibaresi “Hava taşıyıcıları hariç yer hizmetleri kuruluşu;” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "19",
+      "action": "replace_phrase",
+      "place": "ve aynı fıkranın (r) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Yer hizmetleri kuruluşu;",
+      "new": "Hava taşıyıcıları hariç yer hizmetleri kuruluşu;",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrasının (o) bendinin (3) numaralı alt bendinde yer alan “C grubu temsil, gözetim ve yönetim çalışma ruhsatına sahip yer hizmetleri kuruluşunda” ibaresi “C grubu uçuş operasyon, temsil, gözetim ve yönetim çalışma ruhsatına sahip yer hizmetleri kuruluşunda” şeklinde değiştirilmiş ve aynı fıkranın (r) bendinde yer alan “Yer hizmetleri kuruluşu;” ibaresi “Hava taşıyıcıları hariç yer hizmetleri kuruluşu;” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-05"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasının (g) bendine aşağıdaki alt bent eklenmiş ve aynı fıkranın (h) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "add",
+      "place": "birinci fıkrasının (g) bendine aşağıdaki alt bent eklenmiş",
+      "old": "",
+      "new": "4) Sürekli Uçuşa Elverişlilik Yönetmeliği (SHY-CA) kapsamında yurt içinde hat bakımı veya komponent bakımı yapmak üzere Genel Müdürlük tarafından yetkilendirilmiş bakım kuruluşları,",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasının (g) bendine aşağıdaki alt bent eklenmiş ve aynı fıkranın (h) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "23",
+      "action": "replace",
+      "place": "ve aynı fıkranın (h) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "h) İç hat seferleri için yapılacak yer hizmetleri karşılığında, havalimanı/havaalanı işletmecisine hizmet yapabilme hakkı karşılığı ücret ödenmez.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrasının (g) bendine aşağıdaki alt bent eklenmiş ve aynı fıkranın (h) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-05-05"
+   }
+  ]
+ },
+ {
+  "day": "2026-05-05",
+  "file": "20260505-4.htm",
+  "issue": "33244",
+  "regulation": "Noterlik Kanunu Yönetmeliğine aşağıdaki ek madde eklenmiştir. “Araç sicil ve tescil sistemi",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/05/20260505-4.htm",
+  "official": null,
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "13/7/1976 tarihli ve 15645 sayılı Resmî Gazete'de yayımlanan Noterlik Kanunu Yönetmeliğine aşağıdaki ek madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "ek 1",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Araç sicil ve tescil sistemi veri tabanında yer alan bilgilerin paylaşımı\nEk Madde 1 -Araç sicil ve tescil sistemi veri tabanında yer alan bilgilerin 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanununun ek 18 inci maddesi çerçevesinde kişi ve kurumlarla paylaşılması karşılığında sorgu veya dönen kayıt başına Türkiye Noterler Birliğince iki Türk lirası işlem katılım payı alınır. Bu miktar her yıl, bir önceki yıla ilişkin olarak 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesinin (B) fıkrası uyarınca tespit ve ilan edilen yeniden değerleme oranında, takvim yılı başından geçerli olmak üzere artırılarak uygulanır. Araç sicil ve tescil sistemi veri tabanında yer alan bilgilerin paylaşımı aşağıdaki hususlara göre yapılır:\na) Bu bilgilerin paylaşılabilmesi için, veriyi talep edenin hukuki yükümlülüğünü yerine getirebilmesi, bir hakkın tesisi, kullanılması ya da korunması için bu veriye ihtiyacının olması zorunludur.\nb) Bu bilgiler (a) bendinde sayılan amaçla sınırlı olarak paylaşılır ve alınan bilgiler amacı dışında kullanılamaz. Bu madde hükmüne aykırı davrananlar hakkında 24/3/2016 tarihli ve 6698 sayılı Kişisel Verilerin Korunması Kanununun 17 nci ve 18 inci maddeleri uyarınca işlem yapılır.\nc) Bu madde kapsamındaki bilgi paylaşımının elektronik sistem üzerinden yapılması esastır.\nç) 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun (I), (II), (III) ve (IV) sayılı cetvellerinde yer alan kamu kurum ve idareleri, mahalli idareler ile yapılan bilgi paylaşımından katılım payı alınmaz.\nd) (ç) bendinde sayılanlar dışındaki gerçek veya tüzel kişilerce yapılacak sorgulamalardan bir takvim yılı içerisinde her bir araç başına bir sorgu için katılım payı alınmaz.\ne) Bu madde kapsamındaki bilgi paylaşımı, alınacak katılım payının ödeme yöntemi, süresi ile diğer hususlar Türkiye Noterler Birliği ve veriyi talep eden taraf arasında yapılacak protokolle belirlenir. Türkiye Noterler Birliği ile doğrudan yapılmış protokolü olmamasına karşın katılım payı ödemeksizin araç sicil ve tescil sistemi bilgilerini Türkiye Noterler Birliğinden doğrudan alan gerçek ve tüzel kişiler en geç iki ay içerisinde gerekli şartları sağlayarak bilgi paylaşımı konusunda Türkiye Noterler Birliği ile protokol imzalar. Bu süre zarfında protokolün imzalanmaması halinde bu maddenin yürürlük tarihinden geçerli olmak üzere yapılan veri paylaşımı için Türkiye Noterler Birliği kayıtları esas alınarak ilgili gerçek veya tüzel kişiye katılım payı tahakkuk ettirilir.",
+      "quote": "13/7/1976 tarihli ve 15645 sayılı Resmî Gazete'de yayımlanan Noterlik Kanunu Yönetmeliğine aşağıdaki ek madde eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-05-05"
+   }
+  ]
+ }
+]

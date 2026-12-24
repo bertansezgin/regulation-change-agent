@@ -1,0 +1,645 @@
+[
+ {
+  "day": "2026-07-02",
+  "file": "20260702-3.htm",
+  "issue": "33298",
+  "regulation": "GELENEKSEL BİTKİSEL TIBBİ ÜRÜNLER RUHSATLANDIRMA YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260702-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40062&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "3/2/2023 tarihli ve 32093 sayılı Resmî Gazete’de yayımlanan Geleneksel Bitkisel Tıbbi Ürünler Ruhsatlandırma Yönetmeliğinin 2 nci maddesinin ikinci fıkrasında yer alan “ile bitkisel kaynaklı, geleneksel kullanıma uyumlu tıbbi bitki çayları ve aromaterapide kullanılan beşeri tıbbi ürünler” ibaresi yürürlükten kaldırılmış ve aynı maddenin üçüncü fıkrasının (ç) bendinde yer alan “homeopatik tıbbi ürünleri” ibaresi “homeopatik tıbbi ürünleri, tıbbi bitki çaylarını, aromaterapötik ürünleri” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "repeal_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "ile bitkisel kaynaklı, geleneksel kullanıma uyumlu tıbbi bitki çayları ve aromaterapide kullanılan beşeri tıbbi ürünler",
+      "new": "",
+      "quote": "3/2/2023 tarihli ve 32093 sayılı Resmî Gazete’de yayımlanan Geleneksel Bitkisel Tıbbi Ürünler Ruhsatlandırma Yönetmeliğinin 2 nci maddesinin ikinci fıkrasında yer alan “ile bitkisel kaynaklı, geleneksel kullanıma uyumlu tıbbi bitki çayları ve aromaterapide kullanılan beşeri tıbbi ürünler” ibaresi yürürlükten kaldırılmış ve aynı maddenin üçüncü fıkrasının (ç) bendinde yer alan “homeopatik tıbbi ürünleri” ibaresi “homeopatik tıbbi ürünleri, tıbbi bitki çaylarını, aromaterapötik ürünleri” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "2",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasının (ç) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "homeopatik tıbbi ürünleri",
+      "new": "homeopatik tıbbi ürünleri, tıbbi bitki çaylarını, aromaterapötik ürünleri",
+      "quote": "3/2/2023 tarihli ve 32093 sayılı Resmî Gazete’de yayımlanan Geleneksel Bitkisel Tıbbi Ürünler Ruhsatlandırma Yönetmeliğinin 2 nci maddesinin ikinci fıkrasında yer alan “ile bitkisel kaynaklı, geleneksel kullanıma uyumlu tıbbi bitki çayları ve aromaterapide kullanılan beşeri tıbbi ürünler” ibaresi yürürlükten kaldırılmış ve aynı maddenin üçüncü fıkrasının (ç) bendinde yer alan “homeopatik tıbbi ürünleri” ibaresi “homeopatik tıbbi ürünleri, tıbbi bitki çaylarını, aromaterapötik ürünleri” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 3 üncü maddesinin birinci fıkrasında yer alan “14/5/1928 tarihli ve 1262 sayılı İspençiyari ve Tıbbi Müstahzarlar Kanunu,” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "14/5/1928 tarihli ve 1262 sayılı İspençiyari ve Tıbbi Müstahzarlar Kanunu,",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 3 üncü maddesinin birinci fıkrasında yer alan “14/5/1928 tarihli ve 1262 sayılı İspençiyari ve Tıbbi Müstahzarlar Kanunu,” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (ğ), (i), (s) ve (ee) bentleri aşağıdaki şekilde değiştirilmiş, (c), (m) ve (z) bentleri yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (ğ), (i), (s) ve (ee) bentleri aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "ğ) Etkin madde: Bir geleneksel bitkisel tıbbi ürünün üretiminde kullanılması planlanan, üretiminde kullanıldığında fizyolojik fonksiyonları düzeltmek, iyileştirmek veya değiştirmek veya tıbbi teşhis amacıyla farmakolojik, immünolojik veya metabolik etki göstermek üzere ürünün etkin bileşeni olan bitkisel drog/bitkisel preparat veya bunların karışımını,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (ğ), (i), (s) ve (ee) bentleri aşağıdaki şekilde değiştirilmiş, (c), (m) ve (z) bentleri yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "repeal",
+      "place": "(c), (m) ve (z) bentleri yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (ğ), (i), (s) ve (ee) bentleri aşağıdaki şekilde değiştirilmiş, (c), (m) ve (z) bentleri yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "i) Geleneksel bitkisel tıbbi ürün: Geleneksel kullanımı bibliyografik olarak kanıtlanmış veya kurum tarafından yapılan değerlendirme ile bilimsel geçerliliği kabul edilmiş veya doğrulanabilir belgelerle kanıtlanmış, geleneksel kullanım ile uyumlu endikasyonu bulunan; haricen, oral veya inhalasyon yoluyla kullanılan ürünleri,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (ğ), (i), (s) ve (ee) bentleri aşağıdaki şekilde değiştirilmiş, (c), (m) ve (z) bentleri yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasının (a), (c) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "ikinci fıkrasının (a), (c) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) Terkip ve kullanım amaçları itibarıyla, teşhis veya tedavi için reçeteli veya reçetesiz kullanılmak üzere tasarlanmış ve geleneksel bitkisel tıbbi ürünlere uygun endikasyonlarının olması,",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasının (a), (c) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasında yer alan “Kanunun 5 inci maddesi gereğince, geleneksel” ibaresi “Geleneksel” şeklinde ve aynı fıkranın (a) bendinde yer alan “tıp” ibaresi “tıp, ziraat mühendisliği, beslenme ve diyetetik, biyoloji, moleküler biyoloji ve genetik, biyomühendislik, kimya mühendisliği” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Kanunun 5 inci maddesi gereğince, geleneksel",
+      "new": "Geleneksel",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasında yer alan “Kanunun 5 inci maddesi gereğince, geleneksel” ibaresi “Geleneksel” şeklinde ve aynı fıkranın (a) bendinde yer alan “tıp” ibaresi “tıp, ziraat mühendisliği, beslenme ve diyetetik, biyoloji, moleküler biyoloji ve genetik, biyomühendislik, kimya mühendisliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "ve aynı fıkranın (a) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "tıp",
+      "new": "tıp, ziraat mühendisliği, beslenme ve diyetetik, biyoloji, moleküler biyoloji ve genetik, biyomühendislik, kimya mühendisliği",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrasında yer alan “Kanunun 5 inci maddesi gereğince, geleneksel” ibaresi “Geleneksel” şeklinde ve aynı fıkranın (a) bendinde yer alan “tıp” ibaresi “tıp, ziraat mühendisliği, beslenme ve diyetetik, biyoloji, moleküler biyoloji ve genetik, biyomühendislik, kimya mühendisliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (s) ve (y) bentleri aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "birinci fıkrasının (s) ve (y) bentleri aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "s) Geleneksel bitkisel tıbbi ürünlerin, bitmiş ürünün tüm üretim basamakları için Türkiye’de faaliyet gösteren üretim yeri/yerleri için Kurumca verilmiş izin belgesi; yurt dışında faaliyet gösteren üretim yeri/yerleri için yetkili bir sağlık otoritesi tarafından verilen, uluslararası kabul görmüş iyi imalat uygulamaları kılavuzlarına uygun üretim yapıldığını gösteren Kurumca kabul edilen bilgi ya da belge.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (s) ve (y) bentleri aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "8",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "y) Geleneksel bitkisel tıbbi ürünlerin tanıtım ve reklam faaliyetleri ile ilgili Kurum tarafından yayınlanan düzenlemeler kapsamında bilim servisini tanımlayan belge ve bu servisin adresi, KEP adresi, telefon numarası ve e-posta adresi.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin birinci fıkrasının (s) ve (y) bentleri aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve ikinci fıkrasında yer alan “geleneksel kullanıma” ibaresi “geleneksel kullanıma/iyi bilinen kullanıma” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Kurum tarafından ya da Avrupa İlaç Ajansı (EMA) tarafından yayımlanmış tıbbi bitkinin geleneksel kullanımına veya iyi bilinen kullanıma ilişkin monografları referans göstererek yapılan başvurular kısaltılmış başvuru olarak adlandırılır.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve ikinci fıkrasında yer alan “geleneksel kullanıma” ibaresi “geleneksel kullanıma/iyi bilinen kullanıma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "ve ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "geleneksel kullanıma",
+      "new": "geleneksel kullanıma/iyi bilinen kullanıma",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve ikinci fıkrasında yer alan “geleneksel kullanıma” ibaresi “geleneksel kullanıma/iyi bilinen kullanıma” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin üçüncü fıkrasında yer alan “fakültelerinin farmakognozi veya farmasötik botanik ana bilim dallarından birinde en az doktora programını tamamlamış” ibaresi “veya tıp fakültelerinden mezun ve ilgili alanda uzmanlığı, yüksek lisansı, doktorası veya Sağlık Bakanlığı tarafından onaylanmış fitoterapi sertifikası olan” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "fakültelerinin farmakognozi veya farmasötik botanik ana bilim dallarından birinde en az doktora programını tamamlamış",
+      "new": "veya tıp fakültelerinden mezun ve ilgili alanda uzmanlığı, yüksek lisansı, doktorası veya Sağlık Bakanlığı tarafından onaylanmış fitoterapi sertifikası olan",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin üçüncü fıkrasında yer alan “fakültelerinin farmakognozi veya farmasötik botanik ana bilim dallarından birinde en az doktora programını tamamlamış” ibaresi “veya tıp fakültelerinden mezun ve ilgili alanda uzmanlığı, yüksek lisansı, doktorası veya Sağlık Bakanlığı tarafından onaylanmış fitoterapi sertifikası olan” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Ruhsat sahibi ruhsat tarihini takip eden ilk beş yılın sona ermesinden en az üç ay öncesinde, gerekli farmakovijilans verileri ile birlikte ruhsatın verildiği tarihten itibaren tüm değişiklikleri kapsayacak biçimde kalite, güvenlilik ve etkililiğine ilişkin bilgileri Kuruma sunar. Sunulan verilerin bilimsel değerlendirmesini takiben ruhsat geçerliliğinin devam ettiğine dair uygunluk verilir.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "ç) Ruhsat yenileme başvurusu Kurum tarafından uygun bulunmayan ürün için ürün sahibi tarafından otuz gün içerisinde Kuruma itirazda bulunulmaması veya yapılan itirazın Kurum tarafından uygun bulunmaması.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 27 nci maddesinin birinci fıkrasının (b) bendinin (4) numaralı alt bendinde yer alan “Beşerî Tıbbi Ürünlerin Tanıtım Faaliyetleri Hakkında Yönetmelik” ibaresi “Geleneksel bitkisel tıbbi ürünlerin tanıtım ve reklam faaliyetleri ile ilgili Kurum tarafından yayımlanan düzenlemeler” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "27",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (b) bendinin (4) numaralı alt bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Beşerî Tıbbi Ürünlerin Tanıtım Faaliyetleri Hakkında Yönetmelik",
+      "new": "Geleneksel bitkisel tıbbi ürünlerin tanıtım ve reklam faaliyetleri ile ilgili Kurum tarafından yayımlanan düzenlemeler",
+      "quote": "Aynı Yönetmeliğin 27 nci maddesinin birinci fıkrasının (b) bendinin (4) numaralı alt bendinde yer alan “Beşerî Tıbbi Ürünlerin Tanıtım Faaliyetleri Hakkında Yönetmelik” ibaresi “Geleneksel bitkisel tıbbi ürünlerin tanıtım ve reklam faaliyetleri ile ilgili Kurum tarafından yayımlanan düzenlemeler” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 35 inci maddesinin birinci fıkrasına “Konsey Direktifi” ibaresinden sonra gelmek üzere “ve bu Direktif doğrultusunda hazırlanan 31/3/2024 tarihli ve 2004/24/AT sayılı Geleneksel Bitkisel Tıbbi Ürünler Direktifi” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "35",
+      "action": "add_phrase",
+      "place": "birinci fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "Konsey Direktifi",
+      "new": "ve bu Direktif doğrultusunda hazırlanan 31/3/2024 tarihli ve 2004/24/AT sayılı Geleneksel Bitkisel Tıbbi Ürünler Direktifi",
+      "quote": "Aynı Yönetmeliğin 35 inci maddesinin birinci fıkrasına “Konsey Direktifi” ibaresinden sonra gelmek üzere “ve bu Direktif doğrultusunda hazırlanan 31/3/2024 tarihli ve 2004/24/AT sayılı Geleneksel Bitkisel Tıbbi Ürünler Direktifi” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “iki yıl” ibaresi “beş yıl” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "iki yıl",
+      "new": "beş yıl",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “iki yıl” ibaresi “beş yıl” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 7",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Üretim yerleri ile ilgili geçiş süreci\nGEÇİCİ MADDE 7- (1) Bu maddeyi ihdas eden Yönetmelik kapsamında öngörülen üretim yeri izin belgesi işlemlerine ilişkin usul ve esasları belirleyen kılavuz yürürlüğe girinceye kadar Beşeri Tıbbi Ürünler İmalathaneleri Yönetmeliğinin ilgili hükümleri uygulanır.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-02",
+  "file": "20260702-4.htm",
+  "issue": "33298",
+  "regulation": "ÖZEL TIBBİ AMAÇLI GIDALAR RUHSATLANDIRMA YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260702-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40241&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "28/1/2023 tarihli ve 32087 sayılı Resmî Gazete’de yayımlanan Özel Tıbbi Amaçlı Gıdalar Ruhsatlandırma Yönetmeliğinin 6 ncı maddesinin ikinci fıkrasının ikinci cümlesinde yer alan “pestisitlerin kalıntı limitinin toplam” ibaresi “her bir pestisitin kalıntı limitinin” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının ikinci cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "pestisitlerin kalıntı limitinin toplam",
+      "new": "her bir pestisitin kalıntı limitinin",
+      "quote": "28/1/2023 tarihli ve 32087 sayılı Resmî Gazete’de yayımlanan Özel Tıbbi Amaçlı Gıdalar Ruhsatlandırma Yönetmeliğinin 6 ncı maddesinin ikinci fıkrasının ikinci cümlesinde yer alan “pestisitlerin kalıntı limitinin toplam” ibaresi “her bir pestisitin kalıntı limitinin” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki ek madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "ek 1",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Bilimsel komisyonlar\nEK MADDE 1- (1) Kurum özel tıbbi amaçlı gıdalar ile ilgili değerlendirmelerde gerektiğinde komisyon kurabilir ve bilimsel danışma komisyonlarından görüş alabilir.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki ek madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiş, aynı fıkranın ikinci cümlesi aşağıdaki şekilde değiştirilmiş, üçüncü ve dördüncü cümleleri yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "1/7/2026",
+      "new": "1/7/2027",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiş, aynı fıkranın ikinci cümlesi aşağıdaki şekilde değiştirilmiş, üçüncü ve dördüncü cümleleri yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 1",
+      "action": "replace",
+      "place": "aynı fıkranın ikinci cümlesi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Bu süre içerisinde ve ruhsat müracaatında bulunulan ürünler için ruhsatlandırma işlemi sonuçlandırılıncaya kadar ürünlerin mevcut izinler ile piyasaya arz edilmesi 7 nci maddeye aykırılık oluşturmaz.",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiş, aynı fıkranın ikinci cümlesi aşağıdaki şekilde değiştirilmiş, üçüncü ve dördüncü cümleleri yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 1",
+      "action": "repeal",
+      "place": "üçüncü ve dördüncü cümleleri yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiş, aynı fıkranın ikinci cümlesi aşağıdaki şekilde değiştirilmiş, üçüncü ve dördüncü cümleleri yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 1",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(2) Birinci fıkrada belirlenen tarihe kadar ruhsat müracaatında bulunulmayan ürünlerin izinleri geçersiz sayılır.",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesinin birinci fıkrasında yer alan “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiş, aynı fıkranın ikinci cümlesi aşağıdaki şekilde değiştirilmiş, üçüncü ve dördüncü cümleleri yürürlükten kaldırılmış ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-02",
+  "file": "20260702-6.htm",
+  "issue": "33298",
+  "regulation": "ELEKTRONİK KİMLİK BİLGİSİNİ HAİZ CİHAZLARIN KAYIT ALTINA ALINMASINA DAİR YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260702-6.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19873&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/7/2014 tarihli ve 29058 sayılı Resmî Gazete’de yayımlanan Elektronik Kimlik Bilgisini Haiz Cihazların Kayıt Altına Alınmasına Dair Yönetmeliğin 2 nci maddesinin birinci fıkrasının (b) bendinde yer alan “(ses çağrısı başlatma, ses çağrısı sonlandırma ve kısa mesaj başlatma)” ibaresi “(ses çağrısı başlatma, ses çağrısı sonlandırma)” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (b) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "(ses çağrısı başlatma, ses çağrısı sonlandırma ve kısa mesaj başlatma)",
+      "new": "(ses çağrısı başlatma, ses çağrısı sonlandırma)",
+      "quote": "12/7/2014 tarihli ve 29058 sayılı Resmî Gazete’de yayımlanan Elektronik Kimlik Bilgisini Haiz Cihazların Kayıt Altına Alınmasına Dair Yönetmeliğin 2 nci maddesinin birinci fıkrasının (b) bendinde yer alan “(ses çağrısı başlatma, ses çağrısı sonlandırma ve kısa mesaj başlatma)” ibaresi “(ses çağrısı başlatma, ses çağrısı sonlandırma)” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve (ö) bendinde yer alan “, kısa mesaj başlatma” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "c) Başvuru merci: e-Devlet kapısını,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve (ö) bendinde yer alan “, kısa mesaj başlatma” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "repeal_phrase",
+      "place": "ve (ö) bendinde yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": ", kısa mesaj başlatma",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve (ö) bendinde yer alan “, kısa mesaj başlatma” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "add",
+      "place": "ikinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "f) Dışişleri Bakanlığınca vergi muafiyeti tanındığı belirlenen Yabancı Misyon Kimlik Kartı hamili kişilere ilgili mevzuat gereği verilen kimlik kartının geçerlilik süresinin sona ermesinden itibaren ilgili misyon mensubunun cihazının elektronik haberleşme bağlantısını yüz yirmi gün içerisinde,",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrası yürürlükten kaldırılmış, yedinci fıkrasında yer alan “Cihaza” ibaresi “Yolcu beraberinde getirilen cihaza” şeklinde değiştirilmiş, aynı maddeye yedinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve aynı maddenin mevcut dokuzuncu fıkrasında yer alan “kurum, kuruluş ve abone kayıt merkezinden” ibaresi “kurum ve kuruluşlardan” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(2) Dışişleri Bakanlığınca vergi muafiyeti tanındığı belirlenen Yabancı Misyon Kimlik Kartı hamili kişiler ilgili mevzuat gereği verilen kimlik kartının geçerli olduğu süre içerisinde Elektronik Kimlik Bilgisini Haiz Cihazların Kayıt Altına Alınmasına Dair Tebliğde belirtilen bilgi ve belgeleri tamamlayarak e-Devlet kapısı üzerinden başvurusunu gerçekleştirir.",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrası yürürlükten kaldırılmış, yedinci fıkrasında yer alan “Cihaza” ibaresi “Yolcu beraberinde getirilen cihaza” şeklinde değiştirilmiş, aynı maddeye yedinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve aynı maddenin mevcut dokuzuncu fıkrasında yer alan “kurum, kuruluş ve abone kayıt merkezinden” ibaresi “kurum ve kuruluşlardan” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14",
+      "action": "repeal",
+      "place": "altıncı fıkrası yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrası yürürlükten kaldırılmış, yedinci fıkrasında yer alan “Cihaza” ibaresi “Yolcu beraberinde getirilen cihaza” şeklinde değiştirilmiş, aynı maddeye yedinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve aynı maddenin mevcut dokuzuncu fıkrasında yer alan “kurum, kuruluş ve abone kayıt merkezinden” ibaresi “kurum ve kuruluşlardan” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14",
+      "action": "replace_phrase",
+      "place": "yedinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Cihaza",
+      "new": "Yolcu beraberinde getirilen cihaza",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrası yürürlükten kaldırılmış, yedinci fıkrasında yer alan “Cihaza” ibaresi “Yolcu beraberinde getirilen cihaza” şeklinde değiştirilmiş, aynı maddeye yedinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve aynı maddenin mevcut dokuzuncu fıkrasında yer alan “kurum, kuruluş ve abone kayıt merkezinden” ibaresi “kurum ve kuruluşlardan” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14",
+      "action": "add",
+      "place": "yedinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş",
+      "old": "",
+      "new": "(8) Dışişleri Bakanlığınca vergi muafiyeti tanındığı belirlenen Yabancı Misyon Kimlik Kartı hamili kişilerin cihazlarına ait IMEI numarası veya numaraları, ilgili misyon mensubuna mevzuat gereği verilen kimlik kartının geçerlilik süresi boyunca beyaz listeye alınır. Kimlik kartının geçerlilik süresinin sona ermesini müteakip ilgili IMEI numarası veya numaraları yüz yirmi günlük kullanım süresi sonunda siyah listeye alınır.",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrası yürürlükten kaldırılmış, yedinci fıkrasında yer alan “Cihaza” ibaresi “Yolcu beraberinde getirilen cihaza” şeklinde değiştirilmiş, aynı maddeye yedinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve aynı maddenin mevcut dokuzuncu fıkrasında yer alan “kurum, kuruluş ve abone kayıt merkezinden” ibaresi “kurum ve kuruluşlardan” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "14",
+      "action": "replace_phrase",
+      "place": "mevcut dokuzuncu fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "kurum, kuruluş ve abone kayıt merkezinden",
+      "new": "kurum ve kuruluşlardan",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiş, altıncı fıkrası yürürlükten kaldırılmış, yedinci fıkrasında yer alan “Cihaza” ibaresi “Yolcu beraberinde getirilen cihaza” şeklinde değiştirilmiş, aynı maddeye yedinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiş ve aynı maddenin mevcut dokuzuncu fıkrasında yer alan “kurum, kuruluş ve abone kayıt merkezinden” ibaresi “kurum ve kuruluşlardan” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 19/A maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "19/a",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Birinci fıkra kapsamında elektronik kimlik bilgisi siyah listeye alınan cihazın bir abone numarası ile tekrar kullanılması halinde, cihaz kullanıcısının elektronik haberleşme hizmetlerinden faydalanma talebi ilgili abone numarası bilgisi ile birlikte işletmeci tarafından derhal Kuruma bildirilir.",
+      "quote": "Aynı Yönetmeliğin 19/A maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin ikinci, üçüncü ve dördüncü fıkraları yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "repeal",
+      "place": "ikinci, üçüncü ve dördüncü fıkraları yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin ikinci, üçüncü ve dördüncü fıkraları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-02",
+  "file": "20260702-7.htm",
+  "issue": "33298",
+  "regulation": "ELEKTRONİK KİMLİK BİLGİSİNİ HAİZ CİHAZLARIN KAYIT ALTINA ALINMASINA DAİR TEBLİĞ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260702-7.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19879&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/7/2014 tarihli ve 29058 sayılı Resmî Gazete’de yayımlanan Elektronik Kimlik Bilgisini Haiz Cihazların Kayıt Altına Alınmasına Dair Tebliğin 1 inci maddesinin ikinci fıkrasının (b) bendinde yer alan “, kısa mesaj başlatma” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "repeal_phrase",
+      "place": "ikinci fıkrasının (b) bendinde yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": ", kısa mesaj başlatma",
+      "new": "",
+      "quote": "12/7/2014 tarihli ve 29058 sayılı Resmî Gazete’de yayımlanan Elektronik Kimlik Bilgisini Haiz Cihazların Kayıt Altına Alınmasına Dair Tebliğin 1 inci maddesinin ikinci fıkrasının (b) bendinde yer alan “, kısa mesaj başlatma” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 4 üncü maddesinin altıncı, yedinci ve sekizinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "altıncı, yedinci ve sekizinci fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(6) Dışişleri Bakanlığınca vergi muafiyeti tanındığı belirlenen Yabancı Misyon Kimlik Kartı hamili kişiler ilgili mevzuat gereği verilen kimlik kartının geçerli olduğu süre içerisinde e-Devlet Kapısı üzerinden başvurusunu gerçekleştirir.\n(7) Dışişleri Bakanlığınca vergi muafiyeti tanındığı belirlenen Yabancı Misyon Kimlik Kartı hamili kişiler tarafından başvuru esnasında beyan edilen bilgiler, ilgili merciler tarafından elektronik ortamda doğrulanmasını müteakip Kuruma iletilir.\n(8) Yolcu beraberinde getirilen cihaza ait IMEI numarası veya numaraları, gerekli kontrollerden geçmesi halinde beyaz listeye alınır. Dışişleri Bakanlığınca vergi muafiyeti tanındığı belirlenen Yabancı Misyon Kimlik Kartı hamili kişilerin cihazlarına ait IMEI numarası veya numaraları, ilgili misyon mensubuna mevzuat gereği verilen kimlik kartının geçerlilik süresi boyunca beyaz listeye alınır. Kimlik kartının geçerlilik süresinin sona ermesini müteakip ilgili IMEI numarası veya numaraları yüz yirmi günlük kullanım süresi sonunda siyah listeye alınır.",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin altıncı, yedinci ve sekizinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 6 ncı maddesinin üçüncü fıkrasında yer alan “veya abone kayıt merkezinden” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "repeal_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "veya abone kayıt merkezinden",
+      "new": "",
+      "quote": "Aynı Tebliğin 6 ncı maddesinin üçüncü fıkrasında yer alan “veya abone kayıt merkezinden” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 12 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Yolcu beraberinde yurt dışından getirilen cihazın arızalanması nedeniyle cihazın ya da ana kartının değiştirilmesi durumunda; ilk kayıt başvuru sahibinin veya değişim amaçlı cihazın ithalatçısının veya imalatçısının Kuruma başvurusu ile IMEI değişim işlemi yapılabilir. İlk kayıt başvuru sahibi, cihaz kayıt işlemini tamamlamasından itibaren üç takvim yılı içerisinde, ilgili IMEI numarası veya numaralarının eşleştirilmiş beyaz listede olduğu süre boyunca, değişimi yapan firmadan alınan değişim belgesi ile e-Devlet Kapısı üzerinden başvuruda bulunabilir. Başvurunun değerlendirilebilmesi için değişim belgesinin aşağıdaki hususları sağlaması gerekir:\na) Değişim belgesinin antetli kağıt olması veya firma kaşesini içermesi.\nb) Değişimi yapan firmanın adı/ünvanı ile adresi veya telefonunu içermesi.\nc) Değişim işleminin arıza nedeniyle yapıldığına dair bilginin bulunması.\nç) Değişimi yapılan eski ve yeni IMEI numaralarını içermesi.",
+      "quote": "Aynı Tebliğin 12 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-02"
+   }
+  ]
+ }
+]

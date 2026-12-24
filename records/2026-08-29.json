@@ -1,0 +1,253 @@
+[
+ {
+  "day": "2026-08-29",
+  "file": "20260829-4.htm",
+  "issue": "33355",
+  "regulation": "ÖZEL HASTANELER YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260829-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41265&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmeliğin; a) 7 nci maddesi 30/1/2025 tarihinden geçerli olmak üzere yayımı tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "30/1/2025 tarihli ve 32798 sayılı Resmî Gazete’de yayımlanan Özel Hastaneler Yönetmeliğinin 5 inci maddesinin sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(8) Türkiye Sağlık Hizmetleri Kalite ve Akreditasyon Enstitüsü (TÜSKA) akreditasyon belgesi alan özel hastanelerden, 31/12/2016 tarihli ve 29935 üçüncü mükerrer sayılı Resmî Gazete’de yayımlanan Türkiye Sağlık Hizmetleri Kalite ve Akreditasyon Enstitüsünün Yapılanması ve Faaliyetlerinin Yürütülmesine Dair Yönetmeliğe dayanılarak TÜSKA tarafından belirlenen usul ve esaslar uyarınca platin veya altın kategorisine göre belgelendirilenler 3 yıl, gümüş kategorisine göre belgelendirilenler 2 yıl, bronz kategorisine göre belgelendirilenler ise 1 yıl boyunca olağan denetimlerden muaf tutulur.",
+      "quote": "30/1/2025 tarihli ve 32798 sayılı Resmî Gazete’de yayımlanan Özel Hastaneler Yönetmeliğinin 5 inci maddesinin sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasında yer alan “%2’ye” ibaresi “%5’e” şeklinde, dokuzuncu ve onuncu fıkraları ise aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "%2’ye",
+      "new": "%5’e",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasında yer alan “%2’ye” ibaresi “%5’e” şeklinde, dokuzuncu ve onuncu fıkraları ise aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "dokuzuncu ve onuncu fıkraları ise aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(9) Özel hastanelerde, bir adet seyyar röntgen cihazı bulunması veya en az 500 mA gücünde röntgen cihazı bulunması zorunludur. Röntgen cihazının, yerinde hizmet alımı yoluyla özel hastanede bulundurulması halinde bu zorunluluk yerine getirilmiş sayılır.\n(10) Özel hastanelerde hasta kabul ve tedavi ettiği uzmanlık dallarının gerektirdiği tıbbi biyokimya ve/veya tıbbi mikrobiyoloji laboratuvarı bulunması zorunludur. Belirli bir alanda sağlık hizmeti sunan özel hastaneler, bu zorunluluğu yerinde hizmet alımı yoluyla da yerine getirebilir. Özel hastanenin açmak istediği tıbbi biyokimya ve/veya tıbbi mikrobiyoloji laboratuvarı için uzman tabip kadrosunun bulunmaması durumunda, talep etmesi halinde bu uzmanlık dalında Bakanlıkça kadro verilir.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasında yer alan “%2’ye” ibaresi “%5’e” şeklinde, dokuzuncu ve onuncu fıkraları ise aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesinin beşinci fıkrasında yer alan “Vakıf üniversiteleriyle iş birliği protokolü bulunan” ibaresi “Bakanlıkça onaylanmış uzmanlık eğitim programı bulunan” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "replace_phrase",
+      "place": "beşinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Vakıf üniversiteleriyle iş birliği protokolü bulunan",
+      "new": "Bakanlıkça onaylanmış uzmanlık eğitim programı bulunan",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesinin beşinci fıkrasında yer alan “Vakıf üniversiteleriyle iş birliği protokolü bulunan” ibaresi “Bakanlıkça onaylanmış uzmanlık eğitim programı bulunan” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin dördüncü fıkrasında yer alan “öncelikle özel sağlık kuruluşlarındaki kadrolu tabiplerden olmak üzere” ibaresi “tercihen özel sağlık kuruluşlarındaki kadrolu tabiplerden olmak üzere” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "öncelikle özel sağlık kuruluşlarındaki kadrolu tabiplerden olmak üzere",
+      "new": "tercihen özel sağlık kuruluşlarındaki kadrolu tabiplerden olmak üzere",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin dördüncü fıkrasında yer alan “öncelikle özel sağlık kuruluşlarındaki kadrolu tabiplerden olmak üzere” ibaresi “tercihen özel sağlık kuruluşlarındaki kadrolu tabiplerden olmak üzere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) Sözleşme imzalanan hastanede muayenehaneden gelen hastaya öngörülen müdahalenin yapılamadığı durumlarda tabibin istediği başka bir hastanede bu işlemin yapılması için ilgili il sağlık müdürlüğü tarafından vaka bazlı özel izin verilebilir. Bu fıkra kapsamındaki iznin istenmesi, izin talebinin değerlendirme kriterleri ve değerlendirme süreci ile iznin acil hallerde, mesai saatleri dışında ve tatil günlerinde uygulanmasına ilişkin usul ve esaslar Bakanlıkça belirlenir.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 9 uncu maddesinde yer alan “olup başka bir sağlık kuruluşunda çalışmayan” ibaresi “olan” şeklinde ve “aynı” ibaresi “muayenehanesini kapattığı” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 9",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde",
+      "old": "olup başka bir sağlık kuruluşunda çalışmayan",
+      "new": "olan",
+      "quote": "Aynı Yönetmeliğin geçici 9 uncu maddesinde yer alan “olup başka bir sağlık kuruluşunda çalışmayan” ibaresi “olan” şeklinde ve “aynı” ibaresi “muayenehanesini kapattığı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 9",
+      "action": "replace_phrase",
+      "place": "ve “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "aynı",
+      "new": "muayenehanesini kapattığı",
+      "quote": "Aynı Yönetmeliğin geçici 9 uncu maddesinde yer alan “olup başka bir sağlık kuruluşunda çalışmayan” ibaresi “olan” şeklinde ve “aynı” ibaresi “muayenehanesini kapattığı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 15",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Fiziki şartlardan muafiyet\nGEÇİCİ MADDE 15- (1) 30/1/2025 tarihinden önce ruhsatlandırılmış özel hastaneler, bu Yönetmelikte yer alan fiziki şartlardan muaftır. Bu muafiyet, 30/1/2025 tarihi itibarıyla özel hastanelerce yapılan değişiklikler ve geçici 2 nci madde kapsamında yer alan özel hastaneler için uygulanmaz.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2025-01-30"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin Ek-1, Ek-2, Ek-3, Ek-5a, Ek-5c ve Ek-5e’si ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-08-29",
+  "file": "20260829-5.htm",
+  "issue": "33355",
+  "regulation": "DOĞAL AFET SİGORTALARI KURUMU ÇALIŞMA ESASLARI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/08/20260829-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16496&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "15/8/2012 tarihli ve 28385 sayılı Resmî Gazete’de yayımlanan Doğal Afet Sigortaları Kurumu Çalışma Esasları Yönetmeliğinin 15 inci maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace",
+      "place": "altıncı fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(6) Satın alma yöntemine bakılmaksızın, 26 ncı maddenin ikinci fıkrasının (c) bendinin (4) numaralı alt bendinde belirtilen tutarın 5 katını aşan harcamalar için komisyonca yapılan değerlendirme sonucu düzenlenen raporlar dâhil edilerek Ocak, Nisan, Temmuz ve Ekim aylarında Teknik İşletici tarafından Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumuna bilgi verilir.",
+      "quote": "15/8/2012 tarihli ve 28385 sayılı Resmî Gazete’de yayımlanan Doğal Afet Sigortaları Kurumu Çalışma Esasları Yönetmeliğinin 15 inci maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 25 inci maddesi başlığı ile birlikte aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "25",
+      "action": "replace",
+      "place": "başlığı ile birlikte aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Kurum fonunun yatırıma yönlendirilmesi\nMADDE 25- (1) Kurum fonunun yatırıma yönlendirilmesinde, yatırım araçları bakımından çeşitlendirme yapılır ve öncelikli olarak; varlıkların likit olması, anapara kaybı riskinin en düşük olması ve getiri oranının yüksek olması ilkeleri esas alınarak, 7/3/2019 tarihli ve 810 sayılı Cumhurbaşkanı Kararıyla yürürlüğe konulan Kamu Haznedarlığı Yönetmeliği ve ilgili mevzuat hükümleri saklı kalmak kaydıyla Kurum fonunun yatırıma yönlendirilmesine ilişkin esas ve usuller aşağıda belirtilen ilkeler çerçevesinde Yönetim Kurulunca belirlenir:\na) Kurum fonunun yıllık saklama payı tutarının iki katı ile muallak hasar, kredi ve reasürans ödemeleri gibi önemli büyüklükteki yükümlülüklerinin toplamını aşması durumunda, bu toplam tutarı aşan kısım kadar, vadesi bir yıldan uzun süreli portföy oluşturulabilir. Bu şekilde oluşturulan portföyün vadesine göre birinci fıkranın ilk cümlesinde yer alan öncelik sıralaması değiştirilebilir.\nb) Kurum fonu, Teknik İşletici tarafından veya Sermaye Piyasası Kurulunca yetkilendirilmiş kamu sermayeli veya kamu sermayeli bankaların iştiraki portföy yönetim şirketleri tarafından yönetilebilir. Portföy yönetim şirketi veya Teknik İşletici, yönettikleri Kurum fonuyla ilgili yatırım kararlarında objektif bilgi ve belgelere dayanmak ve Yönetim Kurulunca belirlenen yatırım kısıtlamaları ile ilke ve stratejilerine uymak zorundadır. Kurum fonunun bu esaslar çerçevesinde yatırıma yönlendirilmesinin izlenmesini teminen Teknik İşletici tarafından her ay düzenli olarak Yönetim Kuruluna yatırım dağılım ve getiri performans raporlaması yapılır.\nc) Portföy yöneticisi veya Teknik İşletici, herhangi bir şekilde kendisine veya üçüncü kişilere çıkar sağlamak amacıyla Kurum portföyü üzerinden işlem yapamaz; Kurum fonu adına vereceği emirlerde gerekli özen ve basireti gösterir.\nç) 28/3/2002 tarihli ve 4749 sayılı Kamu Finansmanı ve Borç Yönetiminin Düzenlenmesi Hakkında Kanun kapsamında Hazine ve Maliye Bakanlığı ile Hazine ve Maliye Bakanlığı Varlık Kiralama Şirketlerince ihraç edilen borçlanma senetleri ve kira sertifikalarına yapılan yatırımlar Kurum fonunun üçte birinden az olamaz.\nd) Hazine ve Maliye Bakanlığınca veya Hazine ve Maliye Bakanlığı Varlık Kiralama Şirketlerince ihraç edilen finansal varlıklar hariç olmak üzere; tek bir ihraççının sermaye piyasası araçlarına yatırılabilecek tutar Kurum fonlarının %10’ unu geçemez.\n(2) Birinci fıkra uyarınca, Yönetim Kurulu tarafından belirlenen esas ve usullere uyum, Teknik İşletici bünyesinde yer alan iç kontrol birimi tarafından aylık olarak kontrol edilir ve kayıt altına alınır. Esas ve usullere aykırılıklar ve alınan önlemler, iç kontrol birimi tarafından Yönetim Kuruluna yazılı olarak derhâl bildirilir.",
+      "quote": "Aynı Yönetmeliğin 25 inci maddesi başlığı ile birlikte aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 26 ncı maddesinin ikinci fıkrasının (c) bendinin (4) numaralı alt bendi ile yedinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "26",
+      "action": "replace",
+      "place": "ikinci fıkrasının (c) bendinin (4) numaralı alt bendi ile yedinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "4) Alınacak malın bedeli ile hizmetin yıllık bedelinin, Katma Değer Vergisi hariç 1.200.000 Türk Lirası tutarından düşük olması. Bu tutar her yıl ilan edilen yeniden değerleme oranı kadar artırılır. Söz konusu tutar, deprem nedeniyle olağanüstü hâl ilan edilen süre boyunca 5 katı olarak uygulanır.",
+      "quote": "Aynı Yönetmeliğin 26 ncı maddesinin ikinci fıkrasının (c) bendinin (4) numaralı alt bendi ile yedinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasının (a) bendinde yer alan “ile bu konulara ilişkin danışmanlık hizmetleri” ibaresi, (b), (c) ve (d) bentleri ile aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "28",
+      "action": "repeal_phrase",
+      "place": "üçüncü fıkrası yürürlükten kaldırılmıştır",
+      "old": "ile bu konulara ilişkin danışmanlık hizmetleri",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 28 inci maddesinin birinci fıkrasının (a) bendinde yer alan “ile bu konulara ilişkin danışmanlık hizmetleri” ibaresi, (b), (c) ve (d) bentleri ile aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Geçiş hükümleri\nGEÇİCİ MADDE 1- (1) Bu maddenin yürürlüğe girdiği tarihten önce yatırıma yönlendirilen fonun, Kamu Haznedarlığı Yönetmeliği hükümleri saklı kalmak kaydıyla altı ay içinde, bu maddeyi ihdas eden Yönetmelik ile değiştirilen 25 inci madde hükümlerine uygun olarak yatırıma yönlendirilmesi esastır. Kamu sermayeli bankalar tarafından ihraç edilen borçlanma araçları, itfa tarihine kadar tutulmaya devam olunabilir.\n(2) Bu maddeyi ihdas eden Yönetmelik ile 28 inci maddede yapılan değişikliklerin yürürlüğe girmesinden önce satın alım esas ve usulleri Yönetim Kurulunca belirlenmiş olan durumlar için belirleme tarihinde yürürlükte bulunan hükümler uygulanmaya devam olunur.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-08-29"
+   }
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "day": "2026-06-20",
+  "file": "20260620-19.htm",
+  "issue": "33286",
+  "regulation": "TÜRK MÜHENDİS VE MİMAR ODALARI BİRLİĞİ JEOFİZİK MÜHENDİSLERİ ODASI SERBEST MÜŞAVİRLİK MÜHENDİSLİK HİZMETLERİ, BÜRO TESCİL VE MESLEKÎ DENETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260620-19.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10101&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "11/4/2006 tarihli ve 26136 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Jeofizik Mühendisleri Odası Serbest Müşavirlik Mühendislik Hizmetleri, Büro Tescil ve Meslekî Denetim Yönetmeliğinin 5 inci maddesinin birinci fıkrasının (ç) bendine aşağıdaki alt bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add",
+      "place": "birinci fıkrasının (ç) bendine aşağıdaki alt bentler eklenmiştir",
+      "old": "",
+      "new": "3) Mikrotremor yöntemi kullanılarak, mevcut yapıların incelenmesinde yapıların periyot özelliklerinin belirlenmesi,\n4) Sismik ve sonik yöntemlerle yapıların taşıyıcı sistemlerinin incelenmesi,\n5) Yapı radarı yöntemi ile taşıyıcı sistem ve temellerin incelenmesi,\n6) Kazık bütünlük deneyinde betonda sismik hızların belirlenmesi için ultrasonik ve sonik yöntemlerin kullanılması,\n7) Özdirenç yöntemi ile donatı ve etriye elemanlarının nemlilik ve korozyon tayınının belirlenmesi.",
+      "quote": "11/4/2006 tarihli ve 26136 sayılı Resmî Gazete’de yayımlanan Türk Mühendis ve Mimar Odaları Birliği Jeofizik Mühendisleri Odası Serbest Müşavirlik Mühendislik Hizmetleri, Büro Tescil ve Meslekî Denetim Yönetmeliğinin 5 inci maddesinin birinci fıkrasının (ç) bendine aşağıdaki alt bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-20"
+   }
+  ]
+ }
+]

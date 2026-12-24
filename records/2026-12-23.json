@@ -1,0 +1,152 @@
+[
+ {
+  "day": "2026-12-23",
+  "file": "20261223-1.htm",
+  "issue": "33469",
+  "regulation": "MİLLİ EĞİTİM BAKANLIĞI ÖZEL EĞİTİM KURUMLARI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16154&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmeliğin; a) 1 inci maddesi, 3 üncü maddesiyle Yönetmeliğe eklenen 24 üncü maddenin yedinci fıkrası ve 7 nci maddesi 1/4/2027 tarihinde, b) Diğer hükümleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "18/5/2012 tarihli ve 28296 sayılı Resmî Gazete’de yayımlanan Millî Eğitim Bakanlığı Özel Eğitim Kurumları Yönetmeliğinin 3 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "ş) Erken telafi eğitimi: Çeşitli nedenlerle belirli zamanlarda bireysel eğitimine devam edemeyecek özel eğitim ihtiyacı olan bireylerin kendisinin, zihinsel yetersizliği olan bireyler ile 18 yaşını doldurmamış özel eğitim ihtiyacı olan bireylerin ise veli/vasisinin talebi üzerine eğitime devam edilemeyecek ay/aylardan önce kurum tarafından uygun görülmesi halinde verilen eğitimi,",
+      "quote": "18/5/2012 tarihli ve 28296 sayılı Resmî Gazete’de yayımlanan Millî Eğitim Bakanlığı Özel Eğitim Kurumları Yönetmeliğinin 3 üncü maddesinin birinci fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-04-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Özel eğitim okullarının özel eğitim ve rehabilitasyon birimleri ile özel eğitim ve rehabilitasyon merkezlerinin ilçelerdeki sayıları belirlenirken her yıl ocak ayının ilk iş günü, MEBBİS-RAM modülünde ilçelerdeki destek eğitimi almasına karar verilen özel eğitim ihtiyacı olan birey sayısı esas alınır. Her ilçede o yıl açılacak kurum sayısını tespit ederken EK-1’de belirtilen illerin ilçelerindeki toplam özel eğitim ihtiyacı olan birey sayısı ve bu illerin diğer ilçeleri ile EK-1’de yer almayan illerin ilçelerinde ikamet eden özel eğitim ihtiyacı olan birey sayısı dikkate alınarak; her 350 bireye kadar bir kurum açılmasına izin verilir. EK-1’de yer alan ilçelerde ise destek eğitimi alması uygun görülen özel eğitim ihtiyacı olan birey sayısı en fazla olan ilçeden başlanarak kurum açılmasına izin verilir. Ancak özel eğitim ihtiyacı olan birey sayısına göre kurum açılamayacak ilçelerde destek eğitim programlarının tamamının bulunmaması halinde, Bakanlıkça mevcut kurumlara ihtiyaç duyulan destek eğitim programının açılması için gerekli duyuruda bulunulur. Duyurunun yapıldığı tarihten sonra üç ay içinde mevcut kurumlar tarafından program ilavesinin yapılmamış olması halinde ihtiyaç duyulan destek eğitim programının da yer aldığı bir kurum açılmasına bu fıkraya göre belirlenen kurum sayısına bakılmadan Bakanlığın uygun görüşü alınarak izin verilir. Bakanlıkça izin verilen bu kurumun açılışı bu maddenin diğer fıkralarında belirlenen usul ve esaslara göre yapılır.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrasında yer alan “4 saat grup” ibaresi “6 saat grup” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "4 saat grup",
+      "new": "6 saat grup",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrasında yer alan “4 saat grup” ibaresi “6 saat grup” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(7) Destek eğitimi verilmesine yönelik diğer hükümler saklı kalmak kaydıyla erken telafi eğitimleri yapılabilir. Erken telafi eğitimleri aynı ay içerisinde 2 saat bireysel eğitimi geçmeyecek şekilde planlanır.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrasında yer alan “4 saat grup” ibaresi “6 saat grup” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "review"
+     }
+    ],
+    "from": "2027-04-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 25 inci maddesinin birinci fıkrasının üçüncü ve dördüncü cümleleri ile aynı maddenin onuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "25",
+      "action": "replace",
+      "place": "onuncu fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Bireysel eğitim ve grup eğitiminin süreleri 50 dakika olup, bu sürelerin 40 dakikası ders uygulaması, 10 dakikası dinlenme ve sınıf ortamını hazırlama süresi olarak uygulanır. Bireyin ailesi eğitim personeli tarafından gün içinde yüz yüze ya da uzaktan bilgilendirilir.",
+      "quote": "Aynı Yönetmeliğin 25 inci maddesinin birinci fıkrasının üçüncü ve dördüncü cümleleri ile aynı maddenin onuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 25/A maddesinin dördüncü fıkrasında yer alan “aynı ve/veya takip eden” ibaresi “en fazla yedi” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "25/a",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "aynı ve/veya takip eden",
+      "new": "en fazla yedi",
+      "quote": "Aynı Yönetmeliğin 25/A maddesinin dördüncü fıkrasında yer alan “aynı ve/veya takip eden” ibaresi “en fazla yedi” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "25/a",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(5) 25 inci maddenin dokuzuncu fıkrasında belirtilen önlemlerin alınmasına rağmen BKDS’nin kurumun sorumluluğu dışındaki bir nedenle çalışmaması durumunda kurum tarafından biyometrik kimlik doğrulama sistemi kapsamında hizmet alınan kurum/kuruluşa bildirimde bulunulur. Hizmet alınan kurum/kuruluş tarafından yapılan teknik inceleme sonucunda söz konusu arızanın kurumun sorumluluğu dışındaki bir nedenle gerçekleştiğinin tespit edilmesi halinde bu durum hizmet alınan kurum/kuruluş tarafından arızanın bildirildiği ay içinde Bakanlığa bildirilir. Bakanlıkça yapılan inceleme sonucunda, arıza yaşayan kurum için hizmet sağlayıcı kuruluş tarafından belirtilen süreler esas alınarak MEBBİS’e eğitim bilgi girişinin biyometrik kimlik doğrulama sistemi olmadan yapılabilmesi için muafiyet tanımlanır. Kurum tarafından bildirimin ayın son gününde yapılması halinde hizmet sağlayıcı kuruluş tarafından bir sonraki ayın ilk iki iş gününde Bakanlığa bildirimde bulunulur.",
+      "quote": "Aynı Yönetmeliğin 25/A maddesinin dördüncü fıkrasında yer alan “aynı ve/veya takip eden” ibaresi “en fazla yedi” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 27 nci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "27",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(5) 30 uncu maddenin ikinci fıkrasına göre kameralı görüntüleme sistemlerine bağlı ödemelerle ilgili olarak; takip eden ayda il millî eğitim müdürlüklerince görevlendirilen eğitim müfettişi/eğitim müfettişi yardımcısı, il millî eğitim müdür yardımcısı, il/ilçe millî eğitim şube müdürü, diğer denetim yetkisi bulunanlarca veya millî eğitim müdürlüğünce görevlendirilenlerce gerekli kontroller yapılır. 25/A maddesinin beşinci fıkrası kapsamında BKDS’nin kurumdan kaynaklanan bir nedenle çalışmadığının tespit edilmesi halinde; 5580 sayılı Kanunun 7 nci maddesinin ikinci fıkrasında yer alan hükümler doğrultusunda işlem yapılır.",
+      "quote": "Aynı Yönetmeliğin 27 nci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-23"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 29 uncu maddesine aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "29",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "(4) Birinci fıkranın (d) bendi kapsamında özel eğitim ihtiyacı olan bireye kurumca, aylık olarak belirlenen tutar karşılığında bireyin devamsızlığı nedeniyle bir ayda sekiz ders saati bireysel eğitimin verilmemiş olması halinde; 24 üncü maddenin yedinci fıkrası kapsamında verilen erken telafi eğitimleri ile sekiz bireysel ders saatini geçmeyecek şekilde ödeme yapılır.\n(5) Dördüncü fıkra kapsamında yapılacak ödemeler için erken telafi eğitimlerinin en fazla üç ay öncesinde verilmiş olması şartı aranır. Bu sürenin dışında kalan erken telafi eğitimleri için Bakanlıkça ödeme yapılmaz.\n(6) Özel eğitim ihtiyacı olan bireye telafi eğitimleri hariç olmak üzere Bakanlıkça bir yılda en fazla 96 saat bireysel eğitim için ödeme yapılır.\n(7) Erken telafi eğitimleri için eğitimin verildiği aydaki birim ücretler üzerinden ödeme yapılır.\n(8) Erken telafi eğitimi alan özel eğitim ihtiyacı olan bireyin herhangi bir nedenle kurumdan kaydının silinmesi hâlinde, o birey için erken telafi eğitimi kapsamında Bakanlıkça ödeme yapılmaz.",
+      "quote": "Aynı Yönetmeliğin 29 uncu maddesine aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-04-01"
+   }
+  ]
+ }
+]

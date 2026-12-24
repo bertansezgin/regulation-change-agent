@@ -1,0 +1,231 @@
+[
+ {
+  "day": "2026-10-08",
+  "file": "20261008-2.htm",
+  "issue": "33394",
+  "regulation": "TÜRKİYE ÜRÜN İHTİSAS BORSASINDA ARACILIK FAALİYETLERİ İLE ARACILARIN GÖZETİMİ VE DENETİMİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=31441&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "",
+  "items": [
+   {
+    "state": "read",
+    "order": "20/4/2019 tarihli ve 30751 sayılı Resmî Gazete’de yayımlanan Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (c) ve (i) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (c) ve (i) bentleri aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "c) Borsa: Ürünlerin, elektronik ürün senetleri ile vadeli işlem sözleşmelerinin işlem gördüğü Türkiye Ürün İhtisas Borsasını,",
+      "quote": "20/4/2019 tarihli ve 30751 sayılı Resmî Gazete’de yayımlanan Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (c) ve (i) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": null
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Aracılar Borsada ELÜS’e dayalı vadeli işlem sözleşmelerine ilişkin kendi nam ve hesabına işlem gerçekleştirebilir.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": null
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace",
+      "place": "dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(9) Aracılar, ELÜS’leri kendi nam ve hesaplarına alıp satamaz. Aracıların müşteri işlemlerini gerçekleştirme faaliyetleri sırasında hatalı emir iletimi neticesinde oluşabilecek hatalı işlemlerin düzeltilmesi, Borsa düzenlemeleri uyarınca vadeli işlem sözleşmelerinin uzlaşma şekline bağlı olarak aracılara teslim edilen ELÜS’lerin ve Borsa tarafından işlemlere konu edilebilen ELÜS asgari miktarının altında ürünü bulunan müşterilerin talepleri doğrultusunda söz konusu ELÜS’lerin, aracılar tarafından alınıp satılması işlemleri bu kapsamda değildir.",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": null
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrasında yer alan “31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiş, aynı fıkraya aşağıdaki cümleler ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "19",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "31/12/2026",
+      "new": "31/12/2028",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrasında yer alan “31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiş, aynı fıkraya aşağıdaki cümleler ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "19",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "Aracı olarak yetkilendirilen aracı kuruluşlar, Borsaya üye olmadan Borsada aracılık faaliyetlerine başlayamaz. Borsa üyelik şartları, başvuru usulü ve izni ile Borsa üyelerinin faaliyetleri süresince uymaları gereken ilke ve esaslar Borsa yönergeleri ile düzenlenir.",
+      "quote": "Aynı Yönetmeliğin 19 uncu maddesinin birinci fıkrasında yer alan “31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiş, aynı fıkraya aşağıdaki cümleler ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": null
+   },
+   {
+    "state": "review",
+    "order": "Ticaret Bakanlığı ile Sermaye Piyasası Kurulunca birlikte hazırlanan bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-10-08",
+  "file": "20261008-3.htm",
+  "issue": "33394",
+  "regulation": "ÜRÜN İHTİSAS BORSASININ KURULUŞ, FAALİYET, İŞLEYİŞ VE DENETİM USUL VE ESASLARI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23837&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "10/8/2017 tarihli ve 30150 sayılı Resmî Gazete’de yayımlanan Ürün İhtisas Borsasının Kuruluş, Faaliyet, İşleyiş ve Denetim Usul ve Esasları Hakkında Yönetmeliğin 1 inci maddesinin birinci fıkrasında yer alan “elektronik ürün senetleri ile elektronik ürün senetlerine dayalı vadeli işlem sözleşmelerinin” ibaresi “ürünlerin, elektronik ürün senetlerinin, vadeli işlem sözleşmeleri ile Bakanlık tarafından uygun görülen diğer sözleşmelerin” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "elektronik ürün senetleri ile elektronik ürün senetlerine dayalı vadeli işlem sözleşmelerinin",
+      "new": "ürünlerin, elektronik ürün senetlerinin, vadeli işlem sözleşmeleri ile Bakanlık tarafından uygun görülen diğer sözleşmelerin",
+      "quote": "10/8/2017 tarihli ve 30150 sayılı Resmî Gazete’de yayımlanan Ürün İhtisas Borsasının Kuruluş, Faaliyet, İşleyiş ve Denetim Usul ve Esasları Hakkında Yönetmeliğin 1 inci maddesinin birinci fıkrasında yer alan “elektronik ürün senetleri ile elektronik ürün senetlerine dayalı vadeli işlem sözleşmelerinin” ibaresi “ürünlerin, elektronik ürün senetlerinin, vadeli işlem sözleşmeleri ile Bakanlık tarafından uygun görülen diğer sözleşmelerin” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (b) ve (i) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (b) ve (i) bentleri aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "b) Borsa: Ürünlerin, elektronik ürün senetleri ile vadeli işlem sözleşmelerinin işlem gördüğü Ürün İhtisas Borsasını,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (b) ve (i) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrası ile dördüncü fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "23",
+      "action": "replace",
+      "place": "birinci fıkrası ile dördüncü fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Ödeme ve teslimat sürecinin tamamlanması, temerrüt hali ve giderilmesine ilişkin esaslar Borsa yönergeleri ile düzenlenir. Elektronik ürün senedi işlemlerinde alıcı taraf nakdi ödemekle, satıcı taraf elektronik ürün senedini teslimle yükümlüdür. Vadeli işlem sözleşmelerinde taraflar, Borsa yönergelerinde yer alan uzlaşma şekli ile de yükümlülüklerini yerine getirebilir. Elektronik ürün senedinde ve vadeli işlem sözleşmelerinde gerçekleşen işlemlerle ilgili olarak ortaya çıkan yükümlülüklerin Borsa tarafından belirlenen süre ve yöntemlerle Borsa üyeleri veya Borsa üyelerinin takas ve saklama hizmeti aldığı kuruluşlar tarafından yerine getirilmesi suretiyle taraflar arasında nakit ve/veya varlıkların transferi sağlanır. Borsa, üyelerinin veya Borsa üyelerinin takas ve saklama hizmeti aldığı kuruluşların müşterilerine karşı olan yükümlülüklerinden ve yükümlülüklerini ihlal etmelerinden doğan zararlardan sorumlu değildir. Elektronik ürün senedine dayalı olmayan ürün işlemlerinde, ürünlerin özelliklerine göre alım satım usul ve esasları ile ödeme ve teslimat sürecinin tamamlanması, temerrüt hali ve giderilmesine ilişkin esaslar Borsa yönergeleri ile düzenlenir.",
+      "quote": "Aynı Yönetmeliğin 23 üncü maddesinin birinci fıkrası ile dördüncü fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-08"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-08",
+  "file": "20261008-4.htm",
+  "issue": "33394",
+  "regulation": "YABANCI PLAKALI TAŞITLARIN FAALİYETLERİNE DAİR 4925 SAYILI KANUN İLE 655 SAYILI KANUN HÜKMÜNDE KARARNAME KAPSAMINDA VERİLEN İDARİ PARA CEZALARININ TAHSİLİNE İLİŞKİN YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42638&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "8/10/2025 tarihli ve 33041 sayılı Resmî Gazete’de yayımlanan Yabancı Plakalı Taşıtların Faaliyetlerine Dair 4925 Sayılı Kanun ile 655 Sayılı Kanun Hükmünde Kararname Kapsamında Verilen İdari Para Cezalarının Tahsiline İlişkin Yönetmeliğin 2 nci maddesinin birinci fıkrasında yer alan “28 inci maddesinin ikinci fıkrasına” ibaresi “28 inci ve 28/A maddelerine” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "28 inci maddesinin ikinci fıkrasına",
+      "new": "28 inci ve 28/A maddelerine",
+      "quote": "8/10/2025 tarihli ve 33041 sayılı Resmî Gazete’de yayımlanan Yabancı Plakalı Taşıtların Faaliyetlerine Dair 4925 Sayılı Kanun ile 655 Sayılı Kanun Hükmünde Kararname Kapsamında Verilen İdari Para Cezalarının Tahsiline İlişkin Yönetmeliğin 2 nci maddesinin birinci fıkrasında yer alan “28 inci maddesinin ikinci fıkrasına” ibaresi “28 inci ve 28/A maddelerine” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-08"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-08",
+  "file": "20261008-5.htm",
+  "issue": "33394",
+  "regulation": "DEMİRYOLU ARAÇLARI TİP ONAY YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261008-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21256&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "18/11/2015 tarihli ve 29536 sayılı Resmî Gazete’de yayımlanan Demiryolu Araçları Tip Onay Yönetmeliğinin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 2- (1) Bu Yönetmelik, 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 477 nci maddesinin birinci fıkrasının (f) bendi, 26/9/2011 tarihli ve 655 sayılı Ulaştırma ve Altyapı Alanına İlişkin Bazı Düzenlemeler Hakkında Kanun Hükmünde Kararnameye, 24/4/2013 tarihli ve 6461 sayılı Türkiye Demiryolu Ulaştırmasının Serbestleştirilmesi Hakkında Kanun ve 6/10/2005 tarihli ve 5408 sayılı Kanunla onaylanması uygun bulunan 9/5/1980 tarihli Uluslararası Demiryolu Taşımalarına İlişkin Sözleşme (COTIF)’ye dayanılarak hazırlanmıştır.",
+      "quote": "18/11/2015 tarihli ve 29536 sayılı Resmî Gazete’de yayımlanan Demiryolu Araçları Tip Onay Yönetmeliğinin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-08"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Tip onay belgesinin askıya alınmasının kesinleşmesi ile birlikte, 655 sayılı Kanun Hükmünde Kararnamenin 28/A maddesinin birinci fıkrasının (ğ) bendi çerçevesinde Ulaştırma Hizmetleri Düzenleme Genel Müdürü veya yetkilendirdiği personel tarafından tip onay belgesi sahibine 1.804.582 (bir milyon sekiz yüz dört bin beş yüz seksen iki) Türk lirası, tip onay belgesini onaylayan uygunluk değerlendirme kuruluşuna 902.283 (dokuz yüz iki bin iki yüz seksen üç) Türk lirası idari para cezası karar tutanağı düzenlenir.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-08"
+   }
+  ]
+ }
+]

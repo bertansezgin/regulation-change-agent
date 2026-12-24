@@ -1,0 +1,271 @@
+[
+ {
+  "day": "2026-09-26",
+  "file": "20260926-3.htm",
+  "issue": "33382",
+  "regulation": "ATATÜRK ÜNİVERSİTESİ ÖN LİSANS VE LİSANS EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260926-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23757&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "17/7/2017 tarihli ve 30126 sayılı Resmî Gazete’de yayımlanan Atatürk Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 1 inci maddesinde yer alan “Açık ve Uzaktan Eğitim ile Tıp Fakülteleri” ibaresi “Açık ve Uzaktan Öğretim Fakültesi ile Tıp Fakültesi” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Açık ve Uzaktan Eğitim ile Tıp Fakülteleri",
+      "new": "Açık ve Uzaktan Öğretim Fakültesi ile Tıp Fakültesi",
+      "quote": "17/7/2017 tarihli ve 30126 sayılı Resmî Gazete’de yayımlanan Atatürk Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 1 inci maddesinde yer alan “Açık ve Uzaktan Eğitim ile Tıp Fakülteleri” ibaresi “Açık ve Uzaktan Öğretim Fakültesi ile Tıp Fakültesi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 2 nci maddesinde yer alan “Açık ve Uzaktan Eğitim ile Tıp Fakülteleri” ibaresi “Açık ve Uzaktan Öğretim Fakültesi ile Tıp Fakültesi” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Açık ve Uzaktan Eğitim ile Tıp Fakülteleri",
+      "new": "Açık ve Uzaktan Öğretim Fakültesi ile Tıp Fakültesi",
+      "quote": "Aynı Yönetmeliğin 2 nci maddesinde yer alan “Açık ve Uzaktan Eğitim ile Tıp Fakülteleri” ibaresi “Açık ve Uzaktan Öğretim Fakültesi ile Tıp Fakültesi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (ç) bendinde yer alan “birinci derecede” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasının (ç) bendinde yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "birinci derecede",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (ç) bendinde yer alan “birinci derecede” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasında yer alan “atölye,” ibaresinden sonra gelmek üzere “stüdyo,” ibaresi eklenmiş ve aynı maddeye ikinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş, diğer fıkralar buna göre teselsül ettirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "atölye,",
+      "new": "stüdyo,",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasında yer alan “atölye,” ibaresinden sonra gelmek üzere “stüdyo,” ibaresi eklenmiş ve aynı maddeye ikinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş, diğer fıkralar buna göre teselsül ettirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "13",
+      "action": "add",
+      "place": "ikinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş",
+      "old": "",
+      "new": "(3) Çekirdek eğitim programı uygulanan, sağlık alanındaki 4 yıllık lisans programlarında kredi limiti en fazla 175 olarak uygulanabilir.",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasında yer alan “atölye,” ibaresinden sonra gelmek üzere “stüdyo,” ibaresi eklenmiş ve aynı maddeye ikinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş, diğer fıkralar buna göre teselsül ettirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasının ikinci cümlesinde yer alan “2,50’nin” ibaresi “3,00’ün”, üçüncü cümlesinde yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiş, ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasında yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının ikinci cümlesinde yer alan “…” ibaresi “…” , üçüncü cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "2,50’nin",
+      "new": "3,00’ün",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasının ikinci cümlesinde yer alan “2,50’nin” ibaresi “3,00’ün”, üçüncü cümlesinde yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiş, ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasında yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının ikinci cümlesinde yer alan “…” ibaresi “…” , üçüncü cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "2,50",
+      "new": "3,00",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasının ikinci cümlesinde yer alan “2,50’nin” ibaresi “3,00’ün”, üçüncü cümlesinde yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiş, ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasında yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "15",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(2) Yarıyıllık programlarda son sınıfın her bir yarıyılı, yıllık programlarda ise son sınıf için mezuniyetine tek dersi kalan öğrencilere, istemeleri halinde AKTS miktarına ilaveten bir ders verilir. Yıllık programlarda ilave olarak verilecek dersin yarıyıllık ders olması halinde söz konusu derslerden her bir yarıyıl için ilave bir ders verilir.",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasının ikinci cümlesinde yer alan “2,50’nin” ibaresi “3,00’ün”, üçüncü cümlesinde yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiş, ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasında yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "ve dördüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "2,50",
+      "new": "3,00",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin birinci fıkrasının ikinci cümlesinde yer alan “2,50’nin” ibaresi “3,00’ün”, üçüncü cümlesinde yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiş, ikinci fıkrası aşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasında yer alan “2,50” ibaresi “3,00” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasında yer alan “tek/üç ders sınavı,” ibaresinden sonra gelmek üzere “azamî süre sonu sınavı,” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "tek/üç ders sınavı,",
+      "new": "azamî süre sonu sınavı,",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin birinci fıkrasında yer alan “tek/üç ders sınavı,” ibaresinden sonra gelmek üzere “azamî süre sonu sınavı,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasının beşinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "29",
+      "action": "replace",
+      "place": "birinci fıkrasının beşinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Ancak öğrenciler istemeleri halinde FF alarak kaldıkları bu dersler dışındaki harf notu AA olmayan dersleri de tekrar alabilir.",
+      "quote": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasının beşinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 30 uncu maddesinin üçüncü fıkrasında yer alan “yükseltmek üzere” ibaresinden sonra gelmek üzere “ilgili dekanlığa/müdürlüğe başvurması halinde” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "add_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "yükseltmek üzere",
+      "new": "ilgili dekanlığa/müdürlüğe başvurması halinde",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin üçüncü fıkrasında yer alan “yükseltmek üzere” ibaresinden sonra gelmek üzere “ilgili dekanlığa/müdürlüğe başvurması halinde” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 31 inci maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi “öğrenci bilgi sistemi üzerinden” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "31",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "yazılı olarak",
+      "new": "öğrenci bilgi sistemi üzerinden",
+      "quote": "Aynı Yönetmeliğin 31 inci maddesinin birinci fıkrasında yer alan “yazılı olarak” ibaresi “öğrenci bilgi sistemi üzerinden” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   }
+  ]
+ },
+ {
+  "day": "2026-09-26",
+  "file": "20260926-4.htm",
+  "issue": "33382",
+  "regulation": "TÜRK HAVA KURUMU ÜNİVERSİTESİ ÖN LİSANS VE LİSANS EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260926-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=46274&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "10/5/2026 tarihli ve 33249 sayılı Resmî Gazete’de yayımlanan Türk Hava Kurumu Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 21 inci maddesinin üçüncü fıkrasının (a) bendine aşağıdaki alt bent eklenmiş, (ç) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "add",
+      "place": "üçüncü fıkrasının (a) bendine aşağıdaki alt bent eklenmiş",
+      "old": "",
+      "new": "5) Son sınıf öğrencileri ile normal öğrenim süresi içerisinde öğrenimini tamamlayamamış öğrenciler için AGNO’ya bakılmaksızın en çok 42 AKTS,",
+      "quote": "10/5/2026 tarihli ve 33249 sayılı Resmî Gazete’de yayımlanan Türk Hava Kurumu Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 21 inci maddesinin üçüncü fıkrasının (a) bendine aşağıdaki alt bent eklenmiş, (ç) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "21",
+      "action": "replace",
+      "place": "(ç) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "ç) Staj dersleri ve bitirme projeleri, bu fıkrada belirtilen dönem AKTS kredisi sınırlaması hesabına dahil edilmez.",
+      "quote": "10/5/2026 tarihli ve 33249 sayılı Resmî Gazete’de yayımlanan Türk Hava Kurumu Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 21 inci maddesinin üçüncü fıkrasının (a) bendine aşağıdaki alt bent eklenmiş, (ç) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "21",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "d) Ara sınıf öğrencisinin alttan almak zorunda olduğu dersi alması nedeniyle toplam ders yükünün üst sınırını aşacak olması durumunda kendisinin ilgili dönem ders yükü sınırı, danışmanının onayı ile en çok 2 AKTS artırılabilir.",
+      "quote": "10/5/2026 tarihli ve 33249 sayılı Resmî Gazete’de yayımlanan Türk Hava Kurumu Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinin 21 inci maddesinin üçüncü fıkrasının (a) bendine aşağıdaki alt bent eklenmiş, (ç) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin ikinci fıkrasının birinci cümlesinde yer alan “dekanlığı/müdürlüğü tarafından” ibaresi “dekanlığı/müdürlüğüne” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasının birinci cümlesinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "dekanlığı/müdürlüğü tarafından",
+      "new": "dekanlığı/müdürlüğüne",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin ikinci fıkrasının birinci cümlesinde yer alan “dekanlığı/müdürlüğü tarafından” ibaresi “dekanlığı/müdürlüğüne” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-09-26"
+   }
+  ]
+ }
+]

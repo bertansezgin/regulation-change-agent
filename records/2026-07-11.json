@@ -1,0 +1,869 @@
+[
+ {
+  "day": "2026-07-11",
+  "file": "20260711-1.htm",
+  "issue": "33307",
+  "regulation": "İSTANBUL BEYKENT ÜNİVERSİTESİ TÜRKÇE ÖĞRETİMİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34709&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "19/7/2020 tarihli ve 31190 sayılı Resmî Gazete’de yayımlanan İstanbul Beykent Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesinin birinci fıkrasının (a) bendinde yer alan “öğrencilere/yabancı uyruklu” ibaresi yürürlükten kaldırılmış ve aynı fıkranın (ç) bendinde yer alan “yabancı uyruklu” ibaresi “uluslararası” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasının (a) bendinde yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "öğrencilere/yabancı uyruklu",
+      "new": "",
+      "quote": "19/7/2020 tarihli ve 31190 sayılı Resmî Gazete’de yayımlanan İstanbul Beykent Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesinin birinci fıkrasının (a) bendinde yer alan “öğrencilere/yabancı uyruklu” ibaresi yürürlükten kaldırılmış ve aynı fıkranın (ç) bendinde yer alan “yabancı uyruklu” ibaresi “uluslararası” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "ve aynı fıkranın (ç) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "yabancı uyruklu",
+      "new": "uluslararası",
+      "quote": "19/7/2020 tarihli ve 31190 sayılı Resmî Gazete’de yayımlanan İstanbul Beykent Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezi Yönetmeliğinin 5 inci maddesinin birinci fıkrasının (a) bendinde yer alan “öğrencilere/yabancı uyruklu” ibaresi yürürlükten kaldırılmış ve aynı fıkranın (ç) bendinde yer alan “yabancı uyruklu” ibaresi “uluslararası” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (a) bendinde yer alan “yabancı uyruklulara” ibaresi “uluslararası öğrencilere” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "yabancı uyruklulara",
+      "new": "uluslararası öğrencilere",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin birinci fıkrasının (a) bendinde yer alan “yabancı uyruklulara” ibaresi “uluslararası öğrencilere” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-2.htm",
+  "issue": "33307",
+  "regulation": "İSTANBUL BEYKENT ÜNİVERSİTESİ YAZ ÖĞRETİMİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21489&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "6/4/2016 tarihli ve 29676 sayılı Resmî Gazete’de yayımlanan İstanbul Beykent Üniversitesi Yaz Öğretimi Yönetmeliğinin 1 inci maddesinde yer alan “tıp ve diş hekimliği fakülteleri hariç;” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "repeal_phrase",
+      "place": "yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "tıp ve diş hekimliği fakülteleri hariç;",
+      "new": "",
+      "quote": "6/4/2016 tarihli ve 29676 sayılı Resmî Gazete’de yayımlanan İstanbul Beykent Üniversitesi Yaz Öğretimi Yönetmeliğinin 1 inci maddesinde yer alan “tıp ve diş hekimliği fakülteleri hariç;” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "b) Eğitim-öğretimde verimliliği ve başarı imkânlarını artırmak için hazırlık, ön lisans ve lisans programları öğrencilerine, kayıtlı olunan programın cari ders planındaki derslerden başarısız oldukları, başarı notunu yükseltmek amacıyla tekrar almak istedikleri veya önceki yarıyıllara ait hiç almadıkları dersleri yaz aylarında almalarına imkân sağlamak,",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Ön lisans ve lisans öğrencileri yaz öğretiminde kayıtlı oldukları programın ders planında yer alan ve önceki yarıyıllara ait almadıkları dersleri alabilirler. Öğrenciler, başarısız oldukları dersleri tekrar edebilir, daha önce alıp başardıkları dersleri başarı notlarını yükseltmek amacıyla yeniden alabilir. Başka bir yükseköğretim kurumunda okumuş olan ve tekrar Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) kanalı ile Üniversiteye yerleşmiş öğrenciler; daha önce kayıtlı oldukları yükseköğretim kurumlarında örgün öğrenimde alınmış veya başarısız olunmuş eşdeğer dersleri AKTS değerine bakılmaksızın alabilirler.\n(3) Yatay geçiş/dikey geçiş ile kuruma kayıt olmuş öğrenciler, ağırlıklı genel not ortalaması 3,25 ve üzerinde olan öğrenciler, kayıtlı oldukları programların ders planlarındaki daha önce almadıkları derslerden ya da alıp başarısız oldukları dersleri de Üniversite bünyesinde dersin açılması halinde yaz öğretiminde alabilirler. Ancak, bu derslerin sayısı ilgili akademik yılın yaz öğretiminde üçü geçemez.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-3.htm",
+  "issue": "33307",
+  "regulation": "KIRIKKALE ÜNİVERSİTESİ ÖN LİSANS VE LİSANS EĞİTİM-ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34729&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmeliğin; a) 10 uncu maddesiyle değiştirilen 33 üncü maddenin ikinci fıkrasının (c) bendi 2026-2027 eğitim-öğretim yılı başında, b) Diğer hükümleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "26/7/2020 tarihli ve 31197 sayılı Resmî Gazete’de yayımlanan Kırıkkale Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim Yönetmeliğinin 4 üncü maddesine aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "ü) Ortak zorunlu ders: 2547 sayılı Kanunun 5 inci maddesinin birinci fıkrasının (ı) bendinde belirtilen Atatürk İlkeleri ve İnkılâp Tarihi, Türk Dili ve yabancı dil dersleri ile iş güvenliği uzmanı olabilecek mezunları yetiştiren fakültelerde iş sağlığı ve güvenliği dersini,",
+      "quote": "26/7/2020 tarihli ve 31197 sayılı Resmî Gazete’de yayımlanan Kırıkkale Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim Yönetmeliğinin 4 üncü maddesine aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin ikinci fıkrasında yer alan “on dört haftadan” ibaresi “on dört haftadan (yetmiş iş günü)” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "on dört haftadan",
+      "new": "on dört haftadan (yetmiş iş günü)",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin ikinci fıkrasında yer alan “on dört haftadan” ibaresi “on dört haftadan (yetmiş iş günü)” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) ÇAP; ilgili bölüm kurulunun isteği, ilgili birim kurulunun önerisi ve Senatonun kararıyla açılır. İstekte bulunan ön lisans öğrencilerinin, gerekli şartları taşımaları kaydıyla, kayıtlı oldukları ön lisans programına ilaveten diğer ön lisans programlarında, lisans öğrencilerinin ise kayıtlı oldukları lisans programına ilaveten diğer lisans veya ön lisans programlarında eşzamanlı olarak ÇAP izlemelerine birim yönetim kurulu kararı ile izin verilir.",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Başarı esaslı yatay geçiş başvurularında; başvuruda bulunan öğrencilerin yerleştikleri yılda almış oldukları merkezi yerleştirme puanına (özel yetenek sınavıyla öğrenci kabul eden programlarda ise yerleştikleri yılda almış oldukları özel yetenek sınavı yerleştirme puanlarına) % 90 oranında, ağırlıklı genel not ortalamalarına ise % 10 ağırlık verilerek kontenjan dâhilinde sıralama yapılır.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Süresi içinde kaydını yenilemeyenler, ders ekle/bırak haftasının sona ermesiyle birlikte, beş iş günü içinde kendi başkanlıklarına veya birimlerine başvurmak zorundadırlar. İlgili birim yönetim kurulu kararıyla, mazeretlerinin kabulüne ve kayıt yenilemelerine karar verilen öğrencilerin kayıt yenileme tarihleri belirlenerek ilgili başkanlık ile Öğrenci İşleri Daire Başkanlığına (ÖİDB) bildirilir.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 26 ncı maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "26",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Öğrenci; kayıt sildirdiği veya mezun olduğu yükseköğretim kurumlarında almış olduğu ve en az CC (veya yüzlük not sisteminde en az 60) seviyesinde başardığı derslerden muaf olmak için, eğitim-öğretimin başlamasından veya kayıt yaptırdığı tarihten itibaren beş iş günü içinde başkanlığa ya da birime başvuruda bulunur. Başvuru; bölüm kurulu tarafından veya tek diploma programı yürüten birimlerde ilgili muafiyet ve intibak komisyonu tarafından, bir defaya mahsus olmak üzere yönergeye göre değerlendirilir ve birim yönetim kurulunda karara bağlanır. Bu kararda; öğrencinin, intibakının yapıldığı ve öğrenim göreceği yarıyılı/yılı belirtilir. ÇAP ve yan dal muafiyet taleplerinde bir defaya mahsus olmak şartı uygulanmaz. Kayıtlı olduğu program ile ilgili işyerlerinde çalışanlar, stajdan muaf olmak için kayıt yaptırdığı tarihten itibaren beş iş günü içerisinde, eğitim sürecinde çalışmaya başladıysa, çalışmaya başlamasından itibaren beş iş günü içerisinde başkanlığa başvuruda bulunur. Başvuru; bölüm kurulu tarafından değerlendirilir ve birim yönetim kurulunda karara bağlanır.",
+      "quote": "Aynı Yönetmeliğin 26 ncı maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "26",
+      "action": "repeal",
+      "place": "üçüncü fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 26 ncı maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin üçüncü fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 29 uncu maddesinin ikinci fıkrasının sonuna aşağıdaki cümleler eklenmiştir.",
+    "changes": [
+     {
+      "article": "29",
+      "action": "add",
+      "place": "ikinci fıkrasının sonuna aşağıdaki cümleler eklenmiştir",
+      "old": "",
+      "new": "Devam durumu, öğretim elemanları tarafından derslerde yapılacak ve kayıt altına alınacak yoklamalarla belirlenir. Öğrenci, aldığı derslere ait devam durumunu takip etmekle yükümlüdür.",
+      "quote": "Aynı Yönetmeliğin 29 uncu maddesinin ikinci fıkrasının sonuna aşağıdaki cümleler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 30 uncu maddesinin yedinci fıkrası yürürlükten kaldırılmış ve sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "repeal",
+      "place": "yedinci fıkrası yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin yedinci fıkrası yürürlükten kaldırılmış ve sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "30",
+      "action": "replace",
+      "place": "ve sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(8) Her türlü sınava ait sınav evrakı, birim yönetim kurullarının belirleyeceği esaslara göre iki yıl süre ile ilgili öğretim elemanı tarafından muhafaza edilir. Öğretim elemanının herhangi bir sebeple Üniversiteden ayrılması durumunda sınav evrakları bölüm başkanlığına veya birime tutanakla teslim edilir.",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin yedinci fıkrası yürürlükten kaldırılmış ve sekizinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 31 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "31",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 31- (1) Bir dersin ara sınavlarına girebilmek için; ders kaydını yaptırmış olmak ve ilgili öğretim elemanı tarafından dönem başında ilan edilen hususları yerine getirmiş olmak gerekir.\n(2) Bir dersin yarıyıl/yıl sonu sınavına girebilmek için; devam zorunluluğunu yerine getirmiş olmak gerekir.\n(3) Bütünleme sınavına girebilmek için; yarıyıl/yıl sonu sınavına girme şartlarını yerine getirmiş olmak gerekir.\n(4) Öğrenci tüm sınavlarda, öğrenci kimlik kartını yanında bulundurmak ve gerekli durumlarda, ders sorumlusu tarafından önceden duyurulmak kaydıyla sınavla ilgili diğer gereklilikleri yerine getirmek zorundadır.",
+      "quote": "Aynı Yönetmeliğin 31 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 33 üncü maddesinin ikinci fıkrasının (c) bendi, dördüncü fıkrasının (a) bendi, beşinci fıkrasının (ç) bendi ve altıncı fıkrasının (b) ve (g) bentleri aşağıdaki şekilde değiştirilmiş ve altıncı fıkrasının (ç) bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "33",
+      "action": "replace",
+      "place": "ikinci fıkrasının (c) bendi, dördüncü fıkrasının (a) bendi, beşinci fıkrasının (ç) bendi ve altıncı fıkrasının (b) ve (g) bentleri aşağıdaki şekilde değiştirilm",
+      "old": "",
+      "new": "c) Yarıyıl/yıl sonu sınavları, derslerin akademik takvimdeki bitiş tarihinden sonra yapılır.",
+      "quote": "Aynı Yönetmeliğin 33 üncü maddesinin ikinci fıkrasının (c) bendi, dördüncü fıkrasının (a) bendi, beşinci fıkrasının (ç) bendi ve altıncı fıkrasının (b) ve (g) bentleri aşağıdaki şekilde değiştirilmiş ve altıncı fıkrasının (ç) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "33",
+      "action": "repeal",
+      "place": "ve altıncı fıkrasının (ç) bendi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 33 üncü maddesinin ikinci fıkrasının (c) bendi, dördüncü fıkrasının (a) bendi, beşinci fıkrasının (ç) bendi ve altıncı fıkrasının (b) ve (g) bentleri aşağıdaki şekilde değiştirilmiş ve altıncı fıkrasının (ç) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": null
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 34 üncü maddesinin on üçüncü fıkrası yürürlükten kaldırılmış ve aynı maddenin on dördüncü, on beşinci ve on altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "34",
+      "action": "repeal",
+      "place": "on üçüncü fıkrası yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 34 üncü maddesinin on üçüncü fıkrası yürürlükten kaldırılmış ve aynı maddenin on dördüncü, on beşinci ve on altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "34",
+      "action": "replace",
+      "place": "on dördüncü, on beşinci ve on altıncı fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(14) M (muaf); daha önce başka bir birim veya kurumda alınıp başarılan ve eş değerliği ilgili bölüm kurulunun önerisi üzerine ilgili birim yönetim kurulunca onaylanan dersler için verilen işarettir. M işareti verilen dersler ortalama hesaplamalarına katılmaz. Başarı notu alınarak muaf olunan dersler, ortalama hesaplamalarına katılır. Tekrar edilen muaf derste son alınan not geçerlidir.\n(15) Geçerli özrü olmadan sınava katılmayan, ödev veya projesini/performans çalışmasını zamanında teslim etmeyen, sınavlarda kopya çeken, kopya çekilmesine yardım eden veya kopya çekmeye teşebbüs eden öğrenciye 0 (sıfır) puan/FF notu verilir ve durum başkanlığa/birime yazılı olarak bildirilir. Bu durumda 2547 sayılı Kanun hükümleri uygulanır.\n(16) Sınavlarda sınav düzenini bozan, sınav kurallarına uymayan, kopya çeken, kopya çekilmesine yardım eden veya kopya çekmeye teşebbüs eden öğrenciler sınav salonundan çıkarılır. Durum görevlilerce bir tutanakla tespit edilerek başkanlığa veya birime yazılı olarak bildirilir.",
+      "quote": "Aynı Yönetmeliğin 34 üncü maddesinin on üçüncü fıkrası yürürlükten kaldırılmış ve aynı maddenin on dördüncü, on beşinci ve on altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 38 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin altıncı fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "38",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Bu Yönetmelikte belirtilen şartları yerine getiren ve kayıtlı bulunduğu eğitim-öğretim programını başarıyla tamamlayan öğrencinin, mezuniyet işlemleri ilgili başkanlık/birim tarafından başlatılır.",
+      "quote": "Aynı Yönetmeliğin 38 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin altıncı fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "38",
+      "action": "repeal",
+      "place": "altıncı fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 38 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin altıncı fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 39 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "39",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 39- (1) Öğrenimlerini normal süresi içinde tamamlayan ve disiplin cezası almamış öğrencilerden; genel not ortalamaları 3.00-3.49 arasında olanlar onur, 3.50-4.00 arasında olanlar yüksek onur öğrencileridir ve durumları diplomalarında belirtilir.",
+      "quote": "Aynı Yönetmeliğin 39 uncu maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 42 nci maddesinin birinci fıkrasının (d) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "42",
+      "action": "replace",
+      "place": "birinci fıkrasının (d) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "d) 2547 sayılı Kanuna göre öğrencilik sıfatını kaldırmayan veya öğrenciliğini engellemeyen ya da kayıtlı olduğu programın türü (örgün, uzaktan eğitim ve benzeri) eğitim ve öğretim gerekliliklerine engel olmayan mahkûmiyet hali.",
+      "quote": "Aynı Yönetmeliğin 42 nci maddesinin birinci fıkrasının (d) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 44 üncü maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "44",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Öğrencilerin disiplin iş ve işlemleri; 2547 sayılı Kanunun 54 üncü maddesi hükümlerine göre yürütülür.",
+      "quote": "Aynı Yönetmeliğin 44 üncü maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-4.htm",
+  "issue": "33307",
+  "regulation": "NECMETTİN ERBAKAN ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40237&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "25/6/2023 tarihli ve 32232 sayılı Resmî Gazete’de yayımlanan Necmettin Erbakan Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (s) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (s) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "s) Yarıyıl sonu: Güz ve bahar yarıyıllarından oluşan, her akademik yıl için Senato tarafından belirlenen ve onaylanan akademik takvimde bütünleme notlarının sisteme son giriş tarihini; bahar yarıyılında azami süresini tamamlayan ve yalnızca tez savunma sınavına girecek öğrenciler için ise, tez savunma sınavına son giriş tarihi olan temmuz ayının son iş gününü,",
+      "quote": "25/6/2023 tarihli ve 32232 sayılı Resmî Gazete’de yayımlanan Necmettin Erbakan Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (s) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrasının dördüncü cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace",
+      "place": "ikinci fıkrasının dördüncü cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Sağlık alanlarında tezli yüksek lisans programının içeriği ve öğrenci yeterliği göz önünde bulundurularak bilim/anabilim dalı kurulunun önerisi ve enstitü yönetim kurulu kararı ile 27 krediden az olmamak üzere ders ve seminer sayıları artırılabilir.",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrasının dördüncü cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 25 inci maddesinin ikinci fıkrasının üçüncü cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "25",
+      "action": "replace",
+      "place": "ikinci fıkrasının üçüncü cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Sağlık alanlarında doktora programının içeriği ve öğrenci yeterliği göz önünde bulundurularak bilim/anabilim dalı kurulunun önerisi ve enstitü yönetim kurulu kararı ile 30 krediden az olmamak üzere ders ve seminer sayıları artırılabilir.",
+      "quote": "Aynı Yönetmeliğin 25 inci maddesinin ikinci fıkrasının üçüncü cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-31.htm",
+  "issue": "33307",
+  "regulation": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2018/5)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-31.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihini takip eden otuzuncu gün yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "16/4/2018 tarihli ve 30393 sayılı Resmî Gazete'de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2018/5)’in 1 inci maddesinde yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-32.htm",
+  "issue": "33307",
+  "regulation": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2018/7)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-32.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihini takip eden otuzuncu gün yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "3/5/2018 tarihli ve 30410 sayılı Resmî Gazete’de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2018/7)’in 1 inci maddesinde yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-33.htm",
+  "issue": "33307",
+  "regulation": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2018/8)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-33.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihini takip eden otuzuncu gün yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "16/9/2018 tarihli ve 30537 sayılı Resmî Gazete’de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2018/8)’in 1 inci maddesinde yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-34.htm",
+  "issue": "33307",
+  "regulation": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2018/10)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-34.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihini takip eden otuzuncu gün yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "13/6/2018 tarihli ve 30450 sayılı Resmî Gazete’de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2018/10)’in 1 inci maddesinde yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-35.htm",
+  "issue": "33307",
+  "regulation": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2019/6)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-35.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihini takip eden otuzuncu gün yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "3/9/2019 tarihli ve 30877 sayılı Resmî Gazete’de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2019/6)’in 1 inci maddesinde yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 2 nci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "repeal",
+      "place": "ikinci fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Tebliğin 2 nci maddesinin ikinci fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-36.htm",
+  "issue": "33307",
+  "regulation": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2020/1)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-36.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihini takip eden otuzuncu gün yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "22/2/2020 tarihli ve 31047 sayılı Resmî Gazete’de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2020/1)’in 1 inci maddesinde yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin Ek-2’sinde yer alan “2B- İhracatçı-Üretici Bilgi Formu (7007.19.80.00.15 GTİP’li eşyanın güneş paneli üretiminde kullanılmaya mahsus olanları için, güneş paneli üretimine ilişkin kapasite raporunun sunulması halinde 2B-İhracatçı-Üretici Bilgi Formu aranmaz.)” ibaresi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace",
+      "place": "aynı tebliğin ek-2’sinde yer alan “…” ibaresi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "2B-İhracatçı-Üretici Bilgi Formu",
+      "quote": "Aynı Tebliğin Ek-2’sinde yer alan “2B- İhracatçı-Üretici Bilgi Formu (7007.19.80.00.15 GTİP’li eşyanın güneş paneli üretiminde kullanılmaya mahsus olanları için, güneş paneli üretimine ilişkin kapasite raporunun sunulması halinde 2B-İhracatçı-Üretici Bilgi Formu aranmaz.)” ibaresi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-37.htm",
+  "issue": "33307",
+  "regulation": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2020/6)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-37.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihini takip eden otuzuncu gün yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "8/5/2020 tarihli ve 31121 sayılı Resmî Gazete'de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2020/6)’in 1 inci maddesinde yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-38.htm",
+  "issue": "33307",
+  "regulation": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2025/1)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-38.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihini takip eden otuzuncu gün yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "11/1/2025 tarihli ve 32779 sayılı Resmî Gazete’sde yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2025/1)’in 1 inci maddesinde yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-39.htm",
+  "issue": "33307",
+  "regulation": "İTHALATTA GÖZETİM UYGULANMASINA İLİŞKİN TEBLİĞ (TEBLİĞ NO: 2025/9)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-39.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42662&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihini takip eden otuzuncu gün yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "19/9/2025 tarihli ve 33022 sayılı Resmî Gazete’de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2025/9)’in 1 inci maddesinde yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-40.htm",
+  "issue": "33307",
+  "regulation": "İTHALATTA GÖZETİM UYGULANMASINA İLİŞKİN TEBLİĞ (TEBLİĞ NO: 2026/29)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-40.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=44980&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2026/29)’in Ek-2’sinde yer alan “2B-İhracatçı-Üretici Bilgi Formu” ibaresi “2B-İhracatçı-Üretici Bilgi Formu (Hayvan yatağı üretiminde kullanılmaya mahsus olanlar için, hayvan yatağı üretimine ilişkin kapasite raporunun sunulması halinde 2B-İhracatçı-Üretici Bilgi Formu aranmaz.)” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace_phrase",
+      "place": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı resmî gazete’de yayımlanan tebliğ (tebliğ no: 2026/29)’in ek-2’sinde yer alan “…” ibaresi “…” şeklinde deği",
+      "old": "2B-İhracatçı-Üretici Bilgi Formu",
+      "new": "2B-İhracatçı-Üretici Bilgi Formu (Hayvan yatağı üretiminde kullanılmaya mahsus olanlar için, hayvan yatağı üretimine ilişkin kapasite raporunun sunulması halinde 2B-İhracatçı-Üretici Bilgi Formu aranmaz.)",
+      "quote": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2026/29)’in Ek-2’sinde yer alan “2B-İhracatçı-Üretici Bilgi Formu” ibaresi “2B-İhracatçı-Üretici Bilgi Formu (Hayvan yatağı üretiminde kullanılmaya mahsus olanlar için, hayvan yatağı üretimine ilişkin kapasite raporunun sunulması halinde 2B-İhracatçı-Üretici Bilgi Formu aranmaz.)” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-53.htm",
+  "issue": "33307",
+  "regulation": "TELSİZ EKİPMANLARININ İTHALAT DENETİMİ TEBLİĞİ (ÜRÜN GÜVENLİĞİ VE DENETİMİ: 2026/8)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-53.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42876&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Telsiz Ekipmanlarının İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/8)’nin Ek-1’indeki tabloda bulunan “8517.62.00.90.00-Diğerleri (akıllı kol saatleri ve kablosuz bluetooth kulaklıkları)” satırı “8517.62.00.90.11-Akıllı Saatler” şeklinde değiştirilmiş, aynı tabloya “8518.30.00.90.11-Kablosuz Kulaklıklar” satırı eklenmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace_phrase",
+      "place": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı resmî gazete’de yayımlanan tebliği (ürün güvenliği ve denetimi: 2026/8)’nin ek-1’indeki tabloda bulunan “…”",
+      "old": "8517.62.00.90.00-Diğerleri (akıllı kol saatleri ve kablosuz bluetooth kulaklıkları)",
+      "new": "8517.62.00.90.11-Akıllı Saatler",
+      "quote": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Telsiz Ekipmanlarının İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/8)’nin Ek-1’indeki tabloda bulunan “8517.62.00.90.00-Diğerleri (akıllı kol saatleri ve kablosuz bluetooth kulaklıkları)” satırı “8517.62.00.90.11-Akıllı Saatler” şeklinde değiştirilmiş, aynı tabloya “8518.30.00.90.11-Kablosuz Kulaklıklar” satırı eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "annex",
+      "action": "add_phrase",
+      "place": "aynı tabloya “…” satırı eklenmiştir",
+      "old": "",
+      "new": "8518.30.00.90.11-Kablosuz Kulaklıklar",
+      "quote": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Telsiz Ekipmanlarının İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/8)’nin Ek-1’indeki tabloda bulunan “8517.62.00.90.00-Diğerleri (akıllı kol saatleri ve kablosuz bluetooth kulaklıkları)” satırı “8517.62.00.90.11-Akıllı Saatler” şeklinde değiştirilmiş, aynı tabloya “8518.30.00.90.11-Kablosuz Kulaklıklar” satırı eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-54.htm",
+  "issue": "33307",
+  "regulation": "CE” İşareti Taşıması Gereken Bazı Ürünlerin İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/9)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-54.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan “CE” İşareti Taşıması Gereken Bazı Ürünlerin İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/9)’nin Ek-2’sindeki tabloda 238 sıra numaralı satırdan sonra gelmek üzere “8536.50.80.00.10 - Hareket algılama özelliği olanlar – LVD” satırı eklenmiş ve diğer satırlar buna göre teselsül ettirilmiş, mevcut 240 sıra numaralı satırda bulunan “Ev tipi anahtarlar” ibaresi “Ev tipi anahtarlar (Hareket algılama özelliği olanlar hariç)” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "add_phrase",
+      "place": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı resmî gazete’de yayımlanan tebliği (ürün güvenliği ve denetimi: 2026/9)’nin ek-2’sindeki tabloda 238 sıra n",
+      "old": "",
+      "new": "8536.50.80.00.10 - Hareket algılama özelliği olanlar – LVD",
+      "quote": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan “CE” İşareti Taşıması Gereken Bazı Ürünlerin İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/9)’nin Ek-2’sindeki tabloda 238 sıra numaralı satırdan sonra gelmek üzere “8536.50.80.00.10 - Hareket algılama özelliği olanlar – LVD” satırı eklenmiş ve diğer satırlar buna göre teselsül ettirilmiş, mevcut 240 sıra numaralı satırda bulunan “Ev tipi anahtarlar” ibaresi “Ev tipi anahtarlar (Hareket algılama özelliği olanlar hariç)” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-55.htm",
+  "issue": "33307",
+  "regulation": "OYUNCAKLARIN İTHALAT DENETİMİ TEBLİĞİ (ÜRÜN GÜVENLİĞİ VE DENETİMİ: 2026/10)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-55.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42882&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Oyuncakların İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/10)’nin Ek-1’i aşağıdaki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-56.htm",
+  "issue": "33307",
+  "regulation": "TÜKETİCİ ÜRÜNLERİNİN İTHALAT DENETİMİ TEBLİĞİ (ÜRÜN GÜVENLİĞİ VE DENETİMİ: 2026/12)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-56.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42886&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Tüketici Ürünlerinin İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/12)’nin Ek-1’indeki tabloda 3 sıra numaralı satırda bulunan “3215.90.70.00.19” ibaresi “3215.90.70.00.12” şeklinde, aynı satırda bulunan “Diğerleri” ibaresi “Dövme Mürekkepleri” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace_phrase",
+      "place": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı resmî gazete’de yayımlanan tebliği (ürün güvenliği ve denetimi: 2026/12)’nin ek-1’indeki tabloda 3 sıra num",
+      "old": "3215.90.70.00.19",
+      "new": "3215.90.70.00.12",
+      "quote": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Tüketici Ürünlerinin İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/12)’nin Ek-1’indeki tabloda 3 sıra numaralı satırda bulunan “3215.90.70.00.19” ibaresi “3215.90.70.00.12” şeklinde, aynı satırda bulunan “Diğerleri” ibaresi “Dövme Mürekkepleri” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-57.htm",
+  "issue": "33307",
+  "regulation": "ANNE VE BEBEK ÜRÜNLERİNİN İTHALAT DENETİMİ TEBLİĞİ (ÜRÜN GÜVENLİĞİ VE DENETİMİ: 2026/17)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-57.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42898&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Anne ve Bebek Ürünlerinin İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/17)’nin Ek-2’sindeki tabloda 54 sıra numaralı satırda bulunan “9503.00.49.00.00” ibaresi “9503.00.49.00.11” şeklinde, aynı satırda bulunan “Diğerleri” ibaresi “Hayvanları ve insan dışı yaratıkları tasvir eden oyuncaklar” şeklinde, 55 sıra numaralı satırda bulunan “9503.00.95.00.00” ibaresi “9503.00.95.00.11” şeklinde, aynı satırda bulunan “Plastik maddelerden olanlar” ibaresi “Oyuncaklar” şeklinde, 56 sıra numaralı satırda bulunan “9503.00.99.00.00” ibaresi “9503.00.99.00.11” şeklinde, aynı satırda bulunan “Diğerleri” ibaresi “Oyuncaklar” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace_phrase",
+      "place": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı resmî gazete’de yayımlanan tebliği (ürün güvenliği ve denetimi: 2026/17)’nin ek-2’sindeki tabloda 54 sıra n",
+      "old": "9503.00.49.00.00",
+      "new": "9503.00.49.00.11",
+      "quote": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Anne ve Bebek Ürünlerinin İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/17)’nin Ek-2’sindeki tabloda 54 sıra numaralı satırda bulunan “9503.00.49.00.00” ibaresi “9503.00.49.00.11” şeklinde, aynı satırda bulunan “Diğerleri” ibaresi “Hayvanları ve insan dışı yaratıkları tasvir eden oyuncaklar” şeklinde, 55 sıra numaralı satırda bulunan “9503.00.95.00.00” ibaresi “9503.00.95.00.11” şeklinde, aynı satırda bulunan “Plastik maddelerden olanlar” ibaresi “Oyuncaklar” şeklinde, 56 sıra numaralı satırda bulunan “9503.00.99.00.00” ibaresi “9503.00.99.00.11” şeklinde, aynı satırda bulunan “Diğerleri” ibaresi “Oyuncaklar” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-07-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-07-11",
+  "file": "20260711-58.htm",
+  "issue": "33307",
+  "regulation": "MAKİNALARIN İTHALAT DENETİMİ TEBLİĞİ (ÜRÜN GÜVENLİĞİ VE DENETİMİ: 2026/32)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260711-58.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42911&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ 1/1/2026 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Makinaların İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/32)’nin Ek-2/A’sındaki tabloda bulunan 8 sıra numaralı satır yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "repeal",
+      "place": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı resmî gazete’de yayımlanan tebliği (ürün güvenliği ve denetimi: 2026/32)’nin ek-2/a’sındaki tabloda bulunan",
+      "old": "",
+      "new": "",
+      "quote": "31/12/2025 tarihli ve 33124 dördüncü mükerrer sayılı Resmî Gazete’de yayımlanan Makinaların İthalat Denetimi Tebliği (Ürün Güvenliği ve Denetimi: 2026/32)’nin Ek-2/A’sındaki tabloda bulunan 8 sıra numaralı satır yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-01-01"
+   }
+  ]
+ }
+]

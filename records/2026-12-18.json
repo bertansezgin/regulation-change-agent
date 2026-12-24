@@ -1,0 +1,469 @@
+[
+ {
+  "day": "2026-12-18",
+  "file": "20261218-2.htm",
+  "issue": "33464",
+  "regulation": "TAHIL TOHUMU SERTİFİKASYONU VE PAZARLAMASI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=45074&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "17/3/2026 tarihli ve 33199 sayılı Resmî Gazete’de yayımlanan Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinin 5 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(14) Tohumluk üretim beyannamesinde yer alan bilgiler ile Bakanlık bilgi sistemlerindeki bilgilerin uyumlu olması zorunludur.",
+      "quote": "17/3/2026 tarihli ve 33199 sayılı Resmî Gazete’de yayımlanan Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinin 5 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin üçüncü fıkrasının (d) bendinde yer alan “beyannamesinde yer alan bilgilere göre” ibaresi “beyannamesinin verilmesi esnasında Bakanlık bilgi sistemleri üzerinden ve” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasının (d) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "beyannamesinde yer alan bilgilere göre",
+      "new": "beyannamesinin verilmesi esnasında Bakanlık bilgi sistemleri üzerinden ve",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin üçüncü fıkrasının (d) bendinde yer alan “beyannamesinde yer alan bilgilere göre” ibaresi “beyannamesinin verilmesi esnasında Bakanlık bilgi sistemleri üzerinden ve” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin “Tarla Kontrol Standartları” başlıklı Ek-6’sının 3 üncü maddesinde yer alan tablonun “Ön bitki şartı” başlıklı sütununun birinci satırı aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace",
+      "place": "yer alan tablonun “…” başlıklı sütununun birinci satırı aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Bu gruba ait bitki türlerinden sonra aynı grupta yer alan farklı bir tür ekilecekse en az bir yıl, aynı tür ekilecekse en az iki yıl ilgili türün ekilmemiş olması gerekir.",
+      "quote": "Aynı Yönetmeliğin “Tarla Kontrol Standartları” başlıklı Ek-6’sının 3 üncü maddesinde yer alan tablonun “Ön bitki şartı” başlıklı sütununun birinci satırı aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-18",
+  "file": "20261218-3.htm",
+  "issue": "33464",
+  "regulation": "TİCARET BAKANLIĞI TAŞRA TEŞKİLATI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39272&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "11/1/2022 tarihli ve 31716 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmeliğin EK-1’inde yer alan “TİCARET BAKANLIĞI GÜMRÜK VE DIŞ TİCARET BÖLGE MÜDÜRLÜKLERİ VE BAĞLI BİRİMLERİ” başlıklı tablonun “EGE GÜMRÜK VE DIŞ TİCARET BÖLGE MÜDÜRLÜĞÜ İzmir” satırının “ÜRÜN GÜVENLİĞİ DENETİMLERİ GRUP BAŞKANLIKLARI” sütununa “Denizli Ürün Güvenliği Denetimleri Grup Başkanlığı” satırından sonra gelmek üzere aşağıdaki satır eklenmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "add",
+      "place": "11/1/2022 tarihli ve 31716 sayılı resmî gazete’de yayımlanan yönetmeliğin ek-1’inde yer alan “…” başlıklı tablonun “…” satırının “…” sütununa “…” satırından son",
+      "old": "",
+      "new": "Afyonkarahisar Ürün Güvenliği Denetimleri Grup Başkanlığı",
+      "quote": "11/1/2022 tarihli ve 31716 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığı Taşra Teşkilatı Hakkında Yönetmeliğin EK-1’inde yer alan “TİCARET BAKANLIĞI GÜMRÜK VE DIŞ TİCARET BÖLGE MÜDÜRLÜKLERİ VE BAĞLI BİRİMLERİ” başlıklı tablonun “EGE GÜMRÜK VE DIŞ TİCARET BÖLGE MÜDÜRLÜĞÜ İzmir” satırının “ÜRÜN GÜVENLİĞİ DENETİMLERİ GRUP BAŞKANLIKLARI” sütununa “Denizli Ürün Güvenliği Denetimleri Grup Başkanlığı” satırından sonra gelmek üzere aşağıdaki satır eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-18",
+  "file": "20261218-4.htm",
+  "issue": "33464",
+  "regulation": "TİCARET BAKANLIĞI YER DEĞİŞTİRME YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38592&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "11/5/2021 tarihli ve 31481 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığı Yer Değiştirme Yönetmeliğinin EK-3’ünde yer alan cetvelin “İKİNCİ HİZMET BÖLGESİ” tablosuna aşağıdaki satır eklenmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "add",
+      "place": "11/5/2021 tarihli ve 31481 sayılı resmî gazete’de yayımlanan yönetmeliğinin ek-3’ünde yer alan cetvelin “…” tablosuna aşağıdaki satır eklenmiştir",
+      "old": "",
+      "new": "13\nAfyonkarahisar Ürün Güvenliği Denetimleri Grup Başkanlığı\n7\nAfyonkarahisar\nEGE (İZMİR)",
+      "quote": "11/5/2021 tarihli ve 31481 sayılı Resmî Gazete’de yayımlanan Ticaret Bakanlığı Yer Değiştirme Yönetmeliğinin EK-3’ünde yer alan cetvelin “İKİNCİ HİZMET BÖLGESİ” tablosuna aşağıdaki satır eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-18",
+  "file": "20261218-5.htm",
+  "issue": "33464",
+  "regulation": "ORMAN ÜRÜNLERİNİN SATIŞ USUL VE ESASLARI HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38740&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "25/6/2021 tarihli ve 31522 sayılı Resmî Gazete’de yayımlanan Orman Ürünlerinin Satış Usul ve Esasları Hakkında Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (h) bendinde yer alan “talaş odunu” ibaresinden sonra gelmek üzere “ile bu fabrika ve tesislerle bunlara tahsis edilmiş ürünleri bu fabrika ve tesislere taşıması koşuluyla üretim yapacak olan, fabrika ve tesislerin teklif ettiği, Genel Müdürlüğün uygun gördüğü tedarikçilere genç meşcerelerdeki dikili ağaçlar” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "add_phrase",
+      "place": "birinci fıkrasının (h) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "talaş odunu",
+      "new": "ile bu fabrika ve tesislerle bunlara tahsis edilmiş ürünleri bu fabrika ve tesislere taşıması koşuluyla üretim yapacak olan, fabrika ve tesislerin teklif ettiği, Genel Müdürlüğün uygun gördüğü tedarikçilere genç meşcerelerdeki dikili ağaçlar",
+      "quote": "25/6/2021 tarihli ve 31522 sayılı Resmî Gazete’de yayımlanan Orman Ürünlerinin Satış Usul ve Esasları Hakkında Yönetmeliğin 9 uncu maddesinin birinci fıkrasının (h) bendinde yer alan “talaş odunu” ibaresinden sonra gelmek üzere “ile bu fabrika ve tesislerle bunlara tahsis edilmiş ürünleri bu fabrika ve tesislere taşıması koşuluyla üretim yapacak olan, fabrika ve tesislerin teklif ettiği, Genel Müdürlüğün uygun gördüğü tedarikçilere genç meşcerelerdeki dikili ağaçlar” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-18",
+  "file": "20261218-7.htm",
+  "issue": "33464",
+  "regulation": "GELİR VERGİSİ GENEL TEBLİĞİ (SERİ NO: 309)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34002&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "3/12/2019 tarihli ve 30967 sayılı Resmî Gazete’de yayımlanan Gelir Vergisi Genel Tebliği (Seri No: 309)’nin 1 inci maddesinin ikinci fıkrasında yer alan “elde eden” ibaresinden sonra gelmek üzere “veya taksi ile yolcu taşımacılığı faaliyetinde bulunarak bu faaliyetlerinden kaynaklanan hasılatlarının tamamını taksi mali cihazla tespit ve belgelendirmek suretiyle elde eden” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "add_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "elde eden",
+      "new": "veya taksi ile yolcu taşımacılığı faaliyetinde bulunarak bu faaliyetlerinden kaynaklanan hasılatlarının tamamını taksi mali cihazla tespit ve belgelendirmek suretiyle elde eden",
+      "quote": "3/12/2019 tarihli ve 30967 sayılı Resmî Gazete’de yayımlanan Gelir Vergisi Genel Tebliği (Seri No: 309)’nin 1 inci maddesinin ikinci fıkrasında yer alan “elde eden” ibaresinden sonra gelmek üzere “veya taksi ile yolcu taşımacılığı faaliyetinde bulunarak bu faaliyetlerinden kaynaklanan hasılatlarının tamamını taksi mali cihazla tespit ve belgelendirmek suretiyle elde eden” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 2- (1) 7587 sayılı Kanunun 5 inci maddesiyle değiştirilen Gelir Vergisi Kanununun 113 üncü maddesi aşağıdaki gibidir:\nHasılat Esaslı Kazanç Tespiti:\nMadde 113- Şehir içi yolcu taşımacılığı faaliyetinde bulunan ve bu faaliyetlerinden kaynaklanan hasılatlarının tamamını elektronik ücret toplama sistemleri aracılığıyla elde eden mükelleflerin talep etmeleri hâlinde söz konusu faaliyetlerinden elde ettikleri gayrisafi hasılatlarının (25/10/1984 tarihli ve 3065 sayılı Katma Değer Vergisi Kanununun 38 inci maddesi kapsamında hasılat esaslı vergilendirme usulüne göre vergilendirilen mükellefler için hesapladıkları katma değer vergisi dâhil tutarın) %10’u bu faaliyetlerine ilişkin vergiye tabi kazanç olarak esas alınır. Vergiye tabi kazancın bu suretle tespitinde ilgili faaliyete ilişkin giderler dikkate alınmaz ve bu kazanca herhangi bir indirim veya istisna uygulanmaz.\nTaksi ile yolcu taşımacılığı faaliyetinde bulunanlardan bu faaliyetlerinden kaynaklanan hasılatlarının tamamını, elektronik ücret toplama sistemleri aracılığı olmaksızın, kullanma zorunluluğu getirilen taksi mali cihazla tespit ve belgelendirmek suretiyle elde edenler de talep etmeleri hâlinde, birinci fıkraya göre tespit edilen kazançları üzerinden vergilendirilir. Bu kapsama girenler, talep tarihini takip eden yılın başından itibaren hasılat esaslı kazanç tespit usulünden en fazla üç yıl süreyle yararlanabilir.\nKazançları bu madde kapsamında tespit edilenlerin;\na) Bu faaliyetlerine ilişkin gider veya maliyetleri, vergiye tabi diğer kazanç veya iratlarının tespitinde dikkate alınmaz.\nb) Bu kazançları dışındaki beyana tabi diğer kazanç veya iratları hakkında bu madde hükümleri uygulanmaz.\nc) İki yıl geçmedikçe bu usulden çıkmaları mümkün değildir.\n4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun 353 üncü maddesinin birinci ve ikinci fıkrası hükümleri uyarınca bir takvim yılı içinde iki kez ceza kesilen mükellefler, cezanın kesildiği ve takip eden iki takvim yılına ait kazançları için bu madde hükümlerinden yararlanamaz.\nBu madde hükümleri kurumlar vergisi mükellefleri hakkında da uygulanır.\nCumhurbaşkanı, birinci fıkrada yer alan oranı iki katına kadar artırmaya, birinci fıkra kapsamına girenler bakımından yarısına kadar indirmeye, kanuni oranına getirmeye; Hazine ve Maliye Bakanlığı, maddenin uygulanmasına ilişkin usul ve esasları belirlemeye yetkilidir.",
+      "quote": "Aynı Tebliğin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "review"
+     }
+    ],
+    "from": "2026-12-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 3- (1) Hasılat esaslı kazanç tespiti uygulamasından, şehir içi yolcu taşımacılığı faaliyetinde bulunan ve bu faaliyetlerinden kaynaklanan hasılatlarının tamamını elektronik ücret toplama sistemleri aracılığıyla elde eden veya taksi ile yolcu taşımacılığı faaliyetinde bulunarak bu faaliyetlerinden kaynaklanan hasılatlarının tamamını taksi mali cihazla tespit ve belgelendirmek suretiyle elde eden gelir veya kurumlar vergisi mükelleflerinden bu hususta talepte bulunanlar yararlanabileceklerdir.\n(2) Hasılat esaslı kazanç tespiti uygulamasından faydalanılabilmesi için;\na) 193 sayılı Kanunun 113 üncü maddesi kapsamındaki faaliyetlerden kaynaklanan hasılatın tamamının elektronik ücret toplama sistemleri aracılığıyla veya taksi mali cihazla tespit ve belgelendirmek suretiyle elde edilmesi,\nb) Gelir veya kurumlar vergisi yönünden bağlı olunan vergi dairesine uygulamadan yararlanma hususunda yazılı olarak talepte bulunulması,\nşarttır. Bu bağlamda, şehir içi yolcu taşımacılığı veya taksi ile yolcu taşımacılığı faaliyetinde bulunan mükelleflerin bu faaliyetlerinden kaynaklanan hasılatlarının tamamının elektronik ücret toplama sistemi aracılığıyla veya taksi mali cihazla tespit ve belgelendirmek suretiyle elde edilmemesi durumunda, bu uygulamadan faydalanılamayacağı tabiidir.\nÖrnek 1: Bay (A), özel halk otobüsü ile şehir içi yolcu taşımacılığı faaliyetinde bulunmaktadır. Bay (A), bu faaliyetinden kaynaklanan hasılatının bir kısmını elektronik ücret toplama sistemleri aracılığıyla, diğer kısmını ise yolculardan nakden tahsil etmektedir. Buna göre, şehir içi yolcu taşıma faaliyetinden kaynaklanan hasılatının tamamını elektronik ücret toplama sistemi aracılığı ile elde etmeyen Bay (A)’nın, bu faaliyetine ilişkin olarak hasılat esaslı kazanç tespiti uygulamasından yararlanması mümkün değildir.\n(3) Taksi ile yolcu taşımacılığı faaliyetinde bulunan ve hasılat esaslı kazanç tespit uygulamasından faydalanmak isteyen mükellefler, hasılat esaslı kazanç tespit usulünden en fazla üç yıl süreyle yararlanabilirler.\nÖrnek 2: Bay (B), taksi ile yolcu taşımacılığı faaliyetinde bulunmakta ve hasılatının tamamını taksi mali cihazla tespit ve belgelendirmek suretiyle elde etmektedir. Bay (B), 2027, 2028 ve 2029 takvim yıllarında bu faaliyetine ilişkin hasılat esaslı kazanç tespiti uygulamasından yararlanmıştır. Buna göre, Bay (B)’nin, bu faaliyetine ilişkin olarak hasılat esaslı kazanç tespiti uygulamasından en fazla üç yıl süreyle yararlanması mümkün olduğundan, 2030 ve izleyen takvim yıllarında bu faaliyetinden elde edeceği kazanç gerçek usulde vergilendirilecektir.",
+      "quote": "Aynı Tebliğin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 4 üncü maddesinde yer alan “Örnek 2” aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "yer alan “…” aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Örnek 3: Bay (B), özel halk otobüsü ile şehir içi yolcu taşımacılığı faaliyetinde bulunmakta ve hasılatının tamamını elektronik ücret toplama sistemi aracılığıyla elde etmektedir. Bay (B), hasılat esaslı kazanç tespiti usulüne geçmek için 15/12/2025 tarihinde bağlı bulunduğu vergi dairesi müdürlüğüne başvuruda bulunmuştur. Vergi dairesince mükellefin başvurusu incelenerek, şartları taşıdığı tespit edilmiş ve hasılat esaslı kazanç tespiti usulüne geçebileceği 25/12/2025 tarihinde kendisine bildirilmiştir. Buna göre, mükellef kendisine yapılan bildirim tarihini takip eden yılın başından, yani 1/1/2026 tarihinden itibaren bu faaliyetinden elde ettiği kazancını hasılat esaslı kazanç tespiti usulüne göre hesaplayacaktır.",
+      "quote": "Aynı Tebliğin 4 üncü maddesinde yer alan “Örnek 2” aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 5 inci maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı” ibaresinden sonra gelmek üzere “veya taksi ile yolcu taşımacılığı” ibaresi, “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiş, aynı maddenin üçüncü fıkrasının birinci cümlesi, dördüncü fıkrası, beşinci fıkrasının birinci ve ikinci cümleleri ve altıncı fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddede yer alan “Örnek 3” ibaresi “Örnek 4” şeklinde, “Örnek 4” ibaresi “Örnek 5” şeklinde, “Örnek 5” ibaresi “Örnek 6” şeklinde ve “Örnek 6” ibaresi “Örnek 7” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi, “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "Şehir içi yolcu taşımacılığı",
+      "new": "veya taksi mali cihazla tespit ve belgelendirmek suretiyle",
+      "quote": "Aynı Tebliğin 5 inci maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı” ibaresinden sonra gelmek üzere “veya taksi ile yolcu taşımacılığı” ibaresi, “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiş, aynı maddenin üçüncü fıkrasının birinci cümlesi, dördüncü fıkrası, beşinci fıkrasının birinci ve ikinci cümleleri ve altıncı fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddede yer alan “Örnek 3” ibaresi “Örnek 4” şeklinde, “Örnek 4” ibaresi “Örnek 5” şeklinde, “Örnek 5” ibaresi “Örnek 6” şeklinde ve “Örnek 6” ibaresi “Örnek 7” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "üçüncü fıkrasının birinci cümlesi, dördüncü fıkrası, beşinci fıkrasının birinci ve ikinci cümleleri ve altıncı fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Hasılat esaslı kazanç tespiti usulünden faydalanan mükelleflerin, bu faaliyete ilişkin giderleri dikkate alınmayacak ve bu usule göre tespit edilen kazanca herhangi bir indirim veya istisna uygulanmayacaktır.",
+      "quote": "Aynı Tebliğin 5 inci maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı” ibaresinden sonra gelmek üzere “veya taksi ile yolcu taşımacılığı” ibaresi, “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiş, aynı maddenin üçüncü fıkrasının birinci cümlesi, dördüncü fıkrası, beşinci fıkrasının birinci ve ikinci cümleleri ve altıncı fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddede yer alan “Örnek 3” ibaresi “Örnek 4” şeklinde, “Örnek 4” ibaresi “Örnek 5” şeklinde, “Örnek 5” ibaresi “Örnek 6” şeklinde ve “Örnek 6” ibaresi “Örnek 7” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde",
+      "old": "Örnek 3",
+      "new": "Örnek 4",
+      "quote": "Aynı Tebliğin 5 inci maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı” ibaresinden sonra gelmek üzere “veya taksi ile yolcu taşımacılığı” ibaresi, “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiş, aynı maddenin üçüncü fıkrasının birinci cümlesi, dördüncü fıkrası, beşinci fıkrasının birinci ve ikinci cümleleri ve altıncı fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddede yer alan “Örnek 3” ibaresi “Örnek 4” şeklinde, “Örnek 4” ibaresi “Örnek 5” şeklinde, “Örnek 5” ibaresi “Örnek 6” şeklinde ve “Örnek 6” ibaresi “Örnek 7” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "“…” ibaresi “…” şeklinde",
+      "old": "Örnek 4",
+      "new": "Örnek 5",
+      "quote": "Aynı Tebliğin 5 inci maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı” ibaresinden sonra gelmek üzere “veya taksi ile yolcu taşımacılığı” ibaresi, “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiş, aynı maddenin üçüncü fıkrasının birinci cümlesi, dördüncü fıkrası, beşinci fıkrasının birinci ve ikinci cümleleri ve altıncı fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddede yer alan “Örnek 3” ibaresi “Örnek 4” şeklinde, “Örnek 4” ibaresi “Örnek 5” şeklinde, “Örnek 5” ibaresi “Örnek 6” şeklinde ve “Örnek 6” ibaresi “Örnek 7” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "“…” ibaresi “…” şeklinde",
+      "old": "Örnek 5",
+      "new": "Örnek 6",
+      "quote": "Aynı Tebliğin 5 inci maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı” ibaresinden sonra gelmek üzere “veya taksi ile yolcu taşımacılığı” ibaresi, “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiş, aynı maddenin üçüncü fıkrasının birinci cümlesi, dördüncü fıkrası, beşinci fıkrasının birinci ve ikinci cümleleri ve altıncı fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddede yer alan “Örnek 3” ibaresi “Örnek 4” şeklinde, “Örnek 4” ibaresi “Örnek 5” şeklinde, “Örnek 5” ibaresi “Örnek 6” şeklinde ve “Örnek 6” ibaresi “Örnek 7” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "ve “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Örnek 6",
+      "new": "Örnek 7",
+      "quote": "Aynı Tebliğin 5 inci maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı” ibaresinden sonra gelmek üzere “veya taksi ile yolcu taşımacılığı” ibaresi, “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiş, aynı maddenin üçüncü fıkrasının birinci cümlesi, dördüncü fıkrası, beşinci fıkrasının birinci ve ikinci cümleleri ve altıncı fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddede yer alan “Örnek 3” ibaresi “Örnek 4” şeklinde, “Örnek 4” ibaresi “Örnek 5” şeklinde, “Örnek 5” ibaresi “Örnek 6” şeklinde ve “Örnek 6” ibaresi “Örnek 7” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 6 ncı maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı faaliyetine ilişkin kazançları” ibaresi “Kazançları” şeklinde değiştirilmiş ve aynı maddede yer alan “Örnek 7” ibaresi “Örnek 8” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Şehir içi yolcu taşımacılığı faaliyetine ilişkin kazançları",
+      "new": "Kazançları",
+      "quote": "Aynı Tebliğin 6 ncı maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı faaliyetine ilişkin kazançları” ibaresi “Kazançları” şeklinde değiştirilmiş ve aynı maddede yer alan “Örnek 7” ibaresi “Örnek 8” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Örnek 7",
+      "new": "Örnek 8",
+      "quote": "Aynı Tebliğin 6 ncı maddesinin birinci fıkrasında yer alan “Şehir içi yolcu taşımacılığı faaliyetine ilişkin kazançları” ibaresi “Kazançları” şeklinde değiştirilmiş ve aynı maddede yer alan “Örnek 7” ibaresi “Örnek 8” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 7 nci maddesinde yer alan “Örnek 8” ibaresi “Örnek 9” şeklinde değiştirilmiş ve aynı maddenin ikinci fıkrasına “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Örnek 8",
+      "new": "Örnek 9",
+      "quote": "Aynı Tebliğin 7 nci maddesinde yer alan “Örnek 8” ibaresi “Örnek 9” şeklinde değiştirilmiş ve aynı maddenin ikinci fıkrasına “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "7",
+      "action": "add_phrase",
+      "place": "ikinci fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "aracılığıyla",
+      "new": "veya taksi mali cihazla tespit ve belgelendirmek suretiyle",
+      "quote": "Aynı Tebliğin 7 nci maddesinde yer alan “Örnek 8” ibaresi “Örnek 9” şeklinde değiştirilmiş ve aynı maddenin ikinci fıkrasına “aracılığıyla” ibaresinden sonra gelmek üzere “veya taksi mali cihazla tespit ve belgelendirmek suretiyle” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-18",
+  "file": "20261218-8.htm",
+  "issue": "33464",
+  "regulation": "KREDİ KARTI İŞLEMLERİNDE UYGULANACAK AZAMİ FAİZ ORANLARI HAKKINDA TEBLİĞ (SAYI: 2020/16)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-8.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34971&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğin; a) 1 inci maddesi 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/10/2020 tarihli ve 31290 sayılı Resmî Gazete’de yayımlanan Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’in 4 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “otuz bin” ibaresi “kırk bin” şeklinde, (b) bendinde yer alan “otuz bin Türk lirası ile yüz seksen bin Türk lirası” ibaresi “kırk bin Türk lirası ile iki yüz bin Türk lirası” şeklinde, (c) bendinde yer alan “yüz seksen bin” ibaresi “iki yüz bin” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "otuz bin",
+      "new": "kırk bin",
+      "quote": "31/10/2020 tarihli ve 31290 sayılı Resmî Gazete’de yayımlanan Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’in 4 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “otuz bin” ibaresi “kırk bin” şeklinde, (b) bendinde yer alan “otuz bin Türk lirası ile yüz seksen bin Türk lirası” ibaresi “kırk bin Türk lirası ile iki yüz bin Türk lirası” şeklinde, (c) bendinde yer alan “yüz seksen bin” ibaresi “iki yüz bin” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "(b) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "otuz bin Türk lirası ile yüz seksen bin Türk lirası",
+      "new": "kırk bin Türk lirası ile iki yüz bin Türk lirası",
+      "quote": "31/10/2020 tarihli ve 31290 sayılı Resmî Gazete’de yayımlanan Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’in 4 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “otuz bin” ibaresi “kırk bin” şeklinde, (b) bendinde yer alan “otuz bin Türk lirası ile yüz seksen bin Türk lirası” ibaresi “kırk bin Türk lirası ile iki yüz bin Türk lirası” şeklinde, (c) bendinde yer alan “yüz seksen bin” ibaresi “iki yüz bin” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "(c) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "yüz seksen bin",
+      "new": "iki yüz bin",
+      "quote": "31/10/2020 tarihli ve 31290 sayılı Resmî Gazete’de yayımlanan Kredi Kartı İşlemlerinde Uygulanacak Azami Faiz Oranları Hakkında Tebliğ (Sayı: 2020/16)’in 4 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “otuz bin” ibaresi “kırk bin” şeklinde, (b) bendinde yer alan “otuz bin Türk lirası ile yüz seksen bin Türk lirası” ibaresi “kırk bin Türk lirası ile iki yüz bin Türk lirası” şeklinde, (c) bendinde yer alan “yüz seksen bin” ibaresi “iki yüz bin” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin geçici 5 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 5",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(4) 17/12/2026 tarihli ve 11619 sayılı Bankacılık Düzenleme ve Denetleme Kurulu Kararının 1 inci maddesi uyarınca kredi kartı borçlarının yapılandırılması halinde uygulanacak aylık akdi faiz oranı, Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4) ile belirlenen usul ve esaslar çerçevesinde hesaplanarak ilan edilen ve 1/12/2026 ile 31/12/2026 tarihleri arasında geçerli olan aylık referans oranı aşamaz. Söz konusu işlemlerde uygulanacak aylık azami gecikme faiz oranı ise bu Tebliğin 5 inci maddesi kapsamında belirlenen en yüksek gecikme faiz oranıdır. Bu maddede yer alan faiz oranı ve gecikme faiz oranı ibareleri, katılım bankaları için sırasıyla kâr payı oranı ve gecikme cezası oranı olarak uygulanır.",
+      "quote": "Aynı Tebliğin geçici 5 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-18",
+  "file": "20261218-9.htm",
+  "issue": "33464",
+  "regulation": "FİNANSAL TÜKETİCİLERDEN ALINACAK ÜCRETLERE İLİŞKİN USÛL VE ESASLAR HAKKINDA TEBLİĞ (SAYI: 2020/7)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-9.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34343&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "7/3/2020 tarihli ve 31061 sayılı Resmî Gazete’de yayımlanan Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’in 7 nci maddesinin birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace",
+      "place": "birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Bu Tebliğdeki parasal sınırlar ve azami ücretler her yıl aralık ayında, Merkez Bankasının bir sonraki yıla ilişkin enflasyon hedefleri de dikkate alınarak Merkez Bankasınca belirlenir ve takip eden yılın ilk gününden geçerli olmak üzere internet sitesinde ilan edilir.",
+      "quote": "7/3/2020 tarihli ve 31061 sayılı Resmî Gazete’de yayımlanan Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usûl ve Esaslar Hakkında Tebliğ (Sayı: 2020/7)’in 7 nci maddesinin birinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-18",
+  "file": "20261218-10.htm",
+  "issue": "33464",
+  "regulation": "BANKALARCA TİCARİ MÜŞTERİLERDEN ALINABİLECEK ÜCRETLERE İLİŞKİN USUL VE ESASLAR HAKKINDA TEBLİĞ (SAYI: 2020/4)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34265&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "10/2/2020 tarihli ve 31035 sayılı Resmî Gazete’de yayımlanan Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’in 7 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Bu Tebliğde maktu olarak belirlenen parasal sınırlar ve azami ücretler her yıl aralık ayında, Merkez Bankasının bir sonraki yıla ilişkin enflasyon hedefleri de dikkate alınarak Merkez Bankasınca belirlenir ve takip eden yılın ilk gününden geçerli olmak üzere internet sitesinde ilan edilir.",
+      "quote": "10/2/2020 tarihli ve 31035 sayılı Resmî Gazete’de yayımlanan Bankalarca Ticari Müşterilerden Alınabilecek Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ (Sayı: 2020/4)’in 7 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-18"
+   }
+  ]
+ }
+]

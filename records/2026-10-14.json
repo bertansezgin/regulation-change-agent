@@ -1,0 +1,40 @@
+[
+ {
+  "day": "2026-10-14",
+  "file": "20261014-3.htm",
+  "issue": "33400",
+  "regulation": "ÇİĞ SÜT DESTEĞİ VE SÜT PİYASASININ DÜZENLENMESİ UYGULAMA TEBLİĞİ (TEBLİĞ NO: 2024/53)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261014-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41309&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ 1/1/2026 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "22/2/2025 tarihli ve 32821 sayılı Resmî Gazete’de yayımlanan Çiğ Süt Desteği ve Süt Piyasasının Düzenlenmesi Uygulama Tebliği (Tebliğ No: 2024/53)’nin 4 üncü maddesinin ikinci fıkrasına aşağıdaki bent eklenmiş ve onbeşinci fıkrasının (p) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ikinci fıkrasına aşağıdaki bent eklenmiş",
+      "old": "",
+      "new": "g) Meslekî Yeterlilik Belgesine sahip çiğ süt toplama ve/veya depolama sorumluları tarafından toplanarak birinci fıkrada yer alan işleme tesislerine satılan, üreticilerin soğutulmuş çiğ sütü için ilave 0,3 katsayı.",
+      "quote": "22/2/2025 tarihli ve 32821 sayılı Resmî Gazete’de yayımlanan Çiğ Süt Desteği ve Süt Piyasasının Düzenlenmesi Uygulama Tebliği (Tebliğ No: 2024/53)’nin 4 üncü maddesinin ikinci fıkrasına aşağıdaki bent eklenmiş ve onbeşinci fıkrasının (p) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "ve onbeşinci fıkrasının (p) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "p) Üreticinin Meslekî Yeterlilik Belgeli soğutulmuş çiğ süt ilave desteğinden yararlanabilmesi için; çiğ süt toplama ve/veya depolama sorumlusu olarak çalışacak kişilerin almış olduğu Meslekî Yeterlilik Belgesinin onaylı bir örneğinin, çalıştığı işleme tesisi/toplama merkezi/tarımsal amaçlı örgütler/üretici tarafından il/ilçe müdürlüğüne dilekçe ile teslim edilmesi ve aşağıdaki şartların yerine getirilmesi gerekir:\n1) Tarımsal amaçlı örgütlerin ve/veya süt işleme tesisinin noter kanalı ile yetkilendirdiği onay belgesine sahip süt toplama merkezlerinde; toplam tank kapasitesi 10 ton ve üzerinde olan süt toplama merkezi tanklarına en az bir toplama ve en az bir depolama işlevinin, toplam tank kapasitesi 10 tonun altında olan süt toplama merkezi tanklarına ise en az bir toplama veya depolama işlevinin ilgili soğutma tankıyla ilişkilendirilerek BSKS'ye kaydedilmiş olması gerekir.\n2) Üreticinin işletmesindeki soğutma tankında soğutulup doğrudan işleme tesisine satılan ya da toplama merkezine getirilen çiğ sütün toplama işlevinin, BSKS'ye kaydedilmiş Meslekî Yeterlilik Belgeli Süt Toplama Elemanı Belgesi ya da Meslekî Yeterlilik Belgeli Süt Depolama Sorumlusu Belgesine sahip personel tarafından yapılması gerekir.\n3) BSKS’ye veri giriş yetkisi olan tarımsal amaçlı örgüt ya da il/ilçe müdürlüğü, meslekî yeterlilik belgesiyle ilişkilendirilen soğutma tanklarını üreticiye bildirmekle yükümlüdür.",
+      "quote": "22/2/2025 tarihli ve 32821 sayılı Resmî Gazete’de yayımlanan Çiğ Süt Desteği ve Süt Piyasasının Düzenlenmesi Uygulama Tebliği (Tebliğ No: 2024/53)’nin 4 üncü maddesinin ikinci fıkrasına aşağıdaki bent eklenmiş ve onbeşinci fıkrasının (p) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-01-01"
+   }
+  ]
+ }
+]

@@ -51,10 +51,10 @@ def run(questions: list[dict], model, out: Path | None = None) -> list[dict]:
     for q in questions:
         if q["id"] in done:
             continue
-        began = time.time()
+        began = time.monotonic()  # stands still while the computer sleeps
         v = relevance.decide(q["who"], q["name"], q["cur"], q["changes"], model)
         rows.append({k: q[k] for k in ("id", "who", "affected", "articles")} | {"said": v.affected, "article": v.article, "quote": v.quote,
-                    "explanation": v.explanation, "refused": v.refused, "applies": v.applies, "opened": v.opened, "steps": v.steps, "trace": v.trace, "seconds": round(time.time() - began, 1)})
+                    "explanation": v.explanation, "refused": v.refused, "applies": v.applies, "opened": v.opened, "steps": v.steps, "trace": v.trace, "seconds": round(time.monotonic() - began, 1)})
         r = rows[-1]
         print("ok " if r["said"] == r["affected"] else "?? " if r["said"] is None else "XX ", r["id"], r["article"], r["steps"], r["seconds"], flush=True)
         if out:

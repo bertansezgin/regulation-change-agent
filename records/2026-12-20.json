@@ -1,0 +1,148 @@
+[
+ {
+  "day": "2026-12-20",
+  "file": "20261220-1.htm",
+  "issue": "33466",
+  "regulation": "Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmeliği",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-1.htm",
+  "official": null,
+  "start_quote": "Bu Yönetmeliğin; a) 1 inci, 3 üncü ve 4 üncü maddeleri yayımı tarihinde, b) 2 nci maddesi 1/1/2028 tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "17/5/2026 tarihli ve 33256 sayılı Resmî Gazete’de yayımlanan Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmeliğin 5 inci maddesinde yer alan “1/1/2027” ibaresi “1/1/2028” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "1/1/2027",
+      "new": "1/1/2028",
+      "quote": "17/5/2026 tarihli ve 33256 sayılı Resmî Gazete’de yayımlanan Hafif Çelik Binaların Tasarım, Hesap ve Yapım Esasları Hakkında Yönetmeliğin 5 inci maddesinde yer alan “1/1/2027” ibaresi “1/1/2028” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-12-20"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin eki ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-12-20",
+  "file": "20261220-2.htm",
+  "issue": "33466",
+  "regulation": "KAHRAMANMARAŞ SÜTÇÜ İMAM ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42701&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "17/11/2025 tarihli ve 33080 sayılı Resmî Gazete’de yayımlanan Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinin 16 ncı maddesinin dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "replace",
+      "place": "dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(9) Lisansüstü program kontenjanları, YÖK tarafından belirlenen lisansüstü programlarda görev alabilecek öğretim üyesi sayısı ve mevcut öğretim üyesi başına düşen öğrenci sayısı dikkate alınarak hesaplanır. Tezli yüksek lisans ve doktora programları için öğretim üyesi başına düşen tez danışmanlığı en fazla on dört, tezsiz yüksek lisans programları için en fazla on altı öğrenci olacak şekilde belirlenir. Ancak, YÖK ile yapılan protokol dâhilinde ve Üniversite-sanayi iş birliği çerçevesinde yürütülen lisansüstü programlar için bu kontenjan %50’ye kadar artırılabilir. Öğretim üyesi başına düşen tez danışmanlığı sayılarının YÖK tarafından güncellenmesi halinde bu sayılar esas alınır.",
+      "quote": "17/11/2025 tarihli ve 33080 sayılı Resmî Gazete’de yayımlanan Kahramanmaraş Sütçü İmam Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinin 16 ncı maddesinin dokuzuncu fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-20"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "beşinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Öğrenciler, tez aşamasından önce danışmanının onayıyla, genel not ortalamalarını yükseltmek amacıyla aynı program içerisinde daha önce alıp başarılı oldukları dersleri tekrar alabilirler. Tekrarlanan derste alınan son not geçerlidir. Tez aşamasında olan öğrenciler uzmanlık alan dersi ve tez çalışması dışında ders alamazlar.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin beşinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-20"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 34 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "34",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Öğrencinin yüksek lisans tezinin sonuçlanabilmesi için tez konusu ile ilgili daha önce başka bir tez savunmasında kullanılmamış en az bir bilimsel çalışmasının ulusal ya da uluslararası hakemli bir dergide yayımlanmış veya yayıma kabul edilmiş olması gerekir. Yüksek lisans tez savunma sınavından önce veya düzeltme verilen tezlerde öğrenci düzeltme ile birlikte tezini tamamlayarak danışmanına sunar. Danışman, “tez savunulabilir” formunu, öğrencinin yayın koşulunu sağladığına dair belgeyi, teze ilişkin intihal yazılım programı raporunu, benzerlik formunu ve tezin tez yazım kurallarına uygun yazıldığını gösteren tez yazım kuralları kontrol formu ile birlikte ciltlenmemiş tezi enstitüye teslim eder. Tez sınav jürisi oluştuktan sonra, danışman veya öğrenci tez sınav tarihinden en az bir ay önce yedek üyeler dâhil tezi jüri üyelerine ulaştırmak zorundadır.",
+      "quote": "Aynı Yönetmeliğin 34 üncü maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-20"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 48 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "48",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Öğrencinin tezinin sonuçlanabilmesi için son tez izleme raporunun başarılı bulunması koşuluyla en az üç başarılı tez izleme raporu sunulması ve doktora tez konusu ile ilgili olarak, doktora öğrenimi sürecinde SCI, SCI-Expanded, SSCI, AHCI ve Scopus veya alan indeksli dergilerde yayımlanan veya yayıma kabul edilen en az bir makale veya TR Dizin, ulusal ya da uluslararası hakemli bir dergide yayımlanan veya yayıma kabul edilen en az iki makale yayımlanması koşulunu sağlamış olması gerekir. Her bir makale tek bir tez savunması için kullanılır.",
+      "quote": "Aynı Yönetmeliğin 48 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-20"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 57 nci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "57",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(4) Doğum yapan lisansüstü kadın öğrencilere talepleri halinde doğum sonrası iki dönem ek süre verilebilir, verilen bu ek süreler azami öğrenim süresinden sayılmaz.",
+      "quote": "Aynı Yönetmeliğin 57 nci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-20"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 2",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Geçiş hükmü\nGEÇİCİ MADDE 2- (1) Bu maddenin yayımı tarihinden önce tez aşamasına geçmiş olan öğrenciler için bu maddeyi ihdas eden Yönetmelikle değiştirilen 34 üncü maddenin ikinci fıkrası ile 48 inci maddenin ikinci fıkrasında yapılan değişikliklerden önceki hükümler uygulanmaya devam olunur.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-20"
+   }
+  ]
+ }
+]

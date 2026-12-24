@@ -1,0 +1,559 @@
+[
+ {
+  "day": "2026-12-24",
+  "file": "20261224-1.htm",
+  "issue": "33470",
+  "regulation": "ÖZELLİK ARZ EDEN BİNALARIN TASARIM GÖZETİMİ VE KONTROLÜ HİZMETLERİNE DAİR YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=39740&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "28/9/2022 tarihli ve 31967 sayılı Resmî Gazete’de yayımlanan Özellik Arz Eden Binaların Tasarım Gözetimi ve Kontrolü Hizmetlerine Dair Yönetmeliğin 18 inci maddesinin birinci fıkrasının (a) bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "repeal",
+      "place": "birinci fıkrasının (a) bendi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "28/9/2022 tarihli ve 31967 sayılı Resmî Gazete’de yayımlanan Özellik Arz Eden Binaların Tasarım Gözetimi ve Kontrolü Hizmetlerine Dair Yönetmeliğin 18 inci maddesinin birinci fıkrasının (a) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin Ek-2’sinde yer alan Y-1 bölümü yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "repeal",
+      "place": "aynı yönetmeliğin ek-2’sinde yer alan y-1 bölümü yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin Ek-2’sinde yer alan Y-1 bölümü yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-24",
+  "file": "20261224-2.htm",
+  "issue": "33470",
+  "regulation": "PLANLI ALANLAR İMAR YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23722&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmeliğin; a) 4 üncü maddesi ile 57 nci maddenin ikinci fıkrasının (b) bendinde yapılan değişiklik ve 7 nci maddesi ile 64 üncü maddenin birinci fıkrasına eklenen ibare 1/1/2027 tarihinde, b) 4 üncü maddesi ile 57 nci maddeye eklenen otuz birinci fıkra ve 10 uncu maddesi ile Yönetmelik eki EK-1 FORM-1’de yapılan değişiklik 1/1/2028 tarihinde, c) 11 inci maddesi 1/7/2027 tarihinde, ç) Diğer hükümleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "3/7/2017 tarihli ve 30113 sayılı Resmî Gazete’de yayımlanan Planlı Alanlar İmar Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "eeeee) Yeniden ruhsat: Yapı ruhsatı tarihinden itibaren iki yıl içinde inşasına başlanmayan veya bu süre içinde inşasına başlanmış olmakla birlikte başlama süresi dahil beş yıl içinde tamamlanmayan ve ruhsat yenilemesi yapılmayan, bu nedenlerle ruhsatı hükümsüz hale gelen yapılara düzenlenen yapı ruhsatını,\nfffff) Ruhsat yenileme: Yapı ruhsatı tarihinden itibaren iki yıl içerisinde inşasına başlanmış, ancak ruhsat süresi olan beş yıl içerisinde tamamlanamayacak yapılarda, süresi içinde yapılan başvuruyla yapı ruhsatı düzenlenerek ruhsatın yenilenmesi işlemini,",
+      "quote": "3/7/2017 tarihli ve 30113 sayılı Resmî Gazete’de yayımlanan Planlı Alanlar İmar Yönetmeliğinin 4 üncü maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(35) Parsel hudutları dışına taşmamak kaydı ile dıştan güçlendirme kapsamında binanın taşıyıcı sisteminin dış konturlarına betonarme/çelik/kompozit taşıyıcı sistem ve/veya eleman ilaveleri yapılmak suretiyle yapılan güçlendirmeler ile kapalı çıkma altına yapılan güçlendirmelerde ilave kullanım alanı elde edilemez.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 28 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "28",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(8) Arazi topoğrafyası dolayısıyla üst ve alt kotlardan ayrı giriş imkânı bulunan, birbirleri ile bağlantısı ve kotlar arası geçişi bulunmayan sanayi yapılarının, tabi veya tesviye edilmiş alt ve üst kot seviyesinden çıkış olacak şekilde projelendirilmesi halinde, bu kotlardan giriş alan bağımsız bölümlerin her birinde, ait olduğu bağımsız bölümle bağlantılı olmak üzere asma kat yapılabilir.",
+      "quote": "Aynı Yönetmeliğin 28 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 57 nci maddesinin ikinci fıkrasının (b) bendi ile yedinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "57",
+      "action": "replace",
+      "place": "ikinci fıkrasının (b) bendi ile yedinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "b) Ayrıca ilgili mühendis ve mimarlarca hazırlanan; asansör avan projesi, ısı ve su yalıtım projesi veya raporu, gürültüye karşı korunma proje veya raporu, yerleşme ve yapının özelliğine göre ilgili idarece istenecek peyzaj projesi ile Binalarda Enerji Performansı Yönetmeliği uyarınca ruhsat eki projeler ile birlikte sunulması zorunlu olan belgeler eklenir.",
+      "quote": "Aynı Yönetmeliğin 57 nci maddesinin ikinci fıkrasının (b) bendi ile yedinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     },
+     {
+      "article": "57",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "b) Merkezi ısıtma sistemi tesis edilme zorunluluğu bulunan konut binalarındaki pişirme cihazlarında doğalgaz kullanılmasının yapı sahibince ruhsat başvurusunda talep edilmesi halinde, bu tesisatın tüm bağımsız bölümler için bağımsız bölüm girişine konulabilecek doğalgaz sayacına kadar olan bölümü ilgili mevzuat hükümleri ve ilgili standartlara göre projelendirilerek yapılır.",
+      "quote": "Aynı Yönetmeliğin 57 nci maddesinin ikinci fıkrasının (b) bendi ile yedinci fıkrasının (b) bendi aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2028-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 58 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "58",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Mevcut yapının esaslı tamir ve tadili, ilgili mevzuatında belirtilen yangın ve deprem güvenliğine ilişkin hususlarda yürürlükteki mevzuata ve diğer hususlarda yapının ruhsat aldığı tarihte yürürlükte bulunan mevzuata uygun olması şartı ile imar planına uygun olarak yapılabilir. Ancak, ilave esaslı tamir ve tadil yapılabilmesi için ruhsat alınması zorunludur.",
+      "quote": "Aynı Yönetmeliğin 58 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 59 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasına aşağıdaki bent eklenmiştir.",
+    "changes": [
+     {
+      "article": "59",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(1) Basit tamir ve tadiller ve can güvenliği tedbirleri gözetilmek, binanın bütünüyle görsel uyum arz etmek, meri mevzuattaki şartları sağlamak ve kullanım amacı değiştirilmemek üzere balkonlarda yapılan açılır kapanır katlanır cam panel uygulamaları, korkuluk, pencere değişimi ile pergola, çardak/kameriye ve benzerlerinin yapımı, bölme duvar, bahçe duvarı, duvar kaplamaları, baca, saçak, çatı ve benzeri elemanların tamiri ruhsata tabi değildir. Ayrıca iç mekânların tasarımına dair iç mekân projesi değişikliği ile taşıyıcı sistemi ve yangın güvenliğini etkilemeyen mahal listesi değişiklikleri de ruhsata tabi değildir.",
+      "quote": "Aynı Yönetmeliğin 59 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     },
+     {
+      "article": "59",
+      "action": "add",
+      "place": "ve dördüncü fıkrasına aşağıdaki bent eklenmiştir",
+      "old": "",
+      "new": "c) İlgili projelerinin hazırlanarak fenni mesuliyetin üstlenildiğine dair taahhütname ile birlikte ilgili idareye sunulması suretiyle ilgili idaresinden izin alınmak ve kullanım amacı değiştirilmemek üzere, çatı piyesi önü teras alanının %40’ını ve mahya kotunu aşmamak, parapete en az 1 metrelik mesafe bırakılmak, yağmur suyu drenaj önlemleri alınmak şartıyla, çatı piyesi önü teraslarda çatı eğimi ile uyumlu olacak şekilde üstü sökülür-takılır hafif malzemeden, kenarları ise açılır-kapanır veya katlanır nitelikte cam panellerden oluşan, hiçbir surette ilave kapalı kullanım alanı veya piyes oluşturmayan uygulamalar,",
+      "quote": "Aynı Yönetmeliğin 59 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasına aşağıdaki bent eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 64 üncü maddesinin birinci fıkrasında yer alan “fotoğrafları” ibaresinden sonra “ve Bakanlıkça belirlenecek projelerde uygulanmak üzere bina yaşam döngüsü analizi” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "64",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra “…” ibaresi eklenmiştir",
+      "old": "fotoğrafları",
+      "new": "ve Bakanlıkça belirlenecek projelerde uygulanmak üzere bina yaşam döngüsü analizi",
+      "quote": "Aynı Yönetmeliğin 64 üncü maddesinin birinci fıkrasında yer alan “fotoğrafları” ibaresinden sonra “ve Bakanlıkça belirlenecek projelerde uygulanmak üzere bina yaşam döngüsü analizi” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 65 inci maddesinin yedinci fıkrasında yer alan “doğalgaz uygunluk belgesi,” ibaresinden sonra gelmek üzere “yürürlükteki yangın mevzuatı ile belirtilenler dışında” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "65",
+      "action": "add_phrase",
+      "place": "yedinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "doğalgaz uygunluk belgesi,",
+      "new": "yürürlükteki yangın mevzuatı ile belirtilenler dışında",
+      "quote": "Aynı Yönetmeliğin 65 inci maddesinin yedinci fıkrasında yer alan “doğalgaz uygunluk belgesi,” ibaresinden sonra gelmek üzere “yürürlükteki yangın mevzuatı ile belirtilenler dışında” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 3 üncü maddesinin onuncu fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "geçici 3",
+      "action": "repeal",
+      "place": "onuncu fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin geçici 3 üncü maddesinin onuncu fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin eki EK-1 FORM-1 Proje Müellifleri Tarafından İlgili İdareye Verilecek Taahhütname Örneği ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin ekinde yer alan EK- 9 ve EK-10 ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-12-24",
+  "file": "20261224-3.htm",
+  "issue": "33470",
+  "regulation": "İÇİŞLERİ BAKANLIĞININ TRAFİK GÖREVLERİNİN YÜRÜTÜLMESİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34643&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "26/6/2020 tarihli ve 31167 sayılı Resmî Gazete’de yayımlanan İçişleri Bakanlığının Trafik Görevlerinin Yürütülmesi Hakkında Yönetmeliğin 3 üncü maddesinin birinci fıkrasının (c) bendinde yer alan “subay, astsubay ve uzman jandarmayı,” ibaresi “rütbeli jandarma personelini,” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (c) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "subay, astsubay ve uzman jandarmayı,",
+      "new": "rütbeli jandarma personelini,",
+      "quote": "26/6/2020 tarihli ve 31167 sayılı Resmî Gazete’de yayımlanan İçişleri Bakanlığının Trafik Görevlerinin Yürütülmesi Hakkında Yönetmeliğin 3 üncü maddesinin birinci fıkrasının (c) bendinde yer alan “subay, astsubay ve uzman jandarmayı,” ibaresi “rütbeli jandarma personelini,” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(3) Otoyollardan sorumlu birimlerde görevli trafik kolluğu, sorumluluk sahası ile sınırlı olmak üzere, Bakanın uygun görmesi hâlinde genel kolluk olarak da görevlendirilebilir.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-24",
+  "file": "20261224-4.htm",
+  "issue": "33470",
+  "regulation": "ELEKTRİK, SU VE GAZ SAYAÇLARI MUAYENE YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40616&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "23/11/2023 tarihli ve 32378 sayılı Resmî Gazete’de yayımlanan Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğine aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 3",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "GEÇİCİ MADDE 3- (1) Bu maddenin yayımı tarihi itibarıyla kullanımda olan elektrik sayaçlarından 1/1/2016-31/12/2016 tarihleri arasında piyasaya arz edilmiş veya son muayenesi bu tarihler arasında gerçekleştirilmiş olanların 31/12/2027 tarihine kadar muayenelerinin yaptırılması veya geçerli muayenesi olan sayaçlarla değiştirilmesi gerekir.",
+      "quote": "23/11/2023 tarihli ve 32378 sayılı Resmî Gazete’de yayımlanan Elektrik, Su ve Gaz Sayaçları Muayene Yönetmeliğine aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-24",
+  "file": "20261224-5.htm",
+  "issue": "33470",
+  "regulation": "ÖLÇÜ VE ÖLÇÜ ALETLERİNDEN ALINACAK MUAYENE VE DAMGALAMA ÜCRET YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=9820&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik 1/1/2027 tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "8/2/1989 tarihli ve 20074 sayılı Resmî Gazete’de yayımlanan Ölçü ve Ölçü Aletlerinden Alınacak Muayene ve Damgalama Ücret Yönetmeliğinin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 3- Bu Yönetmelik; 3516 sayılı Kanun kapsamındaki ölçü aletlerinin ilk, periyodik ve stok muayeneleri için alınacak ücretler ile elektrik, su ve gaz sayaçları tamir ve ayar istasyonlarında bulunan tamir ve ayar masalarının muayenelerinden alınacak ücretleri kapsar.\nBirinci fıkrada belirtilen ölçü ve ölçü aletlerinden aşağıda verilen ücretler alınır:",
+      "quote": "8/2/1989 tarihli ve 20074 sayılı Resmî Gazete’de yayımlanan Ölçü ve Ölçü Aletlerinden Alınacak Muayene ve Damgalama Ücret Yönetmeliğinin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-24",
+  "file": "20261224-6.htm",
+  "issue": "33470",
+  "regulation": "TÜRKİYE ÜRÜN İHTİSAS BORSASINDA ARACILIK FAALİYETLERİ İLE ARACILARIN GÖZETİMİ VE DENETİMİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-6.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=31441&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "",
+  "items": [
+   {
+    "state": "read",
+    "order": "20/4/2019 tarihli ve 30751 sayılı Resmî Gazete’de yayımlanan Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmeliğin geçici 1 inci maddesinde yer alan “31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "31/12/2026",
+      "new": "31/12/2028",
+      "quote": "20/4/2019 tarihli ve 30751 sayılı Resmî Gazete’de yayımlanan Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmeliğin geçici 1 inci maddesinde yer alan “31/12/2026” ibaresi “31/12/2028” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": null
+   },
+   {
+    "state": "review",
+    "order": "Ticaret Bakanlığı ile Sermaye Piyasası Kurulunca birlikte hazırlanan bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-12-24",
+  "file": "20261224-7.htm",
+  "issue": "33470",
+  "regulation": "TÜRKİYE ODALAR VE BORSALAR BİRLİĞİ İLE ODALAR VE BORSALAR BÜTÇE VE MUHASEBE YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-7.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=9413&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmeliğin; a) 5 inci, 6 ncı, 7 nci, 8 inci ve 9 uncu maddeleri 1/1/2027 tarihinde, b) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/9/2005 tarihli ve 25934 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Bütçe ve Muhasebe Yönetmeliğinin 21 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Madde 21- Oda, borsa ve Birlik genel sekreterleri her yılın Eylül ayının son haftasında bu Yönetmelikte belirtilen ilke, usul ve esaslara uygun olarak gider tekliflerini hazırlamaları için kendi birimlerine ve temsilciliklerine çağrı yapar. Oda veya borsa genel sekreteri, ayrıca şubelerinden bütçe tasarılarını hazırlamalarını ister.",
+      "quote": "12/9/2005 tarihli ve 25934 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Bütçe ve Muhasebe Yönetmeliğinin 21 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Madde 22- Oda, borsa ve Birlik birimleri ve temsilcilikleri Ekim ayının sonuna kadar kendi gider tahminlerini yapar ve muhasebe birimine verir. Muhasebe birimi gelen gider tekliflerini inceler, bunları konsolide eder ve gider bütçesi ile gelir bütçesini hazırlayarak hazırlık bütçesini düzenler.\nMuhasebe birimi, düzenlediği hazırlık bütçesini Kasım ayının sonuna kadar genel sekreterliğin görüşüne sunar. Oda ve borsa genel sekreterleri Aralık ayının ilk haftasındaki toplantıda, Birlik Genel Sekreteri de Kasım veya Aralık ayındaki toplantıda görüşülmek üzere incelediği ve aynen veya gerekli değişiklikleri yaparak düzenlediği hazırlık bütçesini yönetim kuruluna/Birlik Yönetim Kuruluna sunar.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin ikinci fıkrasında yer alan “Mayıs ayı” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "repeal_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "Mayıs ayı",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin ikinci fıkrasında yer alan “Mayıs ayı” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 30 uncu maddesinin üçüncü fıkrasında yer alan “bir ay” ibaresi “on beş gün” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "bir ay",
+      "new": "on beş gün",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinin üçüncü fıkrasında yer alan “bir ay” ibaresi “on beş gün” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-24"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 32 nci maddesinin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "32",
+      "action": "replace",
+      "place": "ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Yevmiye defteri ve defteri kebir, elektronik defter olarak altyapısı Birlik tarafından oluşturulacak sistemde tutulur ve arşivlenir. Bunların dışında kalan defterler fiziki veya elektronik ortamda tutulur. Fiziki ortamda tutulan defterlerin ciltli ve sayfalarının müteselsil sıra numaralı olması, elektronik ortamda tutulan defterlerin ise çıktılarının ay sonunda tasdikli müteharrik yapraklar kullanılarak alınması ve yıl sonunda ciltlenerek muhafaza edilmesi gerekir.\nBirlik, bu Yönetmelik hükümlerine uygun olarak elektronik defter ve diğer defterlerin içeriğine, şekline ve tutulmasına ilişkin usul ve esasları belirlemeye yetkilidir.",
+      "quote": "Aynı Yönetmeliğin 32 nci maddesinin ikinci ve üçüncü fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 33 üncü maddesinin birinci fıkrasına “sıra numaralı” ibaresinden sonra gelmek üzere “elektronik” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "33",
+      "action": "add_phrase",
+      "place": "birinci fıkrasına “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "sıra numaralı",
+      "new": "elektronik",
+      "quote": "Aynı Yönetmeliğin 33 üncü maddesinin birinci fıkrasına “sıra numaralı” ibaresinden sonra gelmek üzere “elektronik” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 34 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "34",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Madde 34- Defteri kebir, yevmiye defterine kaydedilmiş olan işlemleri usulüne göre hesaplara dağıtan ve tasnifli olarak bu hesaplarda toplayan elektronik defterdir.",
+      "quote": "Aynı Yönetmeliğin 34 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 40 ıncı maddesinin birinci ve dördüncü fıkraları yürürlükten kaldırılmış, ikinci fıkrasında yer alan “Yevmiye defteri dışında kalan diğer” ibaresi “Elektronik defter haricindeki” şeklinde ve üçüncü fıkrasında yer alan “Yevmiye dışında kalan defterlerin de” ibaresi “Elektronik defter haricindeki defterlerin” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "40",
+      "action": "repeal",
+      "place": "birinci ve dördüncü fıkraları yürürlükten kaldırılmış",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 40 ıncı maddesinin birinci ve dördüncü fıkraları yürürlükten kaldırılmış, ikinci fıkrasında yer alan “Yevmiye defteri dışında kalan diğer” ibaresi “Elektronik defter haricindeki” şeklinde ve üçüncü fıkrasında yer alan “Yevmiye dışında kalan defterlerin de” ibaresi “Elektronik defter haricindeki defterlerin” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     },
+     {
+      "article": "40",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Yevmiye defteri dışında kalan diğer",
+      "new": "Elektronik defter haricindeki",
+      "quote": "Aynı Yönetmeliğin 40 ıncı maddesinin birinci ve dördüncü fıkraları yürürlükten kaldırılmış, ikinci fıkrasında yer alan “Yevmiye defteri dışında kalan diğer” ibaresi “Elektronik defter haricindeki” şeklinde ve üçüncü fıkrasında yer alan “Yevmiye dışında kalan defterlerin de” ibaresi “Elektronik defter haricindeki defterlerin” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     },
+     {
+      "article": "40",
+      "action": "replace_phrase",
+      "place": "ve üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Yevmiye dışında kalan defterlerin de",
+      "new": "Elektronik defter haricindeki defterlerin",
+      "quote": "Aynı Yönetmeliğin 40 ıncı maddesinin birinci ve dördüncü fıkraları yürürlükten kaldırılmış, ikinci fıkrasında yer alan “Yevmiye defteri dışında kalan diğer” ibaresi “Elektronik defter haricindeki” şeklinde ve üçüncü fıkrasında yer alan “Yevmiye dışında kalan defterlerin de” ibaresi “Elektronik defter haricindeki defterlerin” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 3",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Geçici Madde 3- 2026 yılına ait yevmiye defteri kapanış tasdiki, 2027 yılının Haziran ayının sonuna kadar noterce veya oda ve borsalarda yönetim kurulu, şubelerde şube yönetim kurulu, Birlikte ise Birlik Yönetim Kurulu tarafından yapılır.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-01"
+   }
+  ]
+ }
+]

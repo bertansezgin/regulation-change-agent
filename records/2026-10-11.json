@@ -1,0 +1,93 @@
+[
+ {
+  "day": "2026-10-11",
+  "file": "20261011-3.htm",
+  "issue": "33397",
+  "regulation": "Tunceli Üniversitesi Su Ürünleri Uygulama ve Araştırma Merkezi Yönetmeliği",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261011-3.htm",
+  "official": null,
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "3/12/2009 tarihli ve 27421 sayılı Resmî Gazete’de yayımlanan Tunceli Üniversitesi Su Ürünleri Uygulama ve Araştırma Merkezi Yönetmeliğinin adı “Munzur Üniversitesi Su Ürünleri Uygulama ve Araştırma Merkezi Yönetmeliği” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "title",
+      "action": "replace",
+      "place": "3/12/2009 tarihli ve 27421 sayılı resmî gazete’de yayımlanan yönetmeliğinin adı “…” şeklinde değiştirilmiştir",
+      "old": "",
+      "new": "Munzur Üniversitesi Su Ürünleri Uygulama ve Araştırma Merkezi Yönetmeliği",
+      "quote": "3/12/2009 tarihli ve 27421 sayılı Resmî Gazete’de yayımlanan Tunceli Üniversitesi Su Ürünleri Uygulama ve Araştırma Merkezi Yönetmeliğinin adı “Munzur Üniversitesi Su Ürünleri Uygulama ve Araştırma Merkezi Yönetmeliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-10-11"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 1 inci, 2 nci, 4 üncü ve 14 üncü maddelerinde yer alan “Tunceli” ibareleri “Munzur” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Tunceli",
+      "new": "Munzur",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci, 4 üncü ve 14 üncü maddelerinde yer alan “Tunceli” ibareleri “Munzur” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "2",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Tunceli",
+      "new": "Munzur",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci, 4 üncü ve 14 üncü maddelerinde yer alan “Tunceli” ibareleri “Munzur” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "4",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Tunceli",
+      "new": "Munzur",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci, 4 üncü ve 14 üncü maddelerinde yer alan “Tunceli” ibareleri “Munzur” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "14",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "Tunceli",
+      "new": "Munzur",
+      "quote": "Aynı Yönetmeliğin 1 inci, 2 nci, 4 üncü ve 14 üncü maddelerinde yer alan “Tunceli” ibareleri “Munzur” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-10-11"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-11",
+  "file": "20261011-5.htm",
+  "issue": "33397",
+  "regulation": "Ulusal Meslek Standartlarına Dair Tebliğ (Tebliğ No: 2017/18)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261011-5.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "29/11/2017 tarihli ve 30255 mükerrer sayılı Resmî Gazete’de yayımlanan Ulusal Meslek Standartlarına Dair Tebliğ (Tebliğ No: 2017/18)’in Ek-8’i ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "day": "2026-11-16",
+  "file": "20261116-3.htm",
+  "issue": "33432",
+  "regulation": "KARADENİZ TEKNİK ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261116-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=42551&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "25/8/2025 tarihli ve 32997 sayılı Resmî Gazete’de yayımlanan Karadeniz Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinin 8 inci maddesinin ikinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "ikinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Tez danışmanının lisans veya lisansüstü programlarında en az iki yarıyıl ders vermiş olan öğretim elemanları arasından seçilmesi esastır.",
+      "quote": "25/8/2025 tarihli ve 32997 sayılı Resmî Gazete’de yayımlanan Karadeniz Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliğinin 8 inci maddesinin ikinci fıkrasının birinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-16"
+   }
+  ]
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "day": "2026-06-16",
+  "file": "20260616-1.htm",
+  "issue": "33282",
+  "regulation": "KATMA DEĞER VERGİSİ GENEL UYGULAMA TEBLİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260616-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19631&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğin; a) 2 nci maddesi 1/1/2027 tarihinde, b) 4 üncü maddesi 1/6/2026 tarihinden geçerli olmak üzere yayımı tarihinde, c) Diğer maddeleri yayımı tarihinde, yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "26/4/2014 tarihli ve 28983 sayılı Resmî Gazete’de yayımlanan Katma Değer Vergisi Genel Uygulama Tebliğinin (II/B-15.1.3.) bölümünün ikinci paragrafında yer alan “Mülkiyeti Türkiye Diyanet Vakfında bulunmakla birlikte, anılan Vakıf” ibaresi “Mülkiyeti Türkiye Diyanet Vakfında veya Vakıflar Genel Müdürlüğünün yönettiği ve temsil ettiği mazbut vakıflarda bulunmakla birlikte, anılan vakıflar” şeklinde, “söz konusu Vakfa” ibaresi “söz konusu vakıflara” şeklinde değiştirilmiştir.",
+    "changes": []
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin (II/F-1.) bölümünün birinci paragrafında yer alan “Bakanlar Kurulunca” ibaresi “Cumhurbaşkanınca” şeklinde değiştirilmiş, aynı Tebliğin (II/F-2.1.) bölümünün birinci paragrafında yer alan “gibi kuruluşlar” ibaresinden sonra gelmek üzere “(Cumhurbaşkanınca vergi muafiyeti tanınan vakıflarca kurulan yükseköğretim kurumları tarafından işletilenler hariç)” ibaresi eklenmiş ve aynı bölümün ikinci paragrafından sonra gelmek üzere aşağıdaki paragraf eklenmiştir.",
+    "changes": []
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin; a) (II/F-2.5.) bölümünün başlığında yer alan “Faaliyetinde Bulunan” ibaresinden sonra gelmek üzere “Darülacezeye,” ibaresi, aynı bölümün birinci paragrafında yer alan “faaliyetinde bulunan” ibaresinden sonra gelmek üzere “Darülacezeye,” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "section heading",
+      "action": "add_phrase",
+      "place": "aynı tebliğin; a) (ıı/f-2.5.) bölümünün başlığında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi, aynı bölümün birinci paragrafında yer alan “…” ibare",
+      "old": "Faaliyetinde Bulunan",
+      "new": "Darülacezeye,",
+      "quote": "Aynı Tebliğin; a) (II/F-2.5.) bölümünün başlığında yer alan “Faaliyetinde Bulunan” ibaresinden sonra gelmek üzere “Darülacezeye,” ibaresi, aynı bölümün birinci paragrafında yer alan “faaliyetinde bulunan” ibaresinden sonra gelmek üzere “Darülacezeye,” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-16"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğe (II/F-4.26.) bölümünden sonra gelmek üzere aşağıdaki bölüm eklenmiştir.",
+    "changes": []
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin (IV/A3-1.1.) bölümünün dördüncü paragrafından sonra gelmek üzere aşağıdaki paragraf eklenmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-06-16",
+  "file": "20260616-3.htm",
+  "issue": "33282",
+  "regulation": "TURİZM TESİSLERİNİN NİTELİKLERİNE İLİŞKİN YÖNETMELİĞİN UYGULANMASINA DAİR TEBLİĞ (TEBLİĞ NO: 2019/1)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260616-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=33994&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "27/11/2019 tarihli ve 30961 sayılı Resmî Gazete’de yayımlanan Turizm Tesislerinin Niteliklerine İlişkin Yönetmeliğin Uygulanmasına Dair Tebliğ (Tebliğ No: 2019/1)’in 4 üncü maddesinin beşinci fıkrasının ikinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "beşinci fıkrasının ikinci cümlesi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Ayrıca, tesislerin genel mahallerinde müzik kullanılması halinde, 5/12/1951 tarihli ve 5846 sayılı Fikir ve Sanat Eserleri Kanunu kapsamında faaliyet gösteren ilgili federasyonlardan müzik lisans belgesinin alındığını gösterir belge de başvuruya eklenir, yetkili federasyonlar ve belgenin alınmasına ilişkin hususlar Bakanlıkça belirlenir.",
+      "quote": "27/11/2019 tarihli ve 30961 sayılı Resmî Gazete’de yayımlanan Turizm Tesislerinin Niteliklerine İlişkin Yönetmeliğin Uygulanmasına Dair Tebliğ (Tebliğ No: 2019/1)’in 4 üncü maddesinin beşinci fıkrasının ikinci cümlesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 18 inci maddesinin birinci fıkrasında yer alan “Bakanlığın denetiminde olduğuna” ibaresi “sınıfının Bakanlıkça belirlendiğine” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Bakanlığın denetiminde olduğuna",
+      "new": "sınıfının Bakanlıkça belirlendiğine",
+      "quote": "Aynı Tebliğin 18 inci maddesinin birinci fıkrasında yer alan “Bakanlığın denetiminde olduğuna” ibaresi “sınıfının Bakanlıkça belirlendiğine” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 5",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Belgeli tesislerin müzik lisans belgesi alması için ek süre\nGEÇİCİ MADDE 5- (1) Konaklama tesisleri hariç, bu maddeyi ihdas eden Tebliğle müzik lisans belgesini Bakanlığa ibraz etme zorunluluğu getirilen tesislerden, bu madde yürürlüğe girmeden önce kısmi turizm işletmesi belgesi veya turizm işletmesi belgesi almış olanların, bu belgeyi 31/12/2026 tarihine kadar almaları zorunludur. Yapılan denetimlerde, bu zorunluluğa uyulmadığı tespit edilen tesisler hakkında, Kanun kapsamında işlem yürütülür.",
+      "quote": "Aynı Tebliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-06-16"
+   }
+  ]
+ }
+]

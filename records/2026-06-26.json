@@ -1,0 +1,47 @@
+[
+ {
+  "day": "2026-06-26",
+  "file": "20260626-3.htm",
+  "issue": "33292",
+  "regulation": "İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2025/18)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/06/20260626-3.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "19/7/2025 tarihli ve 32960 sayılı Resmî Gazete’de yayımlanan İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2025/18)’in 4 üncü maddesinin ikinci fıkrasında yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "ikinci fıkrasında yer alan tablo aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "GTP\nEşya Tanımı\nMenşe Ülke\nFirma Unvanı\nDampinge\nKarşı Önlem\n(CIF Bedelin\nYüzdesi)\n7019.11\nCam liflerinden\nuzunluğu 50 mm.yi\ngeçmeyen kırpılmış\niplikler\nMısır Arap\nCumhuriyeti\nJushi Egypt for\nFiberglass Industry\nS.A.E.\n9,58\n7019.12 (1)\nFitiller (1)\nDiğerleri\n14,63\n7019.15\nKimyasal olarak\nbağlanmış takviye\ntabakaları\nBahreyn\nKrallığı\nCPIC Abahsain\nFiberglass W.L.L.\n20\n7019.19\nDiğerleri\nDiğerleri\n23,61\n(1) Rüzgâr türbini kanadı üretiminde kullanılan cam elyaftan dokunmuş mensucatta kullanılan fitillerin dampinge karşı önlemden hariç bırakılmasına karar verilmiştir.",
+      "quote": "19/7/2025 tarihli ve 32960 sayılı Resmî Gazete’de yayımlanan İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2025/18)’in 4 üncü maddesinin ikinci fıkrasında yer alan tablo aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-26"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 5 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(6) Gümrük idarelerince, 7019.12 GTP’sinden yapılacak “rüzgâr türbini kanadı üretiminde kullanılan cam elyaftan dokunmuş mensucatta kullanılan fitiller” ithalatında 27/3/2025 tarihli ve 32854 sayılı Resmî Gazete’de yayımlanan İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2025/1) kapsamında aranan “Üretici/İhracatçı Belgesi”ne ek olarak “Üretim Konusu” kısmında “cam elyaftan mensucat (rüzgâr türbinlerinin kompozit kanatlarında kullanılan)” ibaresi bulunan geçerli Sanayi Sicil Belgesinin ibrazı aranır.",
+      "quote": "Aynı Tebliğin 5 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-06-26"
+   }
+  ]
+ }
+]

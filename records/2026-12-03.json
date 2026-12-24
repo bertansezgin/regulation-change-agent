@@ -1,0 +1,58 @@
+[
+ {
+  "day": "2026-12-03",
+  "file": "20261203-1.htm",
+  "issue": "33449",
+  "regulation": "DEMİROĞLU BİLİM ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM-ÖĞRETİM VE SINAV YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=12801&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "21/1/2009 tarihli ve 27117 sayılı Resmî Gazete’de yayımlanan Demiroğlu Bilim Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 8 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 8- (1) Lisansüstü programlara alınacak öğrenci kontenjanları; anabilim dalının önerisi üzerine Enstitü Kurulu tarafından karara bağlanarak, onaylanmak üzere Senatoya sunulur. Kontenjanlara başvuru için istenen belgeler, başvuru ve sınav tarihleri ile diğer koşullar Rektörlükçe ilan edilir. İstenen belgelerin aslı veya onaylı örneği kabul edilir.",
+      "quote": "21/1/2009 tarihli ve 27117 sayılı Resmî Gazete’de yayımlanan Demiroğlu Bilim Üniversitesi Lisansüstü Eğitim-Öğretim ve Sınav Yönetmeliğinin 8 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-03"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "file": "20261203-3.htm",
+  "issue": "33449",
+  "regulation": "ATIKLARIN KARAYOLUNDA TAŞINMASINA İLİŞKİN TEBLİĞ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20617&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "20/3/2015 tarihli ve 29301 sayılı Resmî Gazete’de yayımlanan Atıkların Karayolunda Taşınmasına İlişkin Tebliğin 14 üncü maddesinin birinci fıkrasının (a) bendinin ilk cümlesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "repeal",
+      "place": "birinci fıkrasının (a) bendinin ilk cümlesi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "20/3/2015 tarihli ve 29301 sayılı Resmî Gazete’de yayımlanan Atıkların Karayolunda Taşınmasına İlişkin Tebliğin 14 üncü maddesinin birinci fıkrasının (a) bendinin ilk cümlesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-03"
+   }
+  ]
+ }
+]

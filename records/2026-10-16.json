@@ -1,0 +1,242 @@
+[
+ {
+  "day": "2026-10-16",
+  "file": "20261016-15.htm",
+  "issue": "33402",
+  "regulation": "EV VE BÜRO TİPİ ELEKTRİK-ELEKTRONİK CİHAZLARIN HAZIRDA BEKLEME, KAPALI VE AĞ BAĞLANTILI HAZIRDA BEKLEME KONUMLARININ ELEKTRİK ENERJİSİ TÜKETİMİ İLE İLGİLİ ÇEVREYE DUYARLI TASARIM GEREKLİLİKLERİNE DAİR TEBLİĞ (2023/826/AB) (SGM-2024/5)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-15.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41245&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "5/1/2025 tarihli ve 32773 sayılı Resmî Gazete’de yayımlanan Ev ve Büro Tipi Elektrik-Elektronik Cihazların Hazırda Bekleme, Kapalı ve Ağ Bağlantılı Hazırda Bekleme Konumlarının Elektrik Enerjisi Tüketimi ile İlgili Çevreye Duyarlı Tasarım Gerekliliklerine Dair Tebliğ (2023/826/AB) (SGM-2024/5)’in 9 uncu maddesinin birinci fıkrasında yer alan “Tüzüğü esas alınarak” ibaresi “Tüzüğü ile bu Tüzükte değişiklik yapan (AB) 2025/2262 sayılı Tüzük esas alınarak” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Tüzüğü esas alınarak",
+      "new": "Tüzüğü ile bu Tüzükte değişiklik yapan (AB) 2025/2262 sayılı Tüzük esas alınarak",
+      "quote": "5/1/2025 tarihli ve 32773 sayılı Resmî Gazete’de yayımlanan Ev ve Büro Tipi Elektrik-Elektronik Cihazların Hazırda Bekleme, Kapalı ve Ağ Bağlantılı Hazırda Bekleme Konumlarının Elektrik Enerjisi Tüketimi ile İlgili Çevreye Duyarlı Tasarım Gerekliliklerine Dair Tebliğ (2023/826/AB) (SGM-2024/5)’in 9 uncu maddesinin birinci fıkrasında yer alan “Tüzüğü esas alınarak” ibaresi “Tüzüğü ile bu Tüzükte değişiklik yapan (AB) 2025/2262 sayılı Tüzük esas alınarak” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin Ek I’inde yer alan 18 inci madde aşağıdaki şekilde değiştirilmiş ve aynı eke aşağıdaki madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "18. Motorla çalışan yapı elemanı: Havalandırma cihazı hariç olmak üzere, şebeke güç kaynağından gelen girdiyi kullanarak hareket edebilen veya dönebilen ya da her ikisini birden yapabilen, binalarda veya ilgili yapılarda kullanılan açma veya konfor cihazını ifade eder. Motorla çalışan yapı elemanı, elektrik motoru veya aktüatör ile kontrol ünitesi içerir ve son kullanıcı tarafından kablolu ve/veya kablosuz kontrol/kontroller aracılığıyla veya bir ağ üzerinden çalıştırılır ya da sensörler kullanılarak otomatik olarak kontrol edilir.",
+      "quote": "Aynı Tebliğin Ek I’inde yer alan 18 inci madde aşağıdaki şekilde değiştirilmiş ve aynı eke aşağıdaki madde eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-10-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin Ek II’sinde yer alan 1 inci maddenin (ğ) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace",
+      "place": "(ğ) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "ğ) Mutfakta gıdaların işlenmesinde kullanılan öğütücüler.",
+      "quote": "Aynı Tebliğin Ek II’sinde yer alan 1 inci maddenin (ğ) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-10-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin Ek IV’ünde yer alan birinci cümleden sonra gelmek üzere aşağıdaki cümle eklenmiş, (c) bendinin birinci cümlesi aşağıdaki şekilde değiştirilmiş ve (d) bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "add",
+      "place": "aynı tebliğin ek ıv’ünde yer alan birinci cümleden sonra gelmek üzere aşağıdaki cümle eklenmiş",
+      "old": "",
+      "new": "Tüm ev tipi kahve makineleri için ölçüm, olası bir hasar veya kazayı önlemek amacıyla kullanıcı müdahalesini gerektiren bir alarm tetiklenmedikçe, son demleme döngüsünün tamamlanmasından sonra veya uygun olduğu durumlarda kireç çözme işleminin, kendi kendini temizleme işleminin veya kullanıcı tarafından gerçekleştirilen herhangi bir işlemin tamamlanmasından sonra yapılır.",
+      "quote": "Aynı Tebliğin Ek IV’ünde yer alan birinci cümleden sonra gelmek üzere aşağıdaki cümle eklenmiş, (c) bendinin birinci cümlesi aşağıdaki şekilde değiştirilmiş ve (d) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-10-16"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-16",
+  "file": "20261016-16.htm",
+  "issue": "33402",
+  "regulation": "EV TİPİ ÇAMAŞIR KURUTMA MAKİNELERİ İLE İLGİLİ ÇEVREYE DUYARLI TASARIM GEREKLİLİKLERİNE DAİR TEBLİĞ (2023/2533/AB) (SGM-2024/3)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-16.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=41243&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "5/1/2025 tarihli ve 32773 sayılı Resmî Gazete’de yayımlanan Ev Tipi Çamaşır Kurutma Makineleri ile İlgili Çevreye Duyarlı Tasarım Gerekliliklerine Dair Tebliğ (2023/2533/AB) (SGM-2024/3)’in 6 ncı maddesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "5/1/2025 tarihli ve 32773 sayılı Resmî Gazete’de yayımlanan Ev Tipi Çamaşır Kurutma Makineleri ile İlgili Çevreye Duyarlı Tasarım Gerekliliklerine Dair Tebliğ (2023/2533/AB) (SGM-2024/3)’in 6 ncı maddesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 10 uncu maddesinin birinci fıkrasındaki “Tüzüğü esas alınarak” ibaresi “Tüzüğü ile bu Tüzükte değişiklik yapan (AB) 2025/2262 sayılı Tüzük esas alınarak” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasındaki “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Tüzüğü esas alınarak",
+      "new": "Tüzüğü ile bu Tüzükte değişiklik yapan (AB) 2025/2262 sayılı Tüzük esas alınarak",
+      "quote": "Aynı Tebliğin 10 uncu maddesinin birinci fıkrasındaki “Tüzüğü esas alınarak” ibaresi “Tüzüğü ile bu Tüzükte değişiklik yapan (AB) 2025/2262 sayılı Tüzük esas alınarak” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-16"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin Ek I’inde yer alan 2 nci, 9 uncu ve 13 üncü maddeler aşağıdaki şekilde değiştirilmiş ve aynı eke aşağıdaki maddeler eklenmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "2. Hazırda bekleme konumu: Ev tipi çamaşır kurutma makinesinin şebeke güç kaynağına bağlı olduğu, amaçlandığı gibi çalışmak için şebeke güç kaynağından gelen enerji girişine bağımlı olduğu ve belirsiz bir süre devam edebilen aşağıdaki işlevlerden yalnızca birini veya birden fazlasını sağladığı durumu ifade eder:\na) Yeniden etkinleştirme işlevi.\nb) Yeniden etkinleştirme işlevi ve yalnızca yeniden etkinleştirme fonksiyonunun etkin olduğuna dair bir gösterge.\nc) Bilgi veya durum ekranı.",
+      "quote": "Aynı Tebliğin Ek I’inde yer alan 2 nci, 9 uncu ve 13 üncü maddeler aşağıdaki şekilde değiştirilmiş ve aynı eke aşağıdaki maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-10-16"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin Ek II’si ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin Ek III’ünde yer alan üçüncü ve dördüncü paragraflar sırasıyla aşağıdaki şekilde değiştirilmiş, 1 inci maddenin (e) bendi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace",
+      "place": "aynı tebliğin ek ııı’ünde yer alan üçüncü ve dördüncü paragraflar sırasıyla aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Ev tipi çamaşır kurutma makinesinin sağladığı işlevlere bağlı olarak program seçiminde, ekranda ve ağ bağlantısı üzerinden tanımlanabilen eko programı, nihai nem içeriği ayarında başka bir değişiklik yapılmadan EEI, yoğuşma verimliliği, program süresi ve hava kaynaklı akustik gürültü emisyonlarının ölçümü ve hesaplanması için kullanılır. Enerji tüketimi, yoğuşma verimliliği ve program süresi eş zamanlı olarak ölçülür.\nAğırlıklı enerji tüketimi, ağırlıklı program süresi ve yoğuşma verimliliğinin hesaplanması, tam yükte üç kurutma döngüsü ve kısmi yükte dört kurutma döngüsü temelinde yapılır.",
+      "quote": "Aynı Tebliğin Ek III’ünde yer alan üçüncü ve dördüncü paragraflar sırasıyla aşağıdaki şekilde değiştirilmiş, 1 inci maddenin (e) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     },
+     {
+      "article": "annex",
+      "action": "repeal",
+      "place": "(e) bendi yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Tebliğin Ek III’ünde yer alan üçüncü ve dördüncü paragraflar sırasıyla aşağıdaki şekilde değiştirilmiş, 1 inci maddenin (e) bendi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-10-16"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin Ek IV’ü ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-10-16",
+  "file": "20261016-18.htm",
+  "issue": "33402",
+  "regulation": "KAMU İHALE GENEL TEBLİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261016-18.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13354&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinden 30 gün sonra yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "22/8/2009 tarihli ve 27327 sayılı Resmî Gazete’de yayımlanan Kamu İhale Genel Tebliğinin 17.3.2 nci maddesinde yer alan “5.000 TL’yi” ibareleri “50.000 TL’yi” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibareleri “…” şeklinde değiştirilmiştir",
+      "old": "5.000 TL’yi",
+      "new": "50.000 TL’yi",
+      "quote": "22/8/2009 tarihli ve 27327 sayılı Resmî Gazete’de yayımlanan Kamu İhale Genel Tebliğinin 17.3.2 nci maddesinde yer alan “5.000 TL’yi” ibareleri “50.000 TL’yi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-15"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 17.4.1 inci maddesinde yer alan “5.000 TL’yi” ibaresi “50.000 TL’yi” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "5.000 TL’yi",
+      "new": "50.000 TL’yi",
+      "quote": "Aynı Tebliğin 17.4.1 inci maddesinde yer alan “5.000 TL’yi” ibaresi “50.000 TL’yi” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-15"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 24",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Başlamış olan ihaleler\nGEÇİCİ MADDE 24- (1) Bu maddeyi yürürlüğe koyan Tebliğin yürürlüğe girdiği tarihten önce ilanı veya yazılı olarak duyurusu yapılmış olan ihaleler, ilanın veya duyurunun yapıldığı tarihte yürürlükte olan Tebliğ hükümlerine göre sonuçlandırılır.",
+      "quote": "Aynı Tebliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-11-15"
+   }
+  ]
+ }
+]

@@ -1,0 +1,565 @@
+[
+ {
+  "day": "2026-10-19",
+  "file": "20261019-1.htm",
+  "issue": "33405",
+  "regulation": "ELEKTRİK PİYASASI BAĞLANTI VE SİSTEM KULLANIM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=19357&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "28/1/2014 tarihli ve 28896 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Bağlantı ve Sistem Kullanım Yönetmeliğinin 14 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(10) Anlaşma gücünden daha fazla kurulu güçte depolama tesisi kurmak isteyen tüketiciler, şebekeye enerji verilmesinin önlenmesine ve şebekeden enerji çekilmesinde mevcut anlaşma gücünün aşılmamasına yönelik otomatik güç kontrol ünitesi ile enerji kesme sistemi tesis etmek ve gerekli tüm tedbirleri almak ile yükümlüdür.",
+      "quote": "28/1/2014 tarihli ve 28896 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Bağlantı ve Sistem Kullanım Yönetmeliğinin 14 üncü maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 16 ncı maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "16",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(4) Üretim lisansı sahibi kullanıcılar lisansları iptal edilmediği veya sona ermediği sürece dağıtım sisteminden ayrılmayı talep edemezler. Ancak, dağıtım sistemine bağlı bir üretim tesisinin ilgili mevzuat kapsamında iletim sistemine bağlanmasının talep edilmesi durumunda, ilgili lisans sahibi tüzel kişinin lisansındaki bağlantı noktasının tadil edilmesinden sonra ilgili dağıtım şirketine dağıtım sisteminden ayrılma talebinde bulunabilir.",
+      "quote": "Aynı Yönetmeliğin 16 ncı maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 21 inci maddesinin ikinci fıkrasında yer alan “bağlantı anlaşması ile eş zamanlı olarak,” ibaresi “bağlantı anlaşmasının imzalanmasından sonra en geç otuz gün içerisinde” olarak değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” olarak değiştirilmiştir",
+      "old": "bağlantı anlaşması ile eş zamanlı olarak,",
+      "new": "bağlantı anlaşmasının imzalanmasından sonra en geç otuz gün içerisinde",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesinin ikinci fıkrasında yer alan “bağlantı anlaşması ile eş zamanlı olarak,” ibaresi “bağlantı anlaşmasının imzalanmasından sonra en geç otuz gün içerisinde” olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(4) Kullanıcılar, Dağıtım Sistem Kullanım Anlaşmasının 14 üncü maddesi kapsamında belirlenen teminat tutarı kadar kesin ve süresiz banka teminat mektubunu ya da nakit teminatı dağıtım şirketine sunmakla yükümlüdür. Kullanıcı tarafından tercih edilmesi halinde bu yükümlülük e-teminat mektubu sunularak yerine getirilebilir. İlgili madde kapsamında teminat artırımının gerekmesi halinde, dağıtım şirketi tarafından kullanıcıya yapılan yazılı bildirimi müteakip on iş günü içerisinde ek teminat verilmek sureti ile teminat yükümlülüğü yerine getirilir. Kullanıcının dağıtım şirketi uhdesinde bulundurması gereken teminat tutarından daha fazla teminatın bulunması ve kullanıcı tarafından talep edilmesi halinde, fazla teminat on iş günü içerisinde dağıtım şirketi tarafından iade edilir.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "24",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "(5) Dağıtım Sistem Kullanım Anlaşması kapsamında kullanıcının, dağıtım şirketi uhdesinde bulundurması gereken teminat tutarının %20’si ve üzerinde teminat eksikliğinin olması halinde, söz konusu yükümlülüğünü yerine getirmeyen kullanıcı dağıtım şirketi tarafından Kuruma bildirilir.\n(6) Dağıtım Sistem Kullanım Anlaşmasının 14 üncü maddesi kapsamında belirlenen teminat tutarlarının hesaplanmasına esas azami oran, kullanıcı tarafından son yirmi dört ay içerisinde sistem kullanım faturalarının eksiksiz olarak ödenmesi ve teminat temerrüdüne düşülmemiş olması halinde, ilgili kullanıcı için en fazla 1 kat olarak uygulanır.",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddeye aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 15",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Teminatların iade edilmesi\nGEÇİCİ MADDE 15- (1) 24 üncü maddenin altıncı fıkrası kapsamında oluşan fazla teminatlar, bu maddenin yürürlüğe girdiği tarihten itibaren bir ay içerisinde dağıtım şirketi tarafından ilgili kullanıcılara iade edilir.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-19",
+  "file": "20261019-3.htm",
+  "issue": "33405",
+  "regulation": "ELEKTRİK PİYASASI LİSANS YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18985&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "2/11/2013 tarihli ve 28809 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Lisans Yönetmeliğinin 12 nci maddesinin beşinci fıkrasının (f) bendinde yer alan “kapasitesine” ibaresi “gücüne” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "beşinci fıkrasının (f) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "kapasitesine",
+      "new": "gücüne",
+      "quote": "2/11/2013 tarihli ve 28809 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Lisans Yönetmeliğinin 12 nci maddesinin beşinci fıkrasının (f) bendinde yer alan “kapasitesine” ibaresi “gücüne” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 18 inci maddesinin beşinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "18",
+      "action": "add",
+      "place": "beşinci fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Depolamalı elektrik üretim tesisleri için (a) bendi kapsamında sunulacak belgelerde elektrik depolama ünitesinin gücü dikkate alınır.",
+      "quote": "Aynı Yönetmeliğin 18 inci maddesinin beşinci fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 20 nci maddesinin dördüncü fıkrasının (ç) bendinde yer alan “kapasitesi” ibaresi “gücü” şeklinde, aynı maddenin altıncı fıkrasında yer alan “kapasitesine” ibaresi “gücüne” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "20",
+      "action": "replace_phrase",
+      "place": "dördüncü fıkrasının (ç) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "kapasitesi",
+      "new": "gücü",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin dördüncü fıkrasının (ç) bendinde yer alan “kapasitesi” ibaresi “gücü” şeklinde, aynı maddenin altıncı fıkrasında yer alan “kapasitesine” ibaresi “gücüne” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "20",
+      "action": "replace_phrase",
+      "place": "altıncı fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "kapasitesine",
+      "new": "gücüne",
+      "quote": "Aynı Yönetmeliğin 20 nci maddesinin dördüncü fıkrasının (ç) bendinde yer alan “kapasitesi” ibaresi “gücü” şeklinde, aynı maddenin altıncı fıkrasında yer alan “kapasitesine” ibaresi “gücüne” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 24 üncü maddesinin on dokuzuncu fıkrasının (b) bendinde yer alan “kapasitesi” ibaresi “gücü” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "24",
+      "action": "replace_phrase",
+      "place": "on dokuzuncu fıkrasının (b) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "kapasitesi",
+      "new": "gücü",
+      "quote": "Aynı Yönetmeliğin 24 üncü maddesinin on dokuzuncu fıkrasının (b) bendinde yer alan “kapasitesi” ibaresi “gücü” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 34 üncü maddesinin on beşinci fıkrasında yer alan “aynı” ibaresi “ilişkili olduğu izlenimi verebilecek ünvan,” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "34",
+      "action": "replace_phrase",
+      "place": "on beşinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "aynı",
+      "new": "ilişkili olduğu izlenimi verebilecek ünvan,",
+      "quote": "Aynı Yönetmeliğin 34 üncü maddesinin on beşinci fıkrasında yer alan “aynı” ibaresi “ilişkili olduğu izlenimi verebilecek ünvan,” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 34/A maddesinin yedinci fıkrasında yer alan “aynı” ibaresi “ilişkili olduğu izlenimi verebilecek ünvan,” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "34/a",
+      "action": "replace_phrase",
+      "place": "yedinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "aynı",
+      "new": "ilişkili olduğu izlenimi verebilecek ünvan,",
+      "quote": "Aynı Yönetmeliğin 34/A maddesinin yedinci fıkrasında yer alan “aynı” ibaresi “ilişkili olduğu izlenimi verebilecek ünvan,” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 35 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "35",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(6) Kurul tarafından daha önce bu madde kapsamında mücbir sebep olarak kabul edilen bir olayın, yatırımın tamamlanmasını engelleyici nitelikte sürekli hale gelmesi durumunda, söz konusu olay Kurul tarafından bu madde kapsamında değerlendirilmez.",
+      "quote": "Aynı Yönetmeliğin 35 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 45 inci maddesinin yedinci fıkrasının son cümlesi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "45",
+      "action": "replace",
+      "place": "yedinci fıkrasının son cümlesi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Depolamalı elektrik üretim tesisine ilişkin lisans başvurusunda sunulan teminat, üretim tesisinin tamamı işletmeye geçinceye kadar iade edilmez.",
+      "quote": "Aynı Yönetmeliğin 45 inci maddesinin yedinci fıkrasının son cümlesi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "45",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Bu kapsamda depolama ünitelerine ilişkin teminat iadesinde, kabulü yapılan depolama ünitesinin gücü dikkate alınır.",
+      "quote": "Aynı Yönetmeliğin 45 inci maddesinin yedinci fıkrasının son cümlesi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-19",
+  "file": "20261019-4.htm",
+  "issue": "33405",
+  "regulation": "ELEKTRİK PİYASASI YAN HİZMETLER YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24112&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "26/11/2017 tarihli ve 30252 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Yan Hizmetler Yönetmeliğinin 31/C maddesinin üçüncü fıkrasının (a) bendine (13) numaralı alt bentten sonra gelmek üzere aşağıdaki (14) numaralı alt bent eklenmiş, sonraki alt bent buna göre teselsül ettirilmiş ve aynı maddenin altıncı fıkrasında yer alan “eşit miktarda” ibaresi “eşit oranda” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "31/c",
+      "action": "add",
+      "place": "üçüncü fıkrasının (a) bendine (13) numaralı alt bentten sonra gelmek üzere aşağıdaki (14) numaralı alt bent eklenmiş",
+      "old": "",
+      "new": "14) Dağıtım sisteminden bağlı tüketim tesislerinin sayaç bilgileri ile anlaşma gücü değerini içeren ve ilgili dağıtım lisansı sahibi tüzel kişi tarafından onaylanacak belge,",
+      "quote": "26/11/2017 tarihli ve 30252 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Yan Hizmetler Yönetmeliğinin 31/C maddesinin üçüncü fıkrasının (a) bendine (13) numaralı alt bentten sonra gelmek üzere aşağıdaki (14) numaralı alt bent eklenmiş, sonraki alt bent buna göre teselsül ettirilmiş ve aynı maddenin altıncı fıkrasında yer alan “eşit miktarda” ibaresi “eşit oranda” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "31/c",
+      "action": "replace_phrase",
+      "place": "altıncı fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "eşit miktarda",
+      "new": "eşit oranda",
+      "quote": "26/11/2017 tarihli ve 30252 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Yan Hizmetler Yönetmeliğinin 31/C maddesinin üçüncü fıkrasının (a) bendine (13) numaralı alt bentten sonra gelmek üzere aşağıdaki (14) numaralı alt bent eklenmiş, sonraki alt bent buna göre teselsül ettirilmiş ve aynı maddenin altıncı fıkrasında yer alan “eşit miktarda” ibaresi “eşit oranda” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin 31/E maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiş ve aynı maddenin dördüncü fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": []
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 31/F maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "31/f",
+      "action": "replace",
+      "place": "altıncı fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(6) Toplayıcının toplayıcılık hizmeti anlaşması yaptıkları tüketim tesislerinin, TEİAŞ tarafından talimat verilen her bir saat için sağladıkları toplam talep tarafı katılım miktarının, verilen talimat miktarına oranına göre izleme sonuçları;\na) Verilen aktivasyon talimatı miktarından daha az yük düşülmesi durumunda, talimat verilen miktar ile düşülen yük miktarı arasındaki fark talimat miktarının;\n1) %10’una eşit veya daha küçük ise “sağladı”,\n2) %10’u ile %25 arasında ise “sağlamadı”,\n3) %25’ine eşit veya daha büyük ise “katılmadı”,\nb) Verilen aktivasyon talimatı miktarından daha fazla yük düşülmesi durumunda, talimat verilen aktivasyon miktarı ile düşülen yük miktarı arasındaki fark talimat miktarının;\n1) %50’sine eşit veya daha küçük ise “sağladı”,\n2) %50’sinden daha büyük ise “sağlamadı”,\nc) Aktivasyon talimatının başlangıcından en az 1 saat öncesinde iletim sistemi işletmecisinden onay alınmak şartıyla aktivasyon talimat miktarının %50’sinden daha büyük olacak şekilde yük düşülmesi durumunda aktivasyon talimatı “sağladı”,\nolarak değerlendirilir.",
+      "quote": "Aynı Yönetmeliğin 31/F maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 31/G maddesinin birinci fıkrasında yer alan “kapasite bedeli ödenir ancak” ibaresi yürürlükten kaldırılmış ve aynı maddenin ikinci fıkrasında yer alan “uzlaştırma dönemi için de” ibaresi “kritik ay içerisindeki izleme sonucu “katılmadı” olan toplam saat sayısının talimat verilen toplam saat sayısına oranı kadar” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "31/g",
+      "action": "repeal_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "kapasite bedeli ödenir ancak",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 31/G maddesinin birinci fıkrasında yer alan “kapasite bedeli ödenir ancak” ibaresi yürürlükten kaldırılmış ve aynı maddenin ikinci fıkrasında yer alan “uzlaştırma dönemi için de” ibaresi “kritik ay içerisindeki izleme sonucu “katılmadı” olan toplam saat sayısının talimat verilen toplam saat sayısına oranı kadar” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "31/g",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "uzlaştırma dönemi için de",
+      "new": "kritik ay içerisindeki izleme sonucu “katılmadı” olan toplam saat sayısının talimat verilen toplam saat sayısına oranı kadar",
+      "quote": "Aynı Yönetmeliğin 31/G maddesinin birinci fıkrasında yer alan “kapasite bedeli ödenir ancak” ibaresi yürürlükten kaldırılmış ve aynı maddenin ikinci fıkrasında yer alan “uzlaştırma dönemi için de” ibaresi “kritik ay içerisindeki izleme sonucu “katılmadı” olan toplam saat sayısının talimat verilen toplam saat sayısına oranı kadar” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 12 nci maddesinde yer alan “1/9/2026” ibaresi “31/12/2026” olarak değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 12",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” olarak değiştirilmiştir",
+      "old": "1/9/2026",
+      "new": "31/12/2026",
+      "quote": "Aynı Yönetmeliğin geçici 12 nci maddesinde yer alan “1/9/2026” ibaresi “31/12/2026” olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-19",
+  "file": "20261019-5.htm",
+  "issue": "33405",
+  "regulation": "ELEKTRİK PİYASASINDA DEPOLAMA FAALİYETLERİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=38588&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "9/5/2021 tarihli ve 31479 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasasında Depolama Faaliyetleri Yönetmeliğinin 6 ncı maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Tüketiciler tarafından; ilgili şebeke işletmecisi tarafından uygun bağlantı görüşü verilmesi ve aynı ölçüm noktasında olması kaydıyla elektrik depolama tesisi kurulabilir. Ancak, anlaşma gücünden daha yüksek kurulu güçte depolama tesisi kurmak isteyen tüketiciler 28/1/2014 tarihli ve 28896 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasası Bağlantı ve Sistem Kullanım Yönetmeliğinin 14 üncü maddesinde belirtilen ünite ve sistemleri kurmak ile yükümlüdür.",
+      "quote": "9/5/2021 tarihli ve 31479 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasasında Depolama Faaliyetleri Yönetmeliğinin 6 ncı maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-19",
+  "file": "20261019-6.htm",
+  "issue": "33405",
+  "regulation": "ELEKTRİK PİYASASINDA LİSANSSIZ ELEKTRİK ÜRETİM YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-6.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=31502&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/5/2019 tarihli ve 30772 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasasında Lisanssız Elektrik Üretim Yönetmeliğinin 21 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(8) Elektrik dağıtım şirketleri ve dağıtım lisansı sahibi OSB/EB’ler, dengeleme güç piyasası kapsamında verilen acil durum talimatlarının yerine getirilmesi için dağıtım sisteminden bağlı ve Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinin 75 inci maddesinin dördüncü fıkrası kapsamında olan lisanssız elektrik üretim tesislerini uzaktan kontrol edebilir. İlgili şebeke işletmecisi, acil durumun sona erme zamanından itibaren 15 dakika içerisinde, acil durumun sona erdiğini lisanssız üretim tesisi sahibi gerçek veya tüzel kişilere telefon ve kalıcı veri saklayıcısı ile bildirmekle yükümlüdür. Bildirimden sonra lisanssız elektrik üretim tesisinin yeniden enerjilendirilmesi, lisanssız elektrik üretim tesisi sahibinin sorumluluğundadır.",
+      "quote": "12/5/2019 tarihli ve 30772 sayılı Resmî Gazete’de yayımlanan Elektrik Piyasasında Lisanssız Elektrik Üretim Yönetmeliğinin 21 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 26 ncı maddesinin altıncı fıkrasının (a) bendinde yer alan “ikinci” ibaresi “üçüncü” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "26",
+      "action": "replace_phrase",
+      "place": "altıncı fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "ikinci",
+      "new": "üçüncü",
+      "quote": "Aynı Yönetmeliğin 26 ncı maddesinin altıncı fıkrasının (a) bendinde yer alan “ikinci” ibaresi “üçüncü” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 28 inci maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "28",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) Üretim ve tüketim tesisinin aynı dağıtım bölgesinde yer aldığı ancak aynı ölçüm noktasında yer almadığı durumlarda, üretim tesisinin üretim tesis sahasında yer alan her türlü yapı ve ekipmanın çalışmasına bağlı oluşacak iç tüketim miktarı, üretim tesisi ile ilişkilendirilen tüketim tesisi veya tesislerinin tüketimlerine eklenmek suretiyle mahsuplaşmaya dahil edilir. Üretim tesisi ile ilişkilendirilen aynı bölgede bir tüketim tesisinin bulunmaması durumunda; üretim tesisinin üretim tesis sahasında yer alan her türlü yapı ve ekipmanın çalışmasına bağlı olarak oluşacak iç tüketim miktarına karşılık gelen tüketim miktarı; abonelik şartı aranmaksızın, görevli tedarik şirketi tarafından, üretim tesisiyle ilişkili tüketim tesislerine ait abone gruplarına ait en yüksek perakende tek zamanlı aktif enerji bedeli üzerinden üreticiye aylık olarak fatura edilir. Üretim tesisi ile ilişkilendirilen aynı bölgede bir tüketim tesisinin bulunmaması ve ilişkili tüketim tesislerinin iletimden bağlı olması halinde ise; üretim tesisinin üretim tesis sahasında yer alan her türlü yapı ve ekipmanın çalışmasına bağlı olarak oluşacak iç tüketim miktarına karşılık gelen tüketim miktarı; abonelik şartı aranmaksızın, görevli tedarik şirketi tarafından, iletim sistemi kullanıcılarına ait perakende tek zamanlı enerji bedeli üzerinden üreticiye aylık olarak fatura edilir.",
+      "quote": "Aynı Yönetmeliğin 28 inci maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin ek 3 üncü maddesinin birinci fıkrasında yer alan “elektriksel gücüne kadar” ibaresinden sonra gelmek üzere “kapasite sınırlaması olmaksızın” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "ek 3",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "elektriksel gücüne kadar",
+      "new": "kapasite sınırlaması olmaksızın",
+      "quote": "Aynı Yönetmeliğin ek 3 üncü maddesinin birinci fıkrasında yer alan “elektriksel gücüne kadar” ibaresinden sonra gelmek üzere “kapasite sınırlaması olmaksızın” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki ek madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "ek 4",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Lisanssız elektrik üretim tesislerinin dengeleme güç piyasası kapsamında talimatlandırılması\nEK MADDE 4- (1) Sistem İşletmecisi tarafından verilen acil durum yük atma talimatlarına uymayan lisanssız elektrik üretim tesisleri için ilgili uzlaştırma döneminde verilen talimatın yerine getirilmeyen kısmına tekabül eden üretim miktarı için herhangi bir ödeme yapılmaz. Bu kapsamda ilgisine göre;\na) YEK Kanununa ekli I sayılı Cetvelde yer alan fiyat,\nb) 12/6/2026 tarihli ve 11415 sayılı Cumhurbaşkanı Kararının Eki Kararı kapsamında uygulanacak fiyat,\nc) Lisanssız üretim tesisinin 28 inci madde çerçevesinde ihtiyaç fazlası enerjiye ilişkin fiyatın belirlenmesinde esas alınan abone grubu ve kademe tarife fiyatı,\nkullanılarak görevli tedarik şirketleri ve/veya toplayıcılar tarafından belirlenen tutar, ilgili lisanssız üreticilerden tahsil edilir. Söz konusu tutarlar toplamı, YEK toplam bedeli içerisinde değerlendirilmesini teminen piyasa işletmecisine bildirilir.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki ek madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 14",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Dağıtım sistemine bağlantı anlaşmasına ilişkin ek hükümler\nGEÇİCİ MADDE 14- (1) Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinin 75 inci maddesinin dördüncü fıkrası kapsamında olan lisanssız üreticiler, bu maddenin yürürlüğe girdiği tarihten itibaren altmış gün içerisinde, mevcut bağlantı anlaşmalarının Kurul tarafından onaylanmış olan Lisanssız Elektrik Üreticileri İçin Dağıtım Sistemine Bağlantı Anlaşmasının genel hükümlerine uygun olarak revize edilmesi için ilgili şebeke işletmecisine başvuruda bulunmakla yükümlüdür. Belirtilen süre içerisinde lisanssız üreticiler tarafından anlaşmanın revize edilmesi için başvuru yapılmaması durumunda Kurul tarafından onaylanmış ve yürürlükte olan anlaşma hükümleri kapsamında işlem tesis edilir.\n(2) Lisanssız Elektrik Üreticileri İçin Dağıtım Sistemine Bağlantı Anlaşmasının 16 ncı maddesinin birinci fıkrasının (f) ve (g) bentleri kapsamındaki cezai şartlar, 30/4/2027 tarihine kadar uygulanmaz.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   }
+  ]
+ },
+ {
+  "day": "2026-10-19",
+  "file": "20261019-7.htm",
+  "issue": "33405",
+  "regulation": "ORGANİZE SANAYİ BÖLGELERİNİN VE ENDÜSTRİ BÖLGELERİNİN ELEKTRİK PİYASASI FAALİYETLERİNE İLİŞKİN YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261019-7.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40876&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "25/7/2024 tarihli ve 32612 sayılı Resmî Gazete’de yayımlanan Organize Sanayi Bölgelerinin ve Endüstri Bölgelerinin Elektrik Piyasası Faaliyetlerine İlişkin Yönetmeliğin 7 nci maddesine aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "(3) Dağıtım lisansı sahibi OSB ve EB’den sorumlu tüzel kişi, 28/5/2014 tarihli ve 29013 mükerrer sayılı Resmî Gazete’de yayımlanan Elektrik Şebeke Yönetmeliği ve Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinin acil durumlara ilişkin hükümleri çerçevesinde, görevli tedarik şirketleri tarafından kendilerine iletilen lisanssız elektrik üretim tesislerine ilişkin yük atma talimatlarını yerine getirmekle yükümlüdür. Talimatların yerine getirilmemesi durumunda Kanunun 16 ncı maddesi kapsamında öngörülen yaptırımlar uygulanır.\n(4) Dağıtım lisansı sahibi OSB ve EB’den sorumlu tüzel kişi, Elektrik Şebeke Yönetmeliğinin dördüncü bölümünde düzenlenen acil durum önlemleri kapsamında TEİAŞ tarafından verilecek talimatlara uymakla yükümlüdür. Talimatların yerine getirilmemesi durumunda Kanunun 16 ncı maddesi kapsamında öngörülen yaptırımlar uygulanır.",
+      "quote": "25/7/2024 tarihli ve 32612 sayılı Resmî Gazete’de yayımlanan Organize Sanayi Bölgelerinin ve Endüstri Bölgelerinin Elektrik Piyasası Faaliyetlerine İlişkin Yönetmeliğin 7 nci maddesine aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesine aşağıdaki fıkralar eklenmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "add",
+      "place": "aşağıdaki fıkralar eklenmiştir",
+      "old": "",
+      "new": "(4) Dağıtım lisansı sahibi OSB ve EB’den sorumlu tüzel kişi, Elektrik Şebeke Yönetmeliği ve Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliğinin acil durumlara ilişkin hükümleri çerçevesinde, dağıtım sistemlerine bağlı olan lisanssız üretim tesislerine ilişkin bilgileri ve talimat kapsamındaki tesislerin talimatın yerine getirilmesine ilişkin bilgilerini görevli tedarik şirketleri ile paylaşmakla yükümlüdür. Veri iletim yükümlülüğünün yerine getirilmemesi durumunda Kanunun 16 ncı maddesi kapsamında öngörülen yaptırımlar uygulanır.\n(5) Dağıtım lisansı sahibi OSB ve EB’den sorumlu tüzel kişi Elektrik Şebeke Yönetmeliğinin dördüncü bölümünde düzenlenen acil durum önlemleri kapsamında talep edilen verileri süresi içerisinde TEİAŞ’a eksiksiz şekilde bildirmekle yükümlüdür. Veri iletim yükümlülüğünün yerine getirilmemesi durumunda Kanunun 16 ncı maddesi kapsamında öngörülen yaptırımlar uygulanır.",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesine aşağıdaki fıkralar eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-10-19"
+   }
+  ]
+ }
+]
