@@ -2,7 +2,14 @@
 import datetime as dt
 import json
 
+import pytest
+
 from regagent import daily
+
+
+@pytest.fixture(autouse=True)
+def site_is_up(monkeypatch):
+    monkeypatch.setattr(daily.current, "answers", lambda: True)
 
 
 def rec(file, state):

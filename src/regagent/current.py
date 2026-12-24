@@ -38,6 +38,15 @@ def search(phrase: str, kind: str) -> list[dict]:
     raise RuntimeError("search is refusing requests")
 
 
+def answers() -> bool:
+    """One short try, so that a day on which the site is down does not cost half an hour of waiting."""
+    try:
+        with urllib.request.urlopen(urllib.request.Request("https://www.mevzuat.gov.tr/", headers=HEADERS), timeout=20) as r:
+            return r.status == 200
+    except (urllib.error.URLError, TimeoutError, ConnectionError):
+        return False
+
+
 def same_day(a: str, b: str) -> bool:
     return [int(x) for x in re.split(r"[./]", a)] == [int(x) for x in re.split(r"[./]", b)]
 

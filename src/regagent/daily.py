@@ -11,7 +11,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import gazette, prepare, publish
+from . import current, gazette, prepare, publish
 
 BACK = 3  # days read again on every run, for issues that appear late
 WAIT = 60  # days during which an unconfirmed document is looked at again
@@ -59,9 +59,10 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
             path = work / "gazette" / d["day"] / d["file"]
             if d["amends"] and path.exists() and (d["file"] not in known or unfinished(known[d["file"]])):
                 jobs[d["file"]] = path
+    official = current.answers()  # does the site with the consolidated texts answer today?
     since = (today - dt.timedelta(days=WAIT)).isoformat()
     for r in known.values():
-        if r["day"] >= since and unfinished(r) and r["file"] not in jobs:
+        if official and r["day"] >= since and unfinished(r) and r["file"] not in jobs:
             path = work / "gazette" / r["day"] / r["file"]
             path.parent.mkdir(parents=True, exist_ok=True)
             try:
@@ -72,7 +73,7 @@ def run(work: Path, records: Path, today: dt.date) -> dict:
             if raw:
                 path.write_bytes(raw)
                 jobs[r["file"]] = path
-    read, official = 0, True  # official: does the site with the consolidated texts answer today?
+    read = 0
     for name, path in jobs.items():
         if not official and name in known:
             continue  # nothing new can be learned about it today
