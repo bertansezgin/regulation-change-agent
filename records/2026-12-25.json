@@ -1,0 +1,400 @@
+[
+ {
+  "day": "2026-12-25",
+  "file": "20261225-1.htm",
+  "issue": "33471",
+  "regulation": "İŞKOLLARI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-1.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=16855&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "19/12/2012 tarihli ve 28502 sayılı Resmî Gazete’de yayımlanan İşkolları Yönetmeliğinin EK-l’inde yer alan 10 numaralı Ticaret, Büro, Eğitim ve Güzel Sanatlar işkolu tablosunda bulunan 88.99 kod numaralı “Başka yerde sınıflandırılmamış barınacak yer sağlanmaksızın verilen diğer sosyal yardım hizmetleri” satırı yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "repeal",
+      "place": "19/12/2012 tarihli ve 28502 sayılı resmî gazete’de yayımlanan yönetmeliğinin ek-l’inde yer alan 10 numaralı ticaret, büro, eğitim ve güzel sanatlar işkolu tablo",
+      "old": "",
+      "new": "",
+      "quote": "19/12/2012 tarihli ve 28502 sayılı Resmî Gazete’de yayımlanan İşkolları Yönetmeliğinin EK-l’inde yer alan 10 numaralı Ticaret, Büro, Eğitim ve Güzel Sanatlar işkolu tablosunda bulunan 88.99 kod numaralı “Başka yerde sınıflandırılmamış barınacak yer sağlanmaksızın verilen diğer sosyal yardım hizmetleri” satırı yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin EK-l’inde yer alan 17 numaralı Sağlık ve Sosyal Hizmetler işkolu tablosuna 88.10 satırından sonra gelmek üzere aşağıdaki satır eklenmiştir.",
+    "changes": []
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin EK-l’inde yer alan 10 numaralı Ticaret, Büro, Eğitim ve Güzel Sanatlar işkolu tablosuna 18.12.08 satırından önce gelmek üzere aşağıdaki satır eklenmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-12-25",
+  "file": "20261225-2.htm",
+  "issue": "33471",
+  "regulation": "BİNALARDA ENERJİ PERFORMANSI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=13594&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "5/12/2008 tarihli ve 27075 sayılı Resmî Gazete’de yayımlanan Binalarda Enerji Performansı Yönetmeliğinin 5 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Yeni bina tasarımında bu Yönetmelik hükümleri uygulanır. İnşasına başlanmış veya yapımı tamamlanmış binalarda esaslı tadilat yapılması hâlinde; NSEB’e ilişkin hususlar bakımından, bu Yönetmeliğin ilk yapı ruhsatının alındığı tarihte yürürlükte bulunan hükümleri, diğer hususlar bakımından ise bu Yönetmeliğin tadilat ruhsatının veya yeniden yapı ruhsatının alındığı tarihte yürürlükte bulunan hükümleri uygulanır. Bu binalar için, enerji verimliliği bakımından esaslı tadilat kapsamına giren herhangi bir değişiklik yapılmaksızın yeniden yapı ruhsatı düzenlenmesi hâlinde, bu Yönetmeliğin ilk yapı ruhsatının alındığı tarihte yürürlükte bulunan hükümleri uygulanır.",
+      "quote": "5/12/2008 tarihli ve 27075 sayılı Resmî Gazete’de yayımlanan Binalarda Enerji Performansı Yönetmeliğinin 5 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-25",
+  "file": "20261225-3.htm",
+  "issue": "33471",
+  "regulation": "GÜMRÜKSÜZ SATIŞ MAĞAZALARI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23831&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinden bir ay sonra yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "8/8/2017 tarihli ve 30148 sayılı Resmî Gazete’de yayımlanan Gümrüksüz Satış Mağazaları Yönetmeliğinin 15 inci maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve yedinci fıkrası yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace",
+      "place": "dördüncü fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(4) Eşyanın, firmanın deposundan aynı gümrük müdürlüğü denetimi altındaki bir mağazasına sevki ya da firmanın mağazasından aynı gümrük müdürlüğü denetimi altındaki deposuna iadesi, 16 ncı madde çerçevesinde gümrük müdürlüğüne elektronik bildirim yapılması suretiyle gerçekleştirilir. Gün içinde yapılan eşya sevklerine, en geç takip eden iş günü sonunda gümrük müdürlüğü tarafından elektronik ortamda onay verilmek suretiyle işlem tamamlanır. Depodan eşya çıkışında ve depoya eşya girişinde yetkilendirilmiş gümrük müşaviri tarafından tespit işlemi yapılır. Ayrıca işletmeci tarafından mağaza ve depo stok kayıtlarında gerekli düzeltme yapılır.",
+      "quote": "8/8/2017 tarihli ve 30148 sayılı Resmî Gazete’de yayımlanan Gümrüksüz Satış Mağazaları Yönetmeliğinin 15 inci maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve yedinci fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "waiting"
+     },
+     {
+      "article": "15",
+      "action": "repeal",
+      "place": "ve yedinci fıkrası yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "8/8/2017 tarihli ve 30148 sayılı Resmî Gazete’de yayımlanan Gümrüksüz Satış Mağazaları Yönetmeliğinin 15 inci maddesinin dördüncü fıkrası aşağıdaki şekilde değiştirilmiş ve yedinci fıkrası yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Bir firmanın aynı gümrük müdürlüğü denetimi altında bulunan bir mağazasından diğer mağazasına eşya sevki 16 ncı madde çerçevesinde gümrük müdürlüğüne elektronik bildirim yapılması suretiyle gerçekleştirilir. Gün içinde yapılan eşya sevklerine, en geç takip eden iş günü sonunda gümrük müdürlüğü tarafından elektronik ortamda onay verilmek suretiyle işlem tamamlanır. Ayrıca işletmeci tarafından mağazaların stok kayıtlarında gerekli düzeltme yapılır.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2027-01-25"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-25",
+  "file": "20261225-4.htm",
+  "issue": "33471",
+  "regulation": "MOTORLU KARA TAŞITLARININ TİCARETİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40940&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "27/8/2024 tarihli ve 32645 sayılı Resmî Gazete’de yayımlanan Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmeliğin geçici 2 nci maddesinde yer alan birinci “altı” ibaresi “dört” şeklinde değiştirilmiş, “ve altı bin kilometre” ibaresi yürürlükten kaldırılmış, “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 2",
+      "action": "replace_phrase",
+      "place": "yer alan birinci “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "altı",
+      "new": "dört",
+      "quote": "27/8/2024 tarihli ve 32645 sayılı Resmî Gazete’de yayımlanan Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmeliğin geçici 2 nci maddesinde yer alan birinci “altı” ibaresi “dört” şeklinde değiştirilmiş, “ve altı bin kilometre” ibaresi yürürlükten kaldırılmış, “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 2",
+      "action": "repeal_phrase",
+      "place": "“…” ibaresi yürürlükten kaldırılmış",
+      "old": "ve altı bin kilometre",
+      "new": "",
+      "quote": "27/8/2024 tarihli ve 32645 sayılı Resmî Gazete’de yayımlanan Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmeliğin geçici 2 nci maddesinde yer alan birinci “altı” ibaresi “dört” şeklinde değiştirilmiş, “ve altı bin kilometre” ibaresi yürürlükten kaldırılmış, “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 2",
+      "action": "replace_phrase",
+      "place": "“…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "1/7/2026",
+      "new": "1/7/2027",
+      "quote": "27/8/2024 tarihli ve 32645 sayılı Resmî Gazete’de yayımlanan Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmeliğin geçici 2 nci maddesinde yer alan birinci “altı” ibaresi “dört” şeklinde değiştirilmiş, “ve altı bin kilometre” ibaresi yürürlükten kaldırılmış, “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 3 üncü maddesinin ikinci fıkrasında yer alan “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "geçici 3",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "1/7/2026",
+      "new": "1/7/2027",
+      "quote": "Aynı Yönetmeliğin geçici 3 üncü maddesinin ikinci fıkrasında yer alan “1/7/2026” ibaresi “1/7/2027” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-25",
+  "file": "20261225-7.htm",
+  "issue": "33471",
+  "regulation": "ENERJİ KİMLİK BELGESİ UZMANLARININ EĞİTİM VE DENETİMLERİNE DAİR TEBLİĞ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-7.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=36216&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "7/1/2021 tarihli ve 31357 sayılı Resmî Gazete’de yayımlanan Enerji Kimlik Belgesi Uzmanlarının Eğitim ve Denetimlerine Dair Tebliğin 3 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “Çevre ve Şehircilik” ibaresi “Çevre, Şehircilik ve İklim Değişikliği” şeklinde değiştirilmiş ve aynı fıkranın (f) bendinde yer alan “İl müdürlüklerinde” ibaresinden sonra gelmek üzere “EKB uzmanı olma şartlarını haiz personel arasından görevlendirilen ve” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (a) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "Çevre ve Şehircilik",
+      "new": "Çevre, Şehircilik ve İklim Değişikliği",
+      "quote": "7/1/2021 tarihli ve 31357 sayılı Resmî Gazete’de yayımlanan Enerji Kimlik Belgesi Uzmanlarının Eğitim ve Denetimlerine Dair Tebliğin 3 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “Çevre ve Şehircilik” ibaresi “Çevre, Şehircilik ve İklim Değişikliği” şeklinde değiştirilmiş ve aynı fıkranın (f) bendinde yer alan “İl müdürlüklerinde” ibaresinden sonra gelmek üzere “EKB uzmanı olma şartlarını haiz personel arasından görevlendirilen ve” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "3",
+      "action": "add_phrase",
+      "place": "ve aynı fıkranın (f) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "İl müdürlüklerinde",
+      "new": "EKB uzmanı olma şartlarını haiz personel arasından görevlendirilen ve",
+      "quote": "7/1/2021 tarihli ve 31357 sayılı Resmî Gazete’de yayımlanan Enerji Kimlik Belgesi Uzmanlarının Eğitim ve Denetimlerine Dair Tebliğin 3 üncü maddesinin birinci fıkrasının (a) bendinde yer alan “Çevre ve Şehircilik” ibaresi “Çevre, Şehircilik ve İklim Değişikliği” şeklinde değiştirilmiş ve aynı fıkranın (f) bendinde yer alan “İl müdürlüklerinde” ibaresinden sonra gelmek üzere “EKB uzmanı olma şartlarını haiz personel arasından görevlendirilen ve” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 4 üncü maddesinin başlığı “EKB uzmanı eğiticileri, EKB uzmanları ve EKB vermeye yetkili kuruluşlar” şeklinde değiştirilmiş, dördüncü fıkrasına aşağıdaki cümle eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde değiştirilmiş",
+      "old": "",
+      "new": "EKB uzmanı eğiticileri, EKB uzmanları ve EKB vermeye yetkili kuruluşlar",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin başlığı “EKB uzmanı eğiticileri, EKB uzmanları ve EKB vermeye yetkili kuruluşlar” şeklinde değiştirilmiş, dördüncü fıkrasına aşağıdaki cümle eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "dördüncü fıkrasına aşağıdaki cümle eklenmiş",
+      "old": "",
+      "new": "Bakanlık bu eğitimleri, katılımcı sayısına ilişkin sınırlamaya tabi olmaksızın yüz yüze, uzaktan veya karma yöntemle düzenleyebilir.",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin başlığı “EKB uzmanı eğiticileri, EKB uzmanları ve EKB vermeye yetkili kuruluşlar” şeklinde değiştirilmiş, dördüncü fıkrasına aşağıdaki cümle eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(12) EKB vermeye yetkili kuruluşlar; unvan, adres ve faaliyetin sona ermesi gibi kuruluş bilgilerinde meydana gelen değişiklikleri en geç bir ay içerisinde Bakanlığa bildirir.",
+      "quote": "Aynı Tebliğin 4 üncü maddesinin başlığı “EKB uzmanı eğiticileri, EKB uzmanları ve EKB vermeye yetkili kuruluşlar” şeklinde değiştirilmiş, dördüncü fıkrasına aşağıdaki cümle eklenmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 5 inci maddesinin dördüncü fıkrasının (b) bendinde yer alan “tarihi ile ilgili bilgileri” ibaresinden sonra gelmek üzere “Ek-4’te yer alan eğitim bildirim formu ile” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add_phrase",
+      "place": "dördüncü fıkrasının (b) bendinde yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "tarihi ile ilgili bilgileri",
+      "new": "Ek-4’te yer alan eğitim bildirim formu ile",
+      "quote": "Aynı Tebliğin 5 inci maddesinin dördüncü fıkrasının (b) bendinde yer alan “tarihi ile ilgili bilgileri” ibaresinden sonra gelmek üzere “Ek-4’te yer alan eğitim bildirim formu ile” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 6 ncı maddesinin üçüncü fıkrasında yer alan “katılımcı sayısı 25’i aşmayacak şekilde ve” ibaresi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki cümle eklenmiş, sekizinci fıkrasında yer alan “Bakanlığın onayı alınmak suretiyle” ibaresinden sonra gelmek üzere “eğitici kuruluşlarca düzenlenen” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "repeal_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmış",
+      "old": "katılımcı sayısı 25’i aşmayacak şekilde ve",
+      "new": "",
+      "quote": "Aynı Tebliğin 6 ncı maddesinin üçüncü fıkrasında yer alan “katılımcı sayısı 25’i aşmayacak şekilde ve” ibaresi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki cümle eklenmiş, sekizinci fıkrasında yer alan “Bakanlığın onayı alınmak suretiyle” ibaresinden sonra gelmek üzere “eğitici kuruluşlarca düzenlenen” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki cümle eklenmiş",
+      "old": "",
+      "new": "Eğitici kuruluşlarca düzenlenen eğitimlerde her eğitimde en az iki eğitici görevlendirilir ve katılımcı sayısı otuzu geçemez; en az üç eğitici görevlendirilmesi halinde katılımcı sayısı kırk beşe kadar artırılabilir.",
+      "quote": "Aynı Tebliğin 6 ncı maddesinin üçüncü fıkrasında yer alan “katılımcı sayısı 25’i aşmayacak şekilde ve” ibaresi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki cümle eklenmiş, sekizinci fıkrasında yer alan “Bakanlığın onayı alınmak suretiyle” ibaresinden sonra gelmek üzere “eğitici kuruluşlarca düzenlenen” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "add_phrase",
+      "place": "sekizinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "Bakanlığın onayı alınmak suretiyle",
+      "new": "eğitici kuruluşlarca düzenlenen",
+      "quote": "Aynı Tebliğin 6 ncı maddesinin üçüncü fıkrasında yer alan “katılımcı sayısı 25’i aşmayacak şekilde ve” ibaresi yürürlükten kaldırılmış ve aynı fıkraya aşağıdaki cümle eklenmiş, sekizinci fıkrasında yer alan “Bakanlığın onayı alınmak suretiyle” ibaresinden sonra gelmek üzere “eğitici kuruluşlarca düzenlenen” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 7 nci maddesinin yedinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "add",
+      "place": "yedinci fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Bu bildirim, altıncı fıkrada belirtilen itiraz süresinin dolmasını, itiraz yapılması halinde ise itirazın sonuçlandırılmasını müteakip en geç on iş günü içerisinde yapılır.",
+      "quote": "Aynı Tebliğin 7 nci maddesinin yedinci fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 10 uncu maddesinin ikinci fıkrasında yer alan “bir önceki yılın” ibaresi “bir önceki yılda o ilde düzenlenen” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "bir önceki yılın",
+      "new": "bir önceki yılda o ilde düzenlenen",
+      "quote": "Aynı Tebliğin 10 uncu maddesinin ikinci fıkrasında yer alan “bir önceki yılın” ibaresi “bir önceki yılda o ilde düzenlenen” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 12 nci maddesinin üçüncü fıkrasında yer alan “Komisyon tarafından alınan kararlara itirazlar” ibaresinden sonra gelmek üzere “kararın bildirildiği tarihten itibaren altmış gün içerisinde” ibaresi eklenmiş, aynı maddenin dördüncü fıkrasında yer alan “İl müdürlüklerince verilen kararlara” ibaresinden sonra gelmek üzere “bu kararların bildirildiği tarihten itibaren altmış gün içerisinde yapılan” ibaresi eklenmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "add_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "Komisyon tarafından alınan kararlara itirazlar",
+      "new": "kararın bildirildiği tarihten itibaren altmış gün içerisinde",
+      "quote": "Aynı Tebliğin 12 nci maddesinin üçüncü fıkrasında yer alan “Komisyon tarafından alınan kararlara itirazlar” ibaresinden sonra gelmek üzere “kararın bildirildiği tarihten itibaren altmış gün içerisinde” ibaresi eklenmiş, aynı maddenin dördüncü fıkrasında yer alan “İl müdürlüklerince verilen kararlara” ibaresinden sonra gelmek üzere “bu kararların bildirildiği tarihten itibaren altmış gün içerisinde yapılan” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "add_phrase",
+      "place": "dördüncü fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiştir",
+      "old": "İl müdürlüklerince verilen kararlara",
+      "new": "bu kararların bildirildiği tarihten itibaren altmış gün içerisinde yapılan",
+      "quote": "Aynı Tebliğin 12 nci maddesinin üçüncü fıkrasında yer alan “Komisyon tarafından alınan kararlara itirazlar” ibaresinden sonra gelmek üzere “kararın bildirildiği tarihten itibaren altmış gün içerisinde” ibaresi eklenmiş, aynı maddenin dördüncü fıkrasında yer alan “İl müdürlüklerince verilen kararlara” ibaresinden sonra gelmek üzere “bu kararların bildirildiği tarihten itibaren altmış gün içerisinde yapılan” ibaresi eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin 15 inci maddesinin birinci fıkrasında yer alan “Çevre ve Şehircilik” ibaresi “Çevre, Şehircilik ve İklim Değişikliği” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Çevre ve Şehircilik",
+      "new": "Çevre, Şehircilik ve İklim Değişikliği",
+      "quote": "Aynı Tebliğin 15 inci maddesinin birinci fıkrasında yer alan “Çevre ve Şehircilik” ibaresi “Çevre, Şehircilik ve İklim Değişikliği” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-25"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin Ek-1’i, Ek-2’si ve Ek-3’ü ekteki şekilde değiştirilmiş ve aynı Tebliğe ekteki Ek-4 eklenmiştir.",
+    "changes": []
+   }
+  ]
+ }
+]
