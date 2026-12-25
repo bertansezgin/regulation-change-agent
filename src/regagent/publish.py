@@ -109,7 +109,7 @@ def build(records: Path, site: Path, days: int = 30) -> list[dict]:
     log = records / "runs.jsonl"
     runs = [json.loads(x) for x in log.read_text().splitlines()] if log.exists() else []
     when = f" Son okuma: {day_name(runs[-1]['at'][:10])}, {runs[-1]['at'][11:16]}." if runs else ""
-    body = [f"<h1>Yönetmeliklerde ne değişti?</h1><p>Resmî Gazete'deki yönetmelik ve tebliğ değişiklikleri: hangi madde nasıl değişti, ne zaman yürürlükte, kaynak cümlesi hangisi. Her sabah kendiliğinden güncellenir.{when}</p>"]
+    body = [f"<h1>Yönetmeliklerde ne değişti?</h1><p>Resmî Gazete'deki yönetmelik ve tebliğ değişiklikleri: hangi madde nasıl değişti, ne zaman yürürlükte, kaynak cümlesi hangisi. Her gün kendiliğinden güncellenir.{when}</p>"]
     for d in sorted(by_day, reverse=True)[:days]:
         body.append(f"<h2>{day_name(d)}</h2>" + "\n".join(show(r) for r in by_day[d]))
     (site / "index.html").write_text(page("Yönetmeliklerde ne değişti?", "\n".join(body)))

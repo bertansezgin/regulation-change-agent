@@ -1,6 +1,6 @@
 # Regulation Change Agent
 
-Reads the Official Gazette of Türkiye every morning, works out which article of which regulation changed, and tells
+Reads the Official Gazette of Türkiye every day, works out which article of which regulation changed, and tells
 you whether the change concerns you. Every result shows the sentence it came from.
 
 **Live site (Turkish):** https://bertansezgin.github.io/regulation-change-agent/ · **Run log:** [records/runs.jsonl](records/runs.jsonl)
