@@ -1,0 +1,176 @@
+[
+ {
+  "day": "2026-12-28",
+  "file": "20261228-3.htm",
+  "issue": "33474",
+  "regulation": "İSTANBUL AREL ÜNİVERSİTESİ ANA YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261228-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=34802&MevzuatTur=8&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "31/8/2020 tarihli ve 31230 sayılı Resmî Gazete’de yayımlanan İstanbul Arel Üniversitesi Ana Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (f) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (f) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "f) Müdür: İstanbul Arel Üniversitesinin akademik birim müdürlerini,",
+      "quote": "31/8/2020 tarihli ve 31230 sayılı Resmî Gazete’de yayımlanan İstanbul Arel Üniversitesi Ana Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (f) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "m) Danışma Kurulu: İstanbul Arel Üniversitesi Danışma Kurulunu,\nn) Komiteler: Üniversitenin fiziki altyapı, finans ve diğer alanlardaki sorunlarıyla ilgilenmek ve çözüm üretmek üzere, Mütevelli Heyet tarafından oluşturulan birimleri,",
+      "quote": "31/8/2020 tarihli ve 31230 sayılı Resmî Gazete’de yayımlanan İstanbul Arel Üniversitesi Ana Yönetmeliğinin 4 üncü maddesinin birinci fıkrasının (f) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-28"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin ikinci bölümünün başlığında yer alan “, Yürütme Kurulu” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "section heading",
+      "action": "repeal_phrase",
+      "place": "aynı yönetmeliğin ikinci bölümünün başlığında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": ", Yürütme Kurulu",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin ikinci bölümünün başlığında yer alan “, Yürütme Kurulu” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2026-12-28"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin üçüncü fıkrasında yer alan “, Yürütme Kuruluna” ibaresi ve dokuzuncu fıkrasında yer alan “Yürütme Kurulu,” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "repeal_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi ve dokuzuncu fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": ", Yürütme Kuruluna / Yürütme Kurulu,",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin üçüncü fıkrasında yer alan “, Yürütme Kuruluna” ibaresi ve dokuzuncu fıkrasında yer alan “Yürütme Kurulu,” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-28"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin beşinci fıkrasında yer alan “ve Yürütme Kurulunun” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "repeal_phrase",
+      "place": "beşinci fıkrasında yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "ve Yürütme Kurulunun",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin beşinci fıkrasında yer alan “ve Yürütme Kurulunun” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-28"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-28"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Mütevelli Heyet Başkanı, Mütevelli Heyet üyelerinden veya Danışma Kurulu üyelerinden birini komite başkanı olarak görevlendirebilir.",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-28"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 17- (1) Bir komite, Mütevelli Heyetin onayını alarak, işlevlerinden herhangi birisini yerine getirmek için bir alt komite oluşturabilir. Bu atama başvurusunda, alt komitenin amacı ve bu alt komiteye devredilecek sorumluluk ve önerilen üyelerin adları Mütevelli Heyete bildirilir.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-28"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 21 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "21",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Rektöre çalışmalarında yardımcı olmak üzere Üniversitenin kadrolu profesörleri arasından en çok üç kişi rektör yardımcısı olarak atanır. Atama Rektör tarafından gerçekleştirilir ve Başkana bildirilir. Rektör yardımcıları aynı usulle değiştirilebilir.",
+      "quote": "Aynı Yönetmeliğin 21 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-28"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 22 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "22",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Rektörlüğe bağlı enstitü, yüksekokul ve meslek yüksekokulu müdürleri, Rektörün önerisi üzerine Mütevelli Heyetin onayı ile atanır.",
+      "quote": "Aynı Yönetmeliğin 22 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-28"
+   }
+  ]
+ }
+]

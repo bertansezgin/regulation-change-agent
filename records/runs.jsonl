@@ -4,3 +4,4 @@
 {"at": "2026-12-25T14:48+03:00", "through": "2026-12-25", "new": ["20261225-1.htm", "20261225-2.htm", "20261225-3.htm", "20261225-4.htm", "20261225-7.htm"], "looked_at_again": 3, "newly_confirmed": 1, "to_review": 2, "official_site": false, "failed": [], "seconds": 687}
 {"at": "2026-12-26T14:04+03:00", "through": "2026-12-26", "new": ["20261226-4.htm", "20261226-5.htm"], "looked_at_again": 15, "newly_confirmed": 11, "to_review": 0, "official_site": true, "failed": [], "seconds": 122}
 {"at": "2026-12-27T14:20+03:00", "through": "2026-12-27", "new": [], "looked_at_again": 13, "newly_confirmed": 0, "to_review": 0, "official_site": false, "failed": [], "seconds": 443}
+{"at": "2026-12-28T16:28+03:00", "through": "2026-12-28", "new": ["20261228-3.htm"], "looked_at_again": 6, "newly_confirmed": 13, "to_review": 0, "official_site": false, "failed": [], "seconds": 673}
