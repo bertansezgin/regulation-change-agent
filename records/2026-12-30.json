@@ -1,0 +1,608 @@
+[
+ {
+  "day": "2026-12-30",
+  "file": "20261230-2.htm",
+  "issue": "33476",
+  "regulation": "HASTA HAKLARI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-2.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4847&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "1/8/1998 tarihli ve 23420 sayılı Resmî Gazete’de yayımlanan Hasta Hakları Yönetmeliğinin 42/A maddesinin birinci fıkrasının (f) bendinde yer alan “hasta hakları birimine” ibaresi “hasta ve çalışan hakları iletişim birimine” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "42/a",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (f) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "hasta hakları birimine",
+      "new": "hasta ve çalışan hakları iletişim birimine",
+      "quote": "1/8/1998 tarihli ve 23420 sayılı Resmî Gazete’de yayımlanan Hasta Hakları Yönetmeliğinin 42/A maddesinin birinci fıkrasının (f) bendinde yer alan “hasta hakları birimine” ibaresi “hasta ve çalışan hakları iletişim birimine” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 42/B ve 42/C maddeleri yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "42/b",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 42/B ve 42/C maddeleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "42/c",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 42/B ve 42/C maddeleri yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe 42/C maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+    "changes": [
+     {
+      "article": "42/ç",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Hasta ve çalışan haklarının korunmasına ilişkin başvuru esasları\nMadde 42/Ç- Hasta ve çalışanların talep, şikâyet, teşekkür, görüş ve öneri niteliğindeki başvuruları; Hasta ve Çalışan Hakları Başvuru Sisteminin internet adresi veya Bakanlıkça oluşturulan mobil uygulaması üzerinden ya da doğrudan ilgili sağlık kurum ve kuruluşunun hasta ve çalışan hakları iletişim birimine veya hasta ve çalışan hakları il koordinatörlüğüne yapılabilir. Birime ve koordinatörlüğe doğrudan yapılan başvurular, hastanın vekili veya kanuni temsilcisi ile çalışanın vekili, sendika temsilcisi veya üyesi olduğu kamu kurumu niteliğindeki meslek kuruluşu tarafından da yapılabilir.\nAdli soruşturma ve kovuşturmalar ile idari soruşturmaya konu olan başvurular, incelenmez.\nTıbbi hata iddialarına ilişkin başvurular, çalışanın özlük ve sendikal haklarına yönelik başvurular ile iş sağlığı ve güvenliğine yönelik başvurular, ön değerlendirme yapılarak ilgili birime gönderilir.\nHasta ve çalışanların başvuruları gizlidir. Başvuruyu yönlendiren görevliler ile inceleyen üyeler de bu gizliliğe riayet etmekle yükümlüdür. Başvuru kapsamındaki bilgi ve belgeler, resmî olarak talep edilmesi ve gizliliğe riayet edilmesi kaydıyla yalnızca idari soruşturma yapan incelemeciye ya da adli mercilere verilir.\nHasta hakkında beyaz kod başvurusunda bulunulmuş olması, hastanın başvuru hakkını engellemez.",
+      "quote": "Aynı Yönetmeliğe 42/C maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "42/d",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Hasta ve çalışan hakları iletişim birimi\nMadde 42/D- Kurumsal iletişimin etkin şekilde sürdürülmesine yönelik faaliyetlerin yürütülmesi ile hasta ve çalışan haklarına ilişkin başvuru, şikâyet ve çözüm süreçlerinin yönetiminin sağlanması amacıyla hastaneler, sağlık uygulama ve araştırma merkezleri, ağız ve diş sağlığı tesisleri, tıp merkezleri, poliklinikler, il ambulans servisi başhekimliği, ilçe sağlık müdürlüğü ve toplum sağlığı merkezleri bünyesinde hasta ve çalışan hakları iletişim birimleri oluşturulur.\nBirinci fıkrada sayılanlar dışındaki sağlık kurum ve kuruluşları için ilçe sağlık müdürlüğü ve toplum sağlığı merkezlerine başvuru yapılır.\nHasta ve çalışan hakları iletişim biriminin görevleri şunlardır:\na) Hasta ve çalışan hakları kapsamında Cumhurbaşkanlığı İletişim Merkezi, Sağlık Bakanlığı İletişim Merkezi ve Hasta ve Çalışan Hakları Başvuru Sistemi üzerinden ya da doğrudan hasta ve çalışan hakları iletişim birimine yapılan başvurular ile hasta ve çalışan hakları il koordinatörlüğü tarafından gönderilen başvuruları inceleyerek yerinde çözmek ve gerektiğinde taraflarla görüşerek uzlaşı yoluna gidilmesini sağlamak. Yerinde çözülemeyen başvuruları hasta ve çalışan hakları komisyonuna, komisyon bulunmayan hallerde hasta ve çalışan hakları kuruluna göndermek.\nb) Çalışanların psikososyal risk faktörlerinden korunması amacıyla çalışan geri bildirimleri ve kurumsal verileri değerlendirerek psikososyal risklerin azaltılmasına yönelik öneriler geliştirmek ve bu doğrultuda ekip ruhunu güçlendirici kurumsal etkinliklerin planlanması, uygulanması ve takibini koordine etmek.\nc) Psikososyal desteğe ihtiyaç duyan çalışanın talebi halinde; gerekli yönlendirmeleri gerçekleştirmek, sürecin gizlilik esasları çerçevesinde takibini yapmak ve çalışanın işe uyum sürecini destekleyici faaliyetleri ilgili birimlerle koordinasyon içinde yürütmek.\nç) Beyaz kod, hukuki yardım, psikososyal destek ve hizmetten çekilme kapsamındaki iş ve işlemleri, Bakanlıkça belirtilen usul ve esaslar doğrultusunda yürütmek.\nd) Görev alanı kapsamındaki eğitim programlarının hazırlanmasına ve yürütülmesine katkı sağlamak.\ne) 7 nci maddede sayılan bilgi vermeye ilişkin görevleri yerine getirmek.\nf) Hasta ve çalışan hakları komisyonu teşkil edilen sağlık kurum ve kuruluşlarında komisyonun sekretaryasını yürütmek.\nHasta ve çalışan hakları iletişim birimi sorumlusunun nitelikleri ve görevlendirilme usulü Bakanlıkça belirlenir.",
+      "quote": "Aynı Yönetmeliğe 42/C maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "42/e",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Hasta ve çalışan hakları komisyonu\nMadde 42/E- 200 ve üstü yatak bulunan hastaneler ile 50 ve üstü ünit bulunan ağız ve diş sağlığı tesislerinde hasta ve çalışan hakları iletişim birimlerince çözülemeyen başvuruları değerlendirmek, karara bağlamak, öneri sunmak ve düzeltici iyileştirici faaliyetleri belirlemek üzere hasta ve çalışan hakları komisyonu kurulur. Birden fazla başhekimliği bulunan şehir hastanelerinde koordinatör başhekimliğe bağlı bir hasta ve çalışan hakları komisyonu oluşturulur. Hasta ve çalışan hakları komisyonu bulunmayan sağlık kurum ve kuruluşlarında hasta ve çalışan hakları iletişim birimlerince çözülemeyen başvurular, hasta ve çalışan hakları kurulunda görüşülür.\nHasta ve çalışan hakları komisyonu, sağlık kurum ve kuruluşu üst yöneticisi tarafından görevlendirilecek bir yardımcısı başkanlığında aşağıdaki üyelerden oluşur:\na) Hasta ve çalışan hakları iletişim birimi sorumlusu.\nb) Kalite yönetim sorumlusu.\nc) Hasta hakları derneklerinden, bulunmaması halinde tüketici derneklerinden bir temsilci.\nç) Başvuru ile ilgili çalışanın varsa üyesi olduğu kamu kurumu niteliğindeki meslek kuruluşundan veya sendikadan bir temsilci.\nd) Hastanın şikâyet ettiği çalışanın birim yöneticisi.\nHasta ve çalışan hakları komisyonunun görevleri şunlardır:\na) Hasta ve çalışan hakları iletişim birimlerince çözülemeyen başvuruları hasta veya çalışan haklarına ilişkin etik ilkeler ve mevzuat doğrultusunda inceleyerek 30 gün içinde ihlal, tavsiye veya ret kararı vermek ya da nihai karar verilemeyen başvuruları aynı süre içinde hasta ve çalışan hakları il koordinatörlüğüne göndermek.\nb) İhlal ve tavsiye kararlarını sağlık kurum ve kuruluşu yönetimine bildirmek.\nc) Başvuruları altı ayda bir analiz ederek tekrar eden sorunlu alanları belirlemek ve bunların giderilmesine yönelik tavsiye kararını sağlık kurum ve kuruluşu yönetimine sunmak.\nKomisyon kararlarına 10 gün içinde itiraz edilebilir. İtirazlar, değerlendirilmek üzere hasta ve çalışan hakları kuruluna iletilir.\nHasta ve çalışan hakları komisyonunun çalışma usulleri, Bakanlıkça belirlenir.",
+      "quote": "Aynı Yönetmeliğe 42/C maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "42/f",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Hasta ve çalışan hakları il koordinatörlüğü\nMadde 42/F- İl sağlık müdürlüğü bünyesinde; hasta ve çalışan hakları uygulamalarının il genelinde yürütülmesini sağlamak ve koordine etmek üzere hasta ve çalışan hakları il koordinatörlüğü kurulur.\nHasta ve çalışan hakları il koordinatörlüğünün görevleri şunlardır:\na) Hasta ve çalışan hakları kurulunun sekretarya hizmetlerini yürütmek.\nb) Hasta ve çalışan hakları uygulamalarını koordine etmek, rehberlik yapmak, uygulamaları yerinde izlemek ve değerlendirmek; ihlale sebep olabilecek hususları yerinde incelemek veya inceletmek.\nc) Hasta ve çalışan hakları ile ilgili seminer, toplantı ve eğitim düzenlemek.\nç) Cumhurbaşkanlığı İletişim Merkezi, Sağlık Bakanlığı İletişim Merkezi ve Hasta ve Çalışan Hakları Başvuru Sistemi üzerinden yapılan başvuruların koordinasyonunu sağlamak.\nd) Doğrudan hasta ve çalışan hakları il koordinatörlüğüne yapılan başvuruları hasta ve çalışan hakları iletişim birimine göndermek veya başvurunun niteliği ile çalışanın gizliliği ve güvenliğini dikkate alarak hasta ve çalışan hakları kurulunun gündemine almak.\ne) Hasta ve çalışan hakları iletişim birimi sorumluları ile birlikte yılda en az iki kez izleme ve değerlendirme toplantısı düzenlemek.\nf) Hasta ve çalışan hakları iletişim birimlerinden gelen başvuru verilerini, hasta ve çalışan hakları komisyon ve kurul kararlarını, çalışan haklarına ilişkin tekrar eden başvuru konularını, psikososyal riskleri, hizmetten çekilme ve hukuki yardım süreçleri ile düzeltici ve iyileştirici faaliyetlerin uygulanma durumlarını analiz ederek sistemsel sorunlara ve iyileştirme önerilerine de yer verilen raporu her yıl aralık ayı içinde il sağlık müdürüne ve Sağlık Hizmetleri Genel Müdürlüğüne sunmak, gerekli görülen hususlarda ilgili sağlık kurum ve kuruluşlarına geri bildirimde bulunmak.",
+      "quote": "Aynı Yönetmeliğe 42/C maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "42/g",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Hasta ve çalışan hakları kurulu\nMadde 42/G- İl sağlık müdürlüğü bünyesinde, sağlık kurum ve kuruluşlarının hasta ve çalışan hakları iletişim birimlerinden veya hasta ve çalışan hakları komisyonlarından gelen başvuru ve itirazları incelemek ve karara bağlamak üzere hasta ve çalışan hakları kurulu oluşturulur.\nİl sağlık müdürlüğü ihtiyaca göre birden fazla kurul oluşturabilir.\nHasta ve çalışan hakları kurulu, il sağlık müdürü veya görevlendireceği bir hizmet başkanı ya da yardımcısı başkanlığında aşağıdaki üyelerden oluşur:\na) Hasta ve çalışan hakları il koordinatörü.\nb) Sağlık hizmetlerinden sorumlu başkan ya da başkan yardımcısı.\nc) Kamu hastaneleri hizmetlerinden sorumlu başkan ya da başkan yardımcısı.\nç) Personel hizmetlerinden sorumlu başkan ya da başkan yardımcısı.\nd) Başvuru ile ilgili çalışanın varsa üyesi olduğu kamu kurumu niteliğindeki meslek kuruluşundan veya sendikadan bir temsilci.\ne) Başvuru ile ilgili çalışanın görev yaptığı kurumun ildeki üst yöneticisi tarafından görevlendirilen bir kurum temsilcisi.\nf) İl sağlık müdürlüğünde görevli avukat.\ng) Hasta hakları derneklerinden bir temsilci, hasta hakları derneği yoksa ya da temsilci bildirmemişse tüketici derneklerinden bir temsilci.\nğ) İldeki insan hakları kurulundan bir temsilci.\nh) Valilik tarafından belirlenecek bir vatandaş.\nÜçüncü fıkranın (g), (ğ) ve (h) bentlerinde sayılan üyeler çalışan hakları ile ilgili toplantılara, aynı fıkranın (b), (c) ve (ç) bentlerinde sayılan üyeler ise hasta hakları ile ilgili toplantılara katılamaz. Diğer üyeler toplantıların tamamına katılır.\nHasta ve çalışan hakları kurulunun görevleri şunlardır:\na) Komisyon bulunmayan sağlık kurum ve kuruluşlarındaki hasta ve çalışan hakları iletişim birimlerince çözülemeyen başvurular ile hasta ve çalışan hakları il koordinatörlüğünce gündeme alınan başvuruları, hasta ve çalışan haklarına ilişkin etik ilkeler ve mevzuat doğrultusunda inceleyerek 30 gün içinde ihlal, tavsiye veya ret kararı vermek.\nb) İhlal ve tavsiye kararlarını sağlık kurum ve kuruluşu yönetimine bildirmek.\nc) Hasta ve çalışan hakları komisyonu kararlarına yapılan itirazları değerlendirmek.\nç) Hizmetten çekilme taleplerine ilişkin sağlık kurum ve kuruluşu yönetimince yapılan uygulamaların usule uygunluğunu ilgili mevzuat ve Bakanlık düzenlemeleri kapsamında değerlendirmek.\nBeşinci fıkranın (a) bendi uyarınca verilen kararlara, 10 gün içinde itiraz edilebilir.\nİtiraz üzerine verilen hasta ve çalışan hakları kurulu kararları kesindir.\nKurulun çalışma usulleri, Bakanlıkça belirlenir.",
+      "quote": "Aynı Yönetmeliğe 42/C maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 43 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "43",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Madde 43- Hasta ve çalışan haklarına yönelik başvuruların mevzuat çerçevesinde değerlendirilmesinde ve hasta ve çalışan hakları iletişim birimleri ile komisyonların mevzuata uygun işleyişinin sağlanmasında sağlık kurum veya kuruluşu üst yöneticisi, birinci derecede sorumludur.\nSağlık kurum ve kuruluşları, hasta ve çalışan hakları komisyon ve kurul kararlarının gereğini yerine getirir ve yapılan işlemler sonucunda komisyon ve kurula bilgi verir.\nBu Yönetmelik kapsamında yapılan başvurular nedeniyle hiçbir hasta veya çalışan olumsuz bir muameleye tabi tutulamaz.\nÇalışanlar ile ilgili aşağıdaki ilkelere uyulması sağlık kurum ve kuruluşunun sorumluluğundadır:\na) Çalışana hakkaniyet ve eşitlik içinde davranmak, mesleki saygınlığını ve insan onurunu korumak.\nb) Çalışanın mesleki bilgi, bilimsel gereklilik ve etik ilkeler doğrultusunda karar verme ve sağlık hizmeti sunma bağımsızlığına saygı göstermek, bu süreçte mesleki değerlendirmelerini etkileyebilecek baskı ve müdahalelere karşı gerekli tedbirleri almak.\nc) İş sağlığı ve güvenliği açısından gerekli tedbirleri almak.\nç) Çalışanın, psikososyal anlamda karşılaşabileceği risklerin önlenmesi ve çalışma barışının korunmasına yönelik gerekli tedbirleri almak.\nd) Çalışanın görev yükü, nöbet ve mesai süresi dikkate alınarak gerekli planlamaları yapmak ve çalışma düzenini sağlamak.\ne) Çalışana; mesleki gelişimini, bilimsel etkinliklere katılımını ve güncel bilgi ile uygulamalara erişimini destekleyecek eğitim ve gelişim fırsatları sağlamak.\nf) Çalışanın, motivasyonunu artırmak amacıyla çalışma ortamına ilişkin görüşlerini alarak imkânlar dahilinde karar alma süreçlerine katılımını sağlamak.\ng) Sağlıkta şiddeti önleme programı oluşturmak ve bu program kapsamında belirlenen faaliyetleri gerçekleştirmek, gerçekleşen veya ramak kala olaylar sonrası psikososyal destek sağlamak, hukuki yardım süreçlerini takip etmek, kök neden analizi yapmak ve gerekli iyileştirici düzenlemeleri yapmak.\nğ) Gerçekleştirilen düzeltici ve iyileştirici faaliyetlerin etkinliğini en az altı ayda bir değerlendirmek ve kayıt altına almak.\nh) Hasta-çalışan ve çalışan-çalışan iletişimi, hukuki sorumluluk, etik, hasta ve çalışan hakları, psikososyal riskler, sağlıkta şiddetin önlenmesi, beyaz kod, hukuki yardım ve hizmetten çekilme konularında çalışanlarına yılda en az bir kez eğitim düzenlemek.",
+      "quote": "Aynı Yönetmeliğin 43 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe 43 üncü maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+    "changes": [
+     {
+      "article": "43/a",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Çalışan hakları\nMadde 43/A- Sağlık kurum ve kuruluşlarında çalışanlar; ulusal mevzuat ve uluslararası sözleşmeler ile tanımlanan özlük, mesleki güvenlik ve sağlık, sendikal, psikososyal, mesleki gelişim ve eğitim, gizlilik ve mahremiyet haklarına sahiptir. Bu haklara ilişkin uygulamalar, ilgili mevzuat hükümleri doğrultusunda düzenlenir ve yürütülür.",
+      "quote": "Aynı Yönetmeliğe 43 üncü maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "43/b",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Hizmetten çekilme\nMadde 43/B- Sağlık hizmeti sunumu sırasında veya bu görevlerden dolayı kendisine fiziksel ya da psikolojik şiddet uygulanmış çalışan, acil verilmesi gereken hizmetler hariç olmak üzere hizmetten çekilme talebinde bulunabilir. Bu talep, kurumun üst yöneticisi veya görevlendireceği bir yöneticiye sözlü veya yazılı olarak bildirilir.\nBildirim üzerine yetkili yönetici, olayı derhal değerlendirerek hizmetten çekilme talebinin uygun olup olmadığı hakkında gecikmeksizin karar verir.\nYetkili yönetici, hizmetten çekilme talebini uygun bulduğu takdirde hastanın sağlık hizmeti almasına ve tedavisinin devamına yönelik tedbirler ile güvenlik tedbirlerini alır. Bu kapsamda hastanın sağlık hizmetini devam ettirecek yeni sağlık çalışanını belirler, kurum içinde bunun mümkün olmaması halinde hastanın hizmet alabileceği başka bir sağlık kurumuna sevkini ve hizmet alımını sağlar. Hizmetten çekilen çalışan, hastaya ait bilgi ve belgeleri hastayı devralan çalışana iletir. Bu süreçte hastanın tedavisi aksatılmaz.\nHizmetten çekilme talebinin uygun bulunamadığı durumlarda, hasta ve çalışanın güvenliğini sağlamaya yönelik tüm tedbirler alınır.",
+      "quote": "Aynı Yönetmeliğe 43 üncü maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "43/c",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Hukuki yardım\nMadde 43/C- Bakanlık ve bağlı kuruluşlarında sağlık hizmeti sunumunda görev alan çalışanlar ile sağlık hizmetinin sevki, idaresi, güvenliği ve desteklenmesinde görev alan diğer çalışanlara karşı hizmetin sunumu sırasında veya bu görevlerinden dolayı işlenen suçlarda, suçtan zarar görenin ya da kanuni mirasçısının talebi üzerine hukuki yardım yapılır.\nHukuki yardım, Bakanlığı temsile yetkili avukat ve hukuk müşavirleri tarafından sağlanır. Avukat ve hukuk müşavirleri akdi vekalet ilişkisi ve vekaletname olmaksızın ilgili çalışanı temsil eder. Temsil yetkisi, birinci fıkra kapsamında gerçekleştirilen ceza soruşturması ve kovuşturması sırasında yapılan işlemler ile adli yargı mercilerince hükmedilecek kanuni vekalet ücretinin tahsil ve talebine yönelik işlemlerle sınırlıdır.",
+      "quote": "Aynı Yönetmeliğe 43 üncü maddesinden sonra gelmek üzere aşağıdaki maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin geçici 1 inci maddesi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "geçici 1",
+      "action": "repeal",
+      "place": "yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin geçici 1 inci maddesi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "file": "20261230-3.htm",
+  "issue": "33476",
+  "regulation": "ODA VE BORSA ÜYELERİNE VERİLECEK DİSİPLİN VE PARA CEZALARI İLE DİSİPLİN KURULU VE YÜKSEK DİSİPLİN KURULU HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-3.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7530&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "2/3/2005 tarihli ve 25743 sayılı Resmî Gazete’de yayımlanan Oda ve Borsa Üyelerine Verilecek Disiplin ve Para Cezaları ile Disiplin Kurulu ve Yüksek Disiplin Kurulu Hakkında Yönetmeliğin 30 uncu maddesinin birinci fıkrasında yer alan “Yüksek Disiplin Kurulu,” ibaresinden sonra gelmek üzere “Kanunun 85 inci maddesi uyarınca” ibaresi eklenmiş ve aynı fıkrada yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "add_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresinden sonra gelmek üzere “…” ibaresi eklenmiş",
+      "old": "Yüksek Disiplin Kurulu,",
+      "new": "Kanunun 85 inci maddesi uyarınca",
+      "quote": "2/3/2005 tarihli ve 25743 sayılı Resmî Gazete’de yayımlanan Oda ve Borsa Üyelerine Verilecek Disiplin ve Para Cezaları ile Disiplin Kurulu ve Yüksek Disiplin Kurulu Hakkında Yönetmeliğin 30 uncu maddesinin birinci fıkrasında yer alan “Yüksek Disiplin Kurulu,” ibaresinden sonra gelmek üzere “Kanunun 85 inci maddesi uyarınca” ibaresi eklenmiş ve aynı fıkrada yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "30",
+      "action": "repeal_phrase",
+      "place": "ve aynı fıkrada yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "dört yıl için",
+      "new": "",
+      "quote": "2/3/2005 tarihli ve 25743 sayılı Resmî Gazete’de yayımlanan Oda ve Borsa Üyelerine Verilecek Disiplin ve Para Cezaları ile Disiplin Kurulu ve Yüksek Disiplin Kurulu Hakkında Yönetmeliğin 30 uncu maddesinin birinci fıkrasında yer alan “Yüksek Disiplin Kurulu,” ibaresinden sonra gelmek üzere “Kanunun 85 inci maddesi uyarınca” ibaresi eklenmiş ve aynı fıkrada yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "file": "20261230-4.htm",
+  "issue": "33476",
+  "regulation": "TÜRKİYE ODALAR VE BORSALAR BİRLİĞİ GENEL KURUL ÇALIŞMA ESASLARI YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-4.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=9410&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "12/9/2005 tarihli ve 25934 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği Genel Kurul Çalışma Esasları Yönetmeliğinin 4 üncü maddesinde yer alan “Görev dönemi” tanımı aşağıdaki şekilde değiştirilmiş, “Onur üyeleri” tanımından sonra gelmek üzere aşağıdaki tanım eklenmiş ve “Esas komisyonlar” ve “Geçici komisyonlar” tanımları yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "yer alan “…” tanımı aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "Görev dönemi: Oda ve borsa meclislerince seçilen Genel Kurul delegelerinin Kanunun 85 inci maddesi uyarınca yapılacak Genel Kurulla başlayan ve bir sonraki aynı mahiyetteki Genel Kurula kadar devam eden görev süresini,",
+      "quote": "12/9/2005 tarihli ve 25934 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği Genel Kurul Çalışma Esasları Yönetmeliğinin 4 üncü maddesinde yer alan “Görev dönemi” tanımı aşağıdaki şekilde değiştirilmiş, “Onur üyeleri” tanımından sonra gelmek üzere aşağıdaki tanım eklenmiş ve “Esas komisyonlar” ve “Geçici komisyonlar” tanımları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "“…” tanımından sonra gelmek üzere aşağıdaki tanım eklenmiş",
+      "old": "",
+      "new": "Komisyon: Genel Kurul tarafından belirli konularda görev yapmak üzere kurulan esas ve geçici komisyonları,",
+      "quote": "12/9/2005 tarihli ve 25934 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği Genel Kurul Çalışma Esasları Yönetmeliğinin 4 üncü maddesinde yer alan “Görev dönemi” tanımı aşağıdaki şekilde değiştirilmiş, “Onur üyeleri” tanımından sonra gelmek üzere aşağıdaki tanım eklenmiş ve “Esas komisyonlar” ve “Geçici komisyonlar” tanımları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "repeal",
+      "place": "ve “…” ve “…” tanımları yürürlükten kaldırılmıştır",
+      "old": "",
+      "new": "",
+      "quote": "12/9/2005 tarihli ve 25934 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği Genel Kurul Çalışma Esasları Yönetmeliğinin 4 üncü maddesinde yer alan “Görev dönemi” tanımı aşağıdaki şekilde değiştirilmiş, “Onur üyeleri” tanımından sonra gelmek üzere aşağıdaki tanım eklenmiş ve “Esas komisyonlar” ve “Geçici komisyonlar” tanımları yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinde yer alan “oda ve borsa meclislerinin kendi üyeleri arasından dört yıl için seçtikleri delegeler ile oda ve borsa yönetim kurulu başkanlarından” ibaresi “görev dönemi için seçilen ve 6 ncı maddede belirtilen delegelerden” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "oda ve borsa meclislerinin kendi üyeleri arasından dört yıl için seçtikleri delegeler ile oda ve borsa yönetim kurulu başkanlarından",
+      "new": "görev dönemi için seçilen ve 6 ncı maddede belirtilen delegelerden",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinde yer alan “oda ve borsa meclislerinin kendi üyeleri arasından dört yıl için seçtikleri delegeler ile oda ve borsa yönetim kurulu başkanlarından” ibaresi “görev dönemi için seçilen ve 6 ncı maddede belirtilen delegelerden” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Genel Kurul delegeliği sıfatı, aşağıdaki hallerde kaybedilir:\na) Genel Kurul delegeliğinden istifa.\nb) Delegenin vefatı.\nc) Oda ve borsa organlarına seçilebilme yeterliliğinin kaybedilmesi.",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Delege seçimlerinin kesinleşmesini müteakip on beş gün içinde delegelerle ilgili bilgi ve fotoğraflar Birliğe gönderilir. Bu delegelerde meydana gelecek değişiklikler de on beş gün içinde aynı usulle Birliğe bildirilir.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Genel Kurul Başkanları, görev döneminin ilk yılında; belirlendiği günden ertesi olağan Genel Kurul toplantısının sonuna kadar, görev döneminin ikinci ve üçüncü yıllarında; belirlenen sıraya göre, bir önceki olağan Genel Kurul toplantısının bittiği günü takip eden günden ertesi olağan Genel Kurul toplantısının sonuna kadar, görev döneminin son yılında; bir önceki olağan Genel Kurul toplantısının bittiği günü takip eden günden, bir sonraki görev döneminin ilk yılında Genel Kurul Başkanlığı yapacak konsey başkanının belirlendiği güne kadar görev yaparlar.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Esas komisyonlar en çok dokuz üyeden oluşur. Aynı sayıda yedek üye seçilir. Esas komisyonların görev süresi, Kanunun 85 inci maddesi uyarınca yapılacak Genel Kurulu takip eden gün başlar, bir sonraki aynı mahiyetteki Genel Kurulun bittiği tarihte sona erer. Ancak, o Genel Kurulda Birlik Yönetim Kurulu ibra edilmediği takdirde, sadece Hesapları İnceleme Komisyonunun sorumluluğu devam eder.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "29",
+      "action": "replace",
+      "place": "birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) Genel Kurul delegeliği sıfatını kaybetmek.",
+      "quote": "Aynı Yönetmeliğin 29 uncu maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 47 nci maddesinin başlığı “Kurullar ve geçici komisyonlar” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "47",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde değiştirilmiş",
+      "old": "",
+      "new": "Kurullar ve geçici komisyonlar",
+      "quote": "Aynı Yönetmeliğin 47 nci maddesinin başlığı “Kurullar ve geçici komisyonlar” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "47",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "Genel Kurul, esas ve geçici komisyonlar haricinde belirli konularda çalışmak üzere kurullar oluşturabilir. Kurulların kuruluşu, işleyişi ve süresi Genel Kurulca alınacak kararda belirlenir.",
+      "quote": "Aynı Yönetmeliğin 47 nci maddesinin başlığı “Kurullar ve geçici komisyonlar” şeklinde değiştirilmiş ve aynı maddeye aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 49 uncu maddesinin birinci fıkrasında yer alan “her yıl Mayıs ayı içinde” ibaresi “yılın başından itibaren Mayıs ayının sonuna kadar” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "49",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "her yıl Mayıs ayı içinde",
+      "new": "yılın başından itibaren Mayıs ayının sonuna kadar",
+      "quote": "Aynı Yönetmeliğin 49 uncu maddesinin birinci fıkrasında yer alan “her yıl Mayıs ayı içinde” ibaresi “yılın başından itibaren Mayıs ayının sonuna kadar” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 50 nci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "50",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "Genel Kurul toplantısının yeri, tarihi, saati ve gündemi en az otuz gün öncesinden Türkiye Ticaret Sicili Gazetesinde ilan edilir ve Genel Kurul toplantısı tarihine kadar yayımda kalacak şekilde Birlik resmî internet sitesinde duyurulur.",
+      "quote": "Aynı Yönetmeliğin 50 nci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 55 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "55",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Madde 55- Gündemin ve Genel Kurul Başkanı tarafından gerekli görülecek diğer evrakın eklendiği davetiyeler, Genel Kurul delegelerine ulaştırılmak üzere oda veya borsalara toplantı tarihinden en az on beş gün önce gönderilir.",
+      "quote": "Aynı Yönetmeliğin 55 inci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "file": "20261230-5.htm",
+  "issue": "33476",
+  "regulation": "TÜRKİYE ODALAR VE BORSALAR BİRLİĞİ İLE ODALAR VE BORSALAR ORGAN SEÇİMLERİ HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-5.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8104&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "19/1/2005 tarihli ve 25705 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Organ Seçimleri Hakkında Yönetmeliğin 10 uncu maddesinin birinci fıkrasında yer alan “Mayıs ayı içinde” ibaresi “yılın başından itibaren mayıs ayının sonuna kadar” şeklinde, üçüncü fıkrasında yer alan “üyeleri ile Genel Kurul delegelerinin” ibaresi “üyelerinin” şeklinde değiştirilmiş ve altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Mayıs ayı içinde",
+      "new": "yılın başından itibaren mayıs ayının sonuna kadar",
+      "quote": "19/1/2005 tarihli ve 25705 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Organ Seçimleri Hakkında Yönetmeliğin 10 uncu maddesinin birinci fıkrasında yer alan “Mayıs ayı içinde” ibaresi “yılın başından itibaren mayıs ayının sonuna kadar” şeklinde, üçüncü fıkrasında yer alan “üyeleri ile Genel Kurul delegelerinin” ibaresi “üyelerinin” şeklinde değiştirilmiş ve altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "replace_phrase",
+      "place": "üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "üyeleri ile Genel Kurul delegelerinin",
+      "new": "üyelerinin",
+      "quote": "19/1/2005 tarihli ve 25705 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Organ Seçimleri Hakkında Yönetmeliğin 10 uncu maddesinin birinci fıkrasında yer alan “Mayıs ayı içinde” ibaresi “yılın başından itibaren mayıs ayının sonuna kadar” şeklinde, üçüncü fıkrasında yer alan “üyeleri ile Genel Kurul delegelerinin” ibaresi “üyelerinin” şeklinde değiştirilmiş ve altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "10",
+      "action": "replace",
+      "place": "ve altıncı fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "Birlikte; Birlik Başkanı ile Yönetim Kurulu, konsey ve Yüksek Disiplin Kurulu üyelerinin görev süreleri Kanunda belirtilen görev sürelerine bağlı olmaksızın Kanunun 85 inci maddesi uyarınca yapılacak seçimlerin kesinleşmesiyle başlar ve bir sonraki seçimlerin kesinleşmesine kadar devam eder.",
+      "quote": "19/1/2005 tarihli ve 25705 sayılı Resmî Gazete’de yayımlanan Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Organ Seçimleri Hakkında Yönetmeliğin 10 uncu maddesinin birinci fıkrasında yer alan “Mayıs ayı içinde” ibaresi “yılın başından itibaren mayıs ayının sonuna kadar” şeklinde, üçüncü fıkrasında yer alan “üyeleri ile Genel Kurul delegelerinin” ibaresi “üyelerinin” şeklinde değiştirilmiş ve altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 30 uncu maddesinde yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "30",
+      "action": "repeal_phrase",
+      "place": "yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "dört yıl için",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 30 uncu maddesinde yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 31 inci maddesinde yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "31",
+      "action": "repeal_phrase",
+      "place": "yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "dört yıl için",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 31 inci maddesinde yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 32 nci maddesinde yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır.",
+    "changes": [
+     {
+      "article": "32",
+      "action": "repeal_phrase",
+      "place": "yer alan “…” ibaresi yürürlükten kaldırılmıştır",
+      "old": "dört yıl için",
+      "new": "",
+      "quote": "Aynı Yönetmeliğin 32 nci maddesinde yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-30",
+  "file": "20261230-10.htm",
+  "issue": "33476",
+  "regulation": "GÜMRÜK MÜŞAVİRLİĞİ VE YETKİLENDİRİLMİŞ GÜMRÜK MÜŞAVİRLİĞİ ASGARİ ÜCRET TARİFESİNE İLİŞKİN TEBLİĞ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21333&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "30/12/2015 tarihli ve 29578 sayılı Resmî Gazete’de yayımlanan Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğin 5 inci maddesinin birinci fıkrasının (b) bendinde yer alan “% 20” ibaresi “% 15” şeklinde, (ç) bendinde yer alan “78.000” ibaresi “101.400” ve “26.000” ibaresi “33.800” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının (b) bendinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "% 20",
+      "new": "% 15",
+      "quote": "30/12/2015 tarihli ve 29578 sayılı Resmî Gazete’de yayımlanan Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğin 5 inci maddesinin birinci fıkrasının (b) bendinde yer alan “% 20” ibaresi “% 15” şeklinde, (ç) bendinde yer alan “78.000” ibaresi “101.400” ve “26.000” ibaresi “33.800” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "(ç) bendinde yer alan “…” ibaresi “…” ve “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "78.000",
+      "new": "101.400",
+      "quote": "30/12/2015 tarihli ve 29578 sayılı Resmî Gazete’de yayımlanan Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğin 5 inci maddesinin birinci fıkrasının (b) bendinde yer alan “% 20” ibaresi “% 15” şeklinde, (ç) bendinde yer alan “78.000” ibaresi “101.400” ve “26.000” ibaresi “33.800” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "5",
+      "action": "replace_phrase",
+      "place": "(ç) bendinde yer alan “…” ibaresi “…” ve “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "26.000",
+      "new": "33.800",
+      "quote": "30/12/2015 tarihli ve 29578 sayılı Resmî Gazete’de yayımlanan Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari Ücret Tarifesine İlişkin Tebliğin 5 inci maddesinin birinci fıkrasının (b) bendinde yer alan “% 20” ibaresi “% 15” şeklinde, (ç) bendinde yer alan “78.000” ibaresi “101.400” ve “26.000” ibaresi “33.800” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2027-01-01"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin Ek-1 ve Ek-2’si ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ }
+]
