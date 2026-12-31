@@ -1,0 +1,782 @@
+[
+ {
+  "day": "2026-12-31",
+  "file": "20261231-16.htm",
+  "issue": "33477",
+  "regulation": "İŞYERLERİNDE ACİL DURUMLAR HAKKINDA YÖNETMELİK",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-16.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=18493&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "18/6/2013 tarihli ve 28681 sayılı Resmî Gazete’de yayımlanan İşyerlerinde Acil Durumlar Hakkında Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "c) Toplanma yeri: Acil durumların olumsuz sonuçlarından çalışanların etkilenmeyeceği mesafede, çalışan kapasitesine uygun ve görünür şekilde işaretlenmiş güvenli yeri,",
+      "quote": "18/6/2013 tarihli ve 28681 sayılı Resmî Gazete’de yayımlanan İşyerlerinde Acil Durumlar Hakkında Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "ç) Acil durum ekipmanı: İşyerlerindeki acil durumlar için kullanılan algılama, uyarı, müdahale, ilk yardım, tahliye, kurtarma, koruma, haberleşme ve benzeri ekipmanları,\nd) Taşınabilir otomatik şok cihazı (OED): Kalp ritmini analiz eden ve gerekli hâllerde otomatik olarak kalbe elektrik akımı verilmesini sağlayan taşınabilir cihazı,",
+      "quote": "18/6/2013 tarihli ve 28681 sayılı Resmî Gazete’de yayımlanan İşyerlerinde Acil Durumlar Hakkında Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (c) bendi aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "add",
+      "place": "birinci fıkrasına aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "h) İşyerine özgü acil durumlar ve tedbirler doğrultusunda belirlenen acil durum ekipmanlarının her zaman kullanıma hazır bulundurulmasını, bu ekipmanların mevzuatın öngördüğü aralıklarla bakımının ve kontrolünün yapılmasını sağlar. Bu ekipmanlar, görünür ve kolay erişilir yerlere konulur ve önlerinde engel bulundurulmaz.\nı) 100 ve üzeri çalışanı bulunan işyerlerinde, meydana gelen ani kalp durmalarında, acil sağlık görevlileri ulaşıncaya kadar olay yerinde erken ve etkin müdahale için taşınabilir otomatik şok cihazı (OED) bulundurur ve acil durum planlarına ekler. Ancak işyerlerinin patlayıcı ortam oluşabilecek yerleri ile yer altı maden işyerlerinin yer altı çalışma alanlarında OED bulundurulmaz ve kullanılmaz. Bu nitelikteki işyerlerinde OED, patlayıcı ortam oluşma ihtimali bulunmayan güvenli alanlarda bulundurulur.\ni) OED cihazlarına ilişkin, 9/12/2025 tarihli ve 33102 sayılı Resmî Gazete’de yayımlanan Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik hükümlerini uygular.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin birinci fıkrasına aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(2) İşveren, belirlediği muhtemel acil durumları önceliklendirir ve bu acil durumlara yönelik çalışmaları yapar.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) İşveren, belirlediği mümkün ve muhtemel acil durumların oluşturabileceği zararları önlemek ve daha büyük etkilerini sınırlandırmak üzere her bir acil durum için önleyici ve sınırlandırıcı tedbirleri belirler ve uygular.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 10 uncu maddesinin üçüncü fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "10",
+      "action": "add",
+      "place": "üçüncü fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Acil durum müdahale ve tahliyesine ilişkin uyarı ve yönlendirmeler, 11/9/2013 tarihli ve 28762 sayılı Resmî Gazete’de yayımlanan Sağlık ve Güvenlik İşaretleri Yönetmeliği hükümlerine uygun olarak yerleştirilir.",
+      "quote": "Aynı Yönetmeliğin 10 uncu maddesinin üçüncü fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (f) bendinin (2) numaralı alt bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "birinci fıkrasının (f) bendinin (2) numaralı alt bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "2) İlkyardım malzemeleri ile bulunması hâlinde taşınabilir otomatik şok cihazının (OED) bulunduğu yerler.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci fıkrasının (f) bendinin (2) numaralı alt bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasının birinci cümlesinde yer alan “ikinci fıkrada” ibaresi “bu maddede” şeklinde, ikinci fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddeye ikinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasının birinci cümlesinde yer alan “…” ibaresi “…” şeklinde",
+      "old": "ikinci fıkrada",
+      "new": "bu maddede",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasının birinci cümlesinde yer alan “ikinci fıkrada” ibaresi “bu maddede” şeklinde, ikinci fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddeye ikinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "(2) 19/9/2013 tarihli ve 28770 sayılı Resmî Gazete’de yayımlanan Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği kapsamındaki işyerleri için tatbikat anılan Yönetmelik hükümlerine göre yapılır.",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasının birinci cümlesinde yer alan “ikinci fıkrada” ibaresi “bu maddede” şeklinde, ikinci fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddeye ikinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "13",
+      "action": "add",
+      "place": "ikinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş",
+      "old": "",
+      "new": "(3) İkinci fıkra kapsamındaki işyerleri hariç olmak üzere, işyerlerinde gerçekleştirilecek tatbikatlarda aşağıdaki esaslar uygulanır:\na) Yangın acil durumuna yönelik bir tatbikatın her yıl yapılması zorunludur.\nb) Belirlenen diğer her bir acil duruma ilişkin, çok tehlikeli, tehlikeli ve az tehlikeli işyerlerinde sırasıyla en geç iki, dört ve altı yıl içerisinde en az bir kez ilave tatbikat gerçekleştirilir.\nc) Tatbikatlar, farklı zamanlarda ayrı ayrı yapılabileceği gibi, birden fazla acil durumun bir arada yönetildiği bütünleşik bir tatbikat olarak da gerçekleştirilebilir.",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin birinci fıkrasının birinci cümlesinde yer alan “ikinci fıkrada” ibaresi “bu maddede” şeklinde, ikinci fıkrası aşağıdaki şekilde değiştirilmiş, aynı maddeye ikinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş ve diğer fıkralar buna göre teselsül ettirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrasına aşağıdaki cümle eklenmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "add",
+      "place": "ikinci fıkrasına aşağıdaki cümle eklenmiştir",
+      "old": "",
+      "new": "Yönetim, koordinasyon yükümlülüğü kapsamında, bir işyerinde meydana gelebilecek acil durumların yakındaki işyerlerini etkileme ihtimalini de dikkate alarak bu acil durumlara dair süreçlerin etkin şekilde yürütülmesini sağlar.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesinin ikinci fıkrasına aşağıdaki cümle eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici maddeler eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 4",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Taşınabilir otomatik şok cihazı (OED) bulundurulması\nGEÇİCİ MADDE 4- (1) Bu maddeyi ihdas eden Yönetmelikle 5 inci maddenin birinci fıkrasına eklenen (ı) bendi;\na) 500 ve üzeri çalışanı bulunan işyerleri için 1/1/2027 tarihine,\nb) 200 ile 499 (dahil) arasında çalışanı bulunan işyerleri için 1/1/2028 tarihine,\nc) 100 ile 199 (dahil) arasında çalışanı bulunan işyerleri için 1/1/2029 tarihine,\nkadar uygulanmaz.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "geçici 5",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Mevcut acil durum planları ve tatbikatlar\nGEÇİCİ MADDE 5- (1) Bu maddenin yayımı tarihi öncesinde hazırlanmış olan acil durum planları, bir yıl içerisinde bu Yönetmeliğe göre gözden geçirilerek revize edilir.\n(2) Bu maddenin yayımı tarihinden önce işyerlerinde gerçekleştirilmiş olan tatbikatların geçerlilik süresi, mevcut periyotları tamamlanıncaya kadar devam eder.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici maddeler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Yönetmeliğin EK-1’i ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ },
+ {
+  "day": "2026-12-31",
+  "file": "20261231-17.htm",
+  "issue": "33477",
+  "regulation": "OTOMOTİV ÜRÜNLERİNE İLİŞKİN PİYASA GÖZETİMİ VE DENETİMİ YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-17.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=24407&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "22/2/2018 tarihli ve 30340 sayılı Resmî Gazete’de yayımlanan Otomotiv Ürünlerine İlişkin Piyasa Gözetimi ve Denetimi Yönetmeliğinin 1 inci maddesinin birinci fıkrasında yer alan yer alan “Bilim, Sanayi ve Teknoloji Bakanlığı” ibaresi “Sanayi ve Teknoloji Bakanlığı” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "1",
+      "action": "replace_phrase",
+      "place": "birinci fıkrasında yer alan yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Bilim, Sanayi ve Teknoloji Bakanlığı",
+      "new": "Sanayi ve Teknoloji Bakanlığı",
+      "quote": "22/2/2018 tarihli ve 30340 sayılı Resmî Gazete’de yayımlanan Otomotiv Ürünlerine İlişkin Piyasa Gözetimi ve Denetimi Yönetmeliğinin 1 inci maddesinin birinci fıkrasında yer alan yer alan “Bilim, Sanayi ve Teknoloji Bakanlığı” ibaresi “Sanayi ve Teknoloji Bakanlığı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 2 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace",
+      "place": "birinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Bu Yönetmelik, Sanayi ve Teknoloji Bakanlığı sorumluluğunda bulunan 19/4/2020 tarihli ve 31104 sayılı Resmî Gazete’de yayımlanan Motorlu Araçlar ve Römorkları ile Bunların Aksam, Sistem ve Ayrı Teknik Ünitelerinin Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/2018/858), 14/5/2020 tarihli ve 31127 sayılı Resmî Gazete’de yayımlanan Motorlu Araçlar ve Römorkları ile Bunlar İçin Tasarlanan Aksam, Sistem ve Ayrı Teknik Ünitelerin Genel Güvenliği ve Korunmasız Karayolu Kullanıcılarının ve Yolcuların Korunması ile İlgili Tip Onayı Yönetmeliği (AB/2019/2144), 14/8/2014 tarihli ve 29088 sayılı Resmî Gazete’de yayımlanan Tarım ve Orman Araçlarının Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/167/2013) ve 22/8/2015 tarihli ve 29453 sayılı Resmî Gazete’de yayımlanan İki veya Üç Tekerlekli Motorlu Araçların ve Dört Tekerlekli Motosikletlerin Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/168/2013) kapsamında yer alan teknik düzenlemeleri, 30/9/1996 tarihli ve 96/8657 sayılı Bakanlar Kurulu Kararı ile ülkemizin taraf olduğu Birleşmiş Milletler Avrupa Ekonomik Komisyonu (BM/AEK) İç Ulaşım Komitesince hazırlanan Tekerlekli Araçların, Araçlara Takılan ve/veya Araçlarda Kullanılan Aksam ve Parçaların Müşterek Teknik Talimatlarının Kabulü ve Bu Talimatlar Temelinde Verilen Onayların Karşılıklı Tanınması Koşullarına Dair Anlaşma kapsamında yer alan ve zorunlu uygulanan diğer regülasyonlar ile Avrupa Birliği tarafından yayımlanan ve Bakanlıkça yönetmelik veya tebliğ olarak uyumlaştırılarak yürürlüğe konulan tip onayı mevzuatı kapsamındaki otomotiv ürünlerinin piyasa gözetimi ve denetimi faaliyetlerinin usul ve esasları ile uygunsuzluk halinde alınacak önlem ve yaptırımları kapsar.",
+      "quote": "Aynı Yönetmeliğin 2 nci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "3",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 3- (1) Bu Yönetmelik; 5/3/2020 tarihli ve 7223 sayılı Ürün Güvenliği ve Teknik Düzenlemeler Kanunu ile 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 385 inci ve 392 nci maddelerine ve 9/7/2021 tarihli ve 4269 sayılı Cumhurbaşkanı Kararı ile yürürlüğe konulan Ürünlerin Piyasa Gözetimi ve Denetimine Dair Çerçeve Yönetmelik hükümlerine dayanılarak hazırlanmıştır.",
+      "quote": "Aynı Yönetmeliğin 3 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 4- (1) Bu Yönetmelikte geçen;\na) Aksam: Bir aracın parçası olarak kullanılmak üzere tasarlanmış, herhangi bir düzenleyici mevzuatın şartlarına tabi olan ve düzenleyici mevzuatın bu konuda açık hükümler içerdiği durumlarda araçtan bağımsız olarak tip onayı verilebilen ürünleri,\nb) Araç: Motorlu Araçlar ve Römorkları ile Bunların Aksam, Sistem ve Ayrı Teknik Ünitelerinin Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/2018/858), Tarım ve Orman Araçlarının Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/167/2013) ve İki veya Üç Tekerlekli Motorlu Araçların ve Dört Tekerlekli Motosikletlerin Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/168/2013)’te tanımlanan, karayolunda kullanılan bir motorlu araç veya römorku,\nc) Ayrı teknik ünite: Bir aracın parçası olarak kullanılmak üzere tasarlanmış, herhangi bir düzenleyici mevzuatın hüküm ve şartlarına tabi olan ve düzenleyici mevzuatın bu konuda açık hükümler içerdiği durumlarda, sadece belirli bir veya birkaç araç tipiyle bağlantılı olarak, araçtan bağımsız bir şekilde tip onayı verilebilen bir tertibatı,\nç) Bakan yardımcısı: Sanayi ve Teknoloji Bakanlığı ilgili bakan yardımcısını,\nd) Bakanlık: Sanayi ve Teknoloji Bakanlığını,\ne) BM/AEK Regülasyonu: 30/9/1996 tarihli ve 96/8657 sayılı Bakanlar Kurulu Kararı ile taraf olunan, Birleşmiş Milletler Avrupa Ekonomik Komisyonu (BM/AEK) İç Ulaşım Komitesince hazırlanan Tekerlekli Araçların, Araçlara Takılan ve/veya Araçlarda Kullanılan Aksam ve Parçaların Müşterek Teknik Talimatlarının Kabulü ve Bu Talimatlar Temelinde Verilen Onayların Karşılıklı Tanınması Koşullarına Dair Anlaşma ekinde yer alan teknik düzenlemeyi,\nf) Dağıtıcı: Tedarik zincirinde yer alan ve araç, sistem, aksam, ayrı teknik ünite, parça veya donanımları piyasada bulunduran, imalatçı veya ithalatçı dışındaki herhangi bir gerçek veya tüzel kişiyi,\ng) Duyusal inceleme: Ürünün herhangi bir test veya muayene işlemine tabi tutulmasından önce, denetim personelinin beş duyusunu ve/veya basit ve yaygın olarak kullanımda olan ölçme araçlarını kullanarak yapacağı incelemeyi,\nğ) Düzeltici faaliyet: Bir ürünün ilgili teknik düzenlemesine uygunsuzluğunun ve/veya güvensizliğinin verilen süre içinde üretici tarafından giderilmesi faaliyetini,\nh) Genel Müdürlük: Metroloji ve Sanayi Ürünleri Güvenliği Genel Müdürlüğünü,\nı) Gönüllü geri çağırma: Nihai kullanıcıda veya piyasada yer alan ürünlerin üretici tarafından Bakanlığın müdahalesine gerek kalmadan gönüllü olarak ücretsiz geri çağrılma ve düzeltilme işlemlerini,\ni) Güvenli ürün: Kullanım süresi içinde, normal kullanım koşullarında risk taşımayan veya kabul edilebilir ölçülerde risk taşıyan ve temel gerekler bakımından azami ölçüde koruma sağlayan ürünü,\nj) Güvensiz ürün: Duyusal inceleme veya test ve muayene yoluyla insan sağlığı, can ve mal güvenliği, hayvan ve bitki varlığı ve çevre bakımından güvenli olmadığı tespit edilen ürünü,\nk) İl müdürlüğü: Sanayi ve Teknoloji il müdürlüklerini,\nl) İl müdürü: Sanayi ve Teknoloji il müdürlerini,\nm) Kanun: 5/3/2020 tarihli ve 7223 sayılı Ürün Güvenliği ve Teknik Düzenlemeler Kanununu,\nn) Numune: Test ve muayene yapılmasına ihtiyaç duyulan hallerde, test, muayene veya belgelendirme kuruluşuna gönderilmek üzere alınan ürünü,\no) Otomotiv ürünü: BM/AEK regülasyonları ile AB tarafından yayımlanan ve Bakanlıkça yönetmelik veya tebliğ olarak uyumlaştırılarak yürürlüğe konulan tip onayı mevzuatı kapsamında yer alan araç, aksam, ayrı teknik ünite ve sistemleri,\nö) Periyodik muayene: Trafiğe çıkarılacak araçların teknik şartlara uyup uymadığının ekonomik yapıları da dikkate alınmak suretiyle 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanununa göre belirli zamanlarda yapılan muayenelerini,\np) PGD: Piyasa gözetimi ve denetimini,\nr) Piyasaya arz: Bir ürünün yurt içi piyasada ilk kez bulundurulmasını,\ns) Riskli ürün: Kullanım ömrü ve uygulanabildiği hallerde hizmete sokulmasına, kurulumuna ve bakımına ilişkin kural ve talimatlar dikkate alınmak kaydıyla, normal veya makul bir şekilde öngörülebilen kullanım koşullarında insan sağlığı ve güvenliği, işyerinde sağlık ve güvenlik, tüketicinin korunması, çevre, kamu emniyeti veya diğer bir kamu yararını makul ve kabul edilebilir ölçülerin ötesinde olumsuz etkileme potansiyeli olan ürünü,\nş) Sistem: Bir araçta bir veya birkaç özel işlevi yerine getirmek üzere bir araya getirilmiş ve herhangi bir düzenleyici mevzuatın şartlarına tabi olan ürün grubunu,\nt) Teknik düzenleme: Bir ürünün, ilgili idari hükümler de dâhil olmak üzere, özellikleri, işleme ve üretim yöntemleri, bunlarla ilgili terminoloji, sembol, ambalajlama, işaretleme, etiketleme ve uygunluk değerlendirmesi işlemleri hususlarından biri veya birkaçını belirten ve uyulması zorunlu olan her türlü düzenlemeyi,\nu) Tip onayı: Bir onay kuruluşunun bir araç, sistem, aksam veya ayrı teknik ünite tipinin ilgili idari hüküm ve teknik şartları sağladığını gösteren onaylama işlemini,\nü) Uygun olmayan ürün: İlgili teknik düzenlemesine aykırı olan otomotiv ürününü,\nv) Üretici: Bir ürünü üreten, imal eden, ıslah eden veya ürüne adını, ticari markasını veya ayırt edici işaretini koymak suretiyle kendini üretici olarak tanıtan gerçek veya tüzel kişiyi; üreticinin Türkiye dışında olması halinde üretici tarafından yetkilendirilen temsilciyi ve/veya ithalatçıyı, ürünü üreticinin yetki vermediği bir ithalatçının piyasaya arz etmesi durumunda da ürünü ithal eden ithalatçı firmayı, ayrıca, ürünün tedarik zincirinde yer alan ve faaliyetleri ürünün güvenliğine ilişkin özelliklerini etkileyen gerçek veya tüzel kişiyi,\ny) Ürün Güvenliği ve Denetimi Bilgi Sistemi: Bakanlığın PGD faaliyetlerine ilişkin her türlü bilgi, belge ve verilerin kaydına, elektronik ortamda saklanmasına, gerektiğinde veri girişi, veri çağırma, risk değerlendirmesi ve raporlama uygulamalarına imkân veren sistemi,\nifade eder.",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Teknik düzenlemelere uygun ürünlerin güvenli olduğu kabul edilir. Hakkında teknik düzenlemesi bulunmayan ürünler için, 11/3/2021 tarihli ve 31420 sayılı Resmî Gazete’de yayımlanan Genel Ürün Güvenliği Yönetmeliği hükümleri uygulanır.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Gönüllü geri çağırma faaliyetinde bulunacak üretici bu faaliyete dair talep edilen tüm bilgi ve belgeler ile birlikte faaliyeti tamamlamak için ihtiyaç duyduğu süreyi de belirterek il müdürlüğüne başvurur. Motorlu Araçlar ve Römorkları ile Bunların Aksam, Sistem ve Ayrı Teknik Ünitelerinin Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/2018/858) kapsamında yer alan otomotiv ürünleri için yapılacak gönüllü geri çağırma başvurularında anılan Yönetmeliğin 14 üncü maddesine göre, Tarım ve Orman Araçlarının Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/167/2013) kapsamında yer alan otomotiv ürünleri için yapılacak gönüllü geri çağırma başvurularında anılan Yönetmeliğin 47 nci maddesine göre ve İki veya Üç Tekerlekli Motorlu Araçların ve Dört Tekerlekli Motosikletlerin Tip Onayı ve Piyasa Gözetimi ve Denetimi Hakkında Yönetmelik (AB/168/2013) kapsamında yer alan otomotiv ürünleri için yapılacak gönüllü geri çağırma başvurularında anılan Yönetmeliğin 52 nci maddesine göre ürüne onay veren onay kuruluşunun bilgilendirildiğine dair belgeler il müdürlüğüne iletilir. Başvuruya ilişkin bilgi ve belgelerin eksik veya hatalı olması durumunda başvuru değerlendirmeye alınmaz ve gerekçe üreticiye bildirilir.",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasında yer alan “Müsteşar” ibaresi “bakan yardımcısı” şeklinde, “vali” ibaresi “il müdürü” şeklinde ve üçüncü fıkrasında yer alan “Müsteşar” ibaresi “bakan yardımcısı” şeklinde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Müsteşar",
+      "new": "bakan yardımcısı",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasında yer alan “Müsteşar” ibaresi “bakan yardımcısı” şeklinde, “vali” ibaresi “il müdürü” şeklinde ve üçüncü fıkrasında yer alan “Müsteşar” ibaresi “bakan yardımcısı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "“…” ibaresi “…” şeklinde",
+      "old": "vali",
+      "new": "il müdürü",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasında yer alan “Müsteşar” ibaresi “bakan yardımcısı” şeklinde, “vali” ibaresi “il müdürü” şeklinde ve üçüncü fıkrasında yer alan “Müsteşar” ibaresi “bakan yardımcısı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "12",
+      "action": "replace_phrase",
+      "place": "ve üçüncü fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiştir",
+      "old": "Müsteşar",
+      "new": "bakan yardımcısı",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin ikinci fıkrasında yer alan “Müsteşar” ibaresi “bakan yardımcısı” şeklinde, “vali” ibaresi “il müdürü” şeklinde ve üçüncü fıkrasında yer alan “Müsteşar” ibaresi “bakan yardımcısı” şeklinde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 14 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "14",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 14- (1) Bu Yönetmelikte hüküm bulunmayan hallerde, 14/7/2021 tarihli ve 31541 sayılı Resmî Gazete’de yayımlanan Sanayi ve Teknoloji Bakanlığı Piyasa Gözetimi ve Denetimi Yönetmeliği hükümleri uygulanır.",
+      "quote": "Aynı Yönetmeliğin 14 üncü maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 17- (1) Bu Yönetmelik hükümlerini Sanayi ve Teknoloji Bakanı yürütür.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-31",
+  "file": "20261231-18.htm",
+  "issue": "33477",
+  "regulation": "ELEKTRİK DAĞITIM ŞİRKETLERİNİN SATIN ALMA VE SATIŞ İŞLEMLERİ UYGULAMA YÖNETMELİĞİ",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-18.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=36119&MevzuatTur=7&MevzuatTertip=5",
+  "start_quote": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "29/12/2020 tarihli ve 31349 sayılı Resmî Gazete’de yayımlanan Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliğinin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "2",
+      "action": "replace",
+      "place": "aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "MADDE 2- (1) Bu Yönetmelik; 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanununa tabi olmayan elektrik dağıtım şirketlerinin dağıtım faaliyeti kapsamında gerçekleştirecekleri yapım işleri, mal ve hizmet alımı ile varlık satışı işlerine esas yapılacak satın alma, satma ile ihale süreç ve işlemlerini kapsar.\n(2) Bu Yönetmelik; elektrik dağıtım şirketlerinin dağıtım faaliyeti kapsamında veya dağıtım faaliyeti ile birlikte yürüttüğü aşağıdaki faaliyetleri kapsamaz:\na) Elektrik, su, doğal gaz, toplantı organizasyonu, eğitim, konaklama, ulaşım, sağlık giderleri, reklam verme hizmet alımı, bağımsız denetim hizmetleri, mali müşavirlik, Türkiye Elektrik Dağıtım A.Ş.’nin ilgili mevzuatı kapsamındaki sigorta poliçesi alımları haricindeki sigorta alımları, araç takip sistemlerine yönelik alımlar, nakit tahsilatına yönelik hizmet alımları, kargo hizmeti alımları, hukuki danışmanlık ve avukatlık hizmet alımları, kamu kurumları ve üniversitelerden alınan hizmet ve danışmanlık alımları, veri ve ses hatları gibi telekomünikasyon hizmet alımları, araç bakım onarımları, periyodik sağlık muayenesi hizmet alımı, personel yemekleri ile ilgili hizmet ve malzeme alımları, iş sağlığı ve güvenliği ile ilgili malzeme alımlarını.\nb) Ar-Ge bütçesi kapsamında yapacağı alımları.\nc) İktisadî ve teknik bütünlük dikkate alınarak 300.000 TL’nin altında maliyeti olan yapım, mal ve hizmet alımı işlerini.\nç) Ar-Ge projesi olarak kabul edilen projelerden proje sonuç raporunda başarılı ve faydalı olduğu değerlendirilen projelerin yaygınlaştırılması amacıyla yapılan satışları.",
+      "quote": "29/12/2020 tarihli ve 31349 sayılı Resmî Gazete’de yayımlanan Elektrik Dağıtım Şirketlerinin Satın Alma ve Satış İşlemleri Uygulama Yönetmeliğinin 2 nci maddesi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (bb), (cc) ve (çç) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+    "changes": [
+     {
+      "article": "4",
+      "action": "replace",
+      "place": "birinci fıkrasının (bb), (cc) ve (çç) bentleri aşağıdaki şekilde değiştirilmiş",
+      "old": "",
+      "new": "bb) Yerli katkı oranı: 25/1/2025 tarihli ve 32793 sayılı Resmî Gazete’de yayımlanan Yerli Malı Tebliği (SGM-2024/10) ile belirlenen formülle hesaplanarak bulunan oranı,\ncc) Yerli malı: Yerli Malı Tebliği (SGM-2024/10) ile belirlenen kriterlere uygun mamulü,\nçç) Yerli malı belgesi: Yerli Malı Tebliği (SGM-2024/10) uyarınca alınan, istekliler tarafından teklif edilen malın yerli malı olduğunu gösteren belgeyi,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (bb), (cc) ve (çç) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "4",
+      "action": "add",
+      "place": "ve aynı fıkraya aşağıdaki bentler eklenmiştir",
+      "old": "",
+      "new": "ee) Milli Akıllı Sayaç Sistemi (MASS): Elektrik dağıtım sisteminde kullanılan sayaç ve/veya uç birim ile merkezi haberleşme yazılımı arasında haberleşme protokolü çerçevesinde uzaktan iki yönlü veri haberleşmesini mümkün kılan, verilerin doğrulanması, saklanması, işlenmesi ve son kullanıcı dahil ilgili taraflara sunulması amacıyla gerekli yazılım, donanım ve iletişim altyapısını kapsayan akıllı sayaç sistemini,\nff) Kapsam dışı alım: Bu Yönetmelikte düzenlenen ihale usullerine tabi olmaksızın gerçekleştirilen alımları,",
+      "quote": "Aynı Yönetmeliğin 4 üncü maddesinin birinci fıkrasının (bb), (cc) ve (çç) bentleri aşağıdaki şekilde değiştirilmiş ve aynı fıkraya aşağıdaki bentler eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 5 inci maddesinin ikinci, dördüncü ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "ikinci, dördüncü ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Tek bir sözleşmeye bağlanacak olan işlerin üst limit tutarı, her bir sözleşme yılı için uygulama dönemine ait ilk onaylı yatırım planında yer alan yıllık yatırım tavanının %10’unu aşamaz. Sözleşme süresinin bir yıldan fazla olması halinde üst limit tutarı, on ikiye bölünerek sözleşme süresinin denk geldiği ay sayısı ile çarpılarak üst limit hesaplanır. Bir aydan kısa süreler tam ay olarak dikkate alınır. Yabancı para birimi ile imzalanan sözleşmeler için sözleşmenin imzalandığı tarihte geçerli olan Türkiye Cumhuriyet Merkez Bankasınca ilan edilen döviz satış kuru baz alınır. Şebeke işletim sistemi yatırımları karakteristiğindeki işler için bu fıkrada belirtilen parasal üst limitler uygulanmaz.",
+      "quote": "Aynı Yönetmeliğin 5 inci maddesinin ikinci, dördüncü ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasında yer alan “Tesis varlıklarının güvence altına alınması” ibaresi “Türkiye Elektrik Dağıtım A.Ş.’nin ilgili mevzuatı” şeklinde, beşinci fıkrasının (d) bendinde yer alan “ikiden” ibaresi “birden” şeklinde değiştirilmiş, aynı maddenin dördüncü fıkrası ve altıncı fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "ikinci fıkrasında yer alan “…” ibaresi “…” şeklinde",
+      "old": "Tesis varlıklarının güvence altına alınması",
+      "new": "Türkiye Elektrik Dağıtım A.Ş.’nin ilgili mevzuatı",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasında yer alan “Tesis varlıklarının güvence altına alınması” ibaresi “Türkiye Elektrik Dağıtım A.Ş.’nin ilgili mevzuatı” şeklinde, beşinci fıkrasının (d) bendinde yer alan “ikiden” ibaresi “birden” şeklinde değiştirilmiş, aynı maddenin dördüncü fıkrası ve altıncı fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "replace_phrase",
+      "place": "beşinci fıkrasının (d) bendinde yer alan “…” ibaresi “…” şeklinde değiştirilmiş",
+      "old": "ikiden",
+      "new": "birden",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasında yer alan “Tesis varlıklarının güvence altına alınması” ibaresi “Türkiye Elektrik Dağıtım A.Ş.’nin ilgili mevzuatı” şeklinde, beşinci fıkrasının (d) bendinde yer alan “ikiden” ibaresi “birden” şeklinde değiştirilmiş, aynı maddenin dördüncü fıkrası ve altıncı fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "6",
+      "action": "replace",
+      "place": "dördüncü fıkrası ve altıncı fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(4) İlan yapılmaksızın tekliflerin hazırlanması için yeterli süre tanınmak suretiyle davet edilecek istekli ile dağıtım şirketinin ihtiyaçlarını en uygun şekilde karşılamak amacıyla teknik şartlar ve fiyat üzerinde görüşme yapılarak;\na) İhtiyacın sadece gerçek veya tüzel, tek kişi tarafından karşılanabileceğinin tespit edilmesi halinde,\nb) Tek bir gerçek veya tüzel kişinin ihtiyaç ile ilgili özel bir hakka sahip olması durumunda,\nc) Mevcut mal, ekipman, teknoloji veya hizmetlerle uyumun ve standardizasyonunun sağlanması için ihtiyaç duyulan yedek parça, malzeme veya hizmetin ilk alım yapılanın dışında başka gerçek veya tüzel kişiden temin edilememesi halinde,\nç) Doğal afetler, salgın hastalıklar, can ve mal kaybı tehlikesi gibi ani ve beklenmeyen veya elektrik dağıtım şirketleri tarafından önceden öngörülemeyen olayların ortaya çıkması üzerine alımın yapılmasının zorunlu olması halinde,\nd) Asansör, jeneratör, kombi, kazan, araç üstü tesisler gibi şebeke dışı periyodik bakım onarım hizmet alımları, akaryakıt ve elektrikli araçlar için şarj hizmeti alımları, gayrimenkul satınalma ve kiralama gibi mal ve hizmet alımları, gayrimenkul kiraya verme işleri, tefrişat malzemeleri alımları,\ne) Sözleşmesine ve ilgili mevzuata uygun şekilde; herhangi bir sebeple yüklenicinin namı hesabına yaptırılması gereken işler ile fiziki gerçekleşmesi %75 veya üzerinde olan; fesih veya tasfiye edilen işlerin tamamlatılmasına yönelik işler,\nf) Kurum tarafından kabul edilen Ar-Ge projelerinden, sonuç raporunda başarılı ve faydalı olduğu değerlendirilen projelerin yaygınlaştırılması amacıyla ilgili Ar-Ge projesinin sonuçlanma tarihinden veya olması durumunda ilgili Ür-Ge faaliyetinin sonuçlanma tarihinden itibaren 5 yıl boyunca yapılacak alımlar,\ndoğrudan temin usulü ile ihale süreci beklenmeden görevlendirilecek kişiler tarafından, (a), (b), (c) ve (f) bentlerinde belirtilen durumlar ile gayrimenkul satın alma ve kiralama gibi mal ve hizmet alımları, gayrimenkul kiraya verme işleri haricindeki alımlarda en az üç teklif almak sureti ile piyasada fiyat araştırması yapılarak ihtiyaçlar temin edilebilir. Bu hususlara ilişkin gerekçeler ile ispatlayıcı tüm bilgi ve belgeler dosyasında muhafaza edilir.",
+      "quote": "Aynı Yönetmeliğin 6 ncı maddesinin ikinci fıkrasında yer alan “Tesis varlıklarının güvence altına alınması” ibaresi “Türkiye Elektrik Dağıtım A.Ş.’nin ilgili mevzuatı” şeklinde, beşinci fıkrasının (d) bendinde yer alan “ikiden” ibaresi “birden” şeklinde değiştirilmiş, aynı maddenin dördüncü fıkrası ve altıncı fıkrasının (ç) bendi aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 7 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "7",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Aday, istekliler ve ihale dokümanı alanlara yapılacak her türlü bildirim ve tebligatların öncelikle kayıtlı elektronik posta ile yapılması esastır. Bu şekilde bildirim yapılamaması halinde imza karşılığı elden veya iadeli taahhütlü mektup ile tebliğ işlemi gerçekleştirilir.",
+      "quote": "Aynı Yönetmeliğin 7 nci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 8 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "8",
+      "action": "replace",
+      "place": "üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) İhale veya ön yeterlik ilanında, yerli malı teklif eden yerli istekliler lehine fiyat avantajı uygulanacağı ve oranı belirtilir.",
+      "quote": "Aynı Yönetmeliğin 8 inci maddesinin üçüncü fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 9 uncu maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "9",
+      "action": "replace",
+      "place": "altıncı fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(6) Yalnızca yerli isteklilerin katılabileceğine yönelik düzenleme yapılan ihalelerde, yalnızca yerli isteklilerin katılabileceğine; yerli malı teklif eden yerli isteklilere avantaj sağlanan ihalelerde ise, yerli malı teklif edenler lehine tanınan fiyat avantajı oranı, fiyat avantajının nasıl uygulanacağı ve benzeri hususlara ihale ilanında veya davet mektubunda ve ihale dokümanında yer verilir.",
+      "quote": "Aynı Yönetmeliğin 9 uncu maddesinin altıncı fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 11 inci maddesinin başlığı “İhalelerde yerli istekli ve yerli malı avantajı uygulaması” şeklinde, aynı maddenin üçüncü fıkrasının (a) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "11",
+      "action": "replace",
+      "place": "başlığı “…” şeklinde",
+      "old": "",
+      "new": "İhalelerde yerli istekli ve yerli malı avantajı uygulaması",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin başlığı “İhalelerde yerli istekli ve yerli malı avantajı uygulaması” şeklinde, aynı maddenin üçüncü fıkrasının (a) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     },
+     {
+      "article": "11",
+      "action": "replace",
+      "place": "üçüncü fıkrasının (a) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "a) İsteklilerce teklif edilen malın yerli malı olduğu, yerli malı belgesi ile belgelendirilir. Yerli malı belgesi ve yerli katkı oranlarına ilişkin uygulamalar ve düzenlemelerde Yerli Malı Tebliği (SGM-2024/10) hükümleri esas alınır.",
+      "quote": "Aynı Yönetmeliğin 11 inci maddesinin başlığı “İhalelerde yerli istekli ve yerli malı avantajı uygulaması” şeklinde, aynı maddenin üçüncü fıkrasının (a) ve (ç) bentleri aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 12 nci maddesinin birinci, ikinci, üçüncü ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "12",
+      "action": "replace",
+      "place": "birinci, ikinci, üçüncü ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(1) Dağıtım şirketlerinin yapacağı ihalelere, aşağıdaki gerçek/tüzel kişiler katılamazlar:\na) Kamu kurum ve kuruluşları tarafından yasaklı olarak belirlenen veya mahkeme kararıyla kamu ihalelerine katılmaktan yasaklanmış olanlar ile 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu kapsamına giren suçlardan veya örgütlü suçlardan veyahut kendi ülkesinde ya da yabancı bir ülkede kamu görevlilerine rüşvet verme suçundan dolayı hükümlü bulunan gerçek kişiler ve bu suçlardan hükümlü bulunan gerçek kişilerin yetkilisi veya %10’dan fazla doğrudan ya da dolaylı ortak olduğu tüzel kişiler.\nb) Dağıtım şirketinin yönetim kurulu üyeleri, yöneticileri ve ihale yetkilisi kişileri.\nc) (b) bendi kapsamındaki kişilerin eşleri ile üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımları ile evlatlıkları ve evlat edinenleri, doğrudan veya alt yüklenici olarak, kendileri veya başkaları adına.\nç) Dağıtım şirketi çalışanları ve bunların başka bir tüzel kişilikte de çalışması durumunda çalıştığı tüzel kişiler.\n(a), (b), (c) ve (ç) bentlerinde belirtilen gerçek ve tüzel kişilerin ihaleye katılması durumunda bu istekliler ihale dışı bırakılır. Ayrıca bu durumun tekliflerin değerlendirmesi aşamasında tespit edilememesi ve bu isteklilerden birinin ihaleyi alması durumunda ihale iptal edilir.\n(2) İhaleye katılacak isteklilerden; birinci fıkra kapsamında bulunmadığına dair beyanı, ekonomik ve mali yeterlik ile mesleki ve teknik yeterliklere ilişkin kriterler ihale dokümanında belirtilerek işin tekniğine uygun olarak bilgi ve belge istenir. İhale ilanında ekonomik ve mali yeterlik ile mesleki ve teknik yeterliklere ilişkin kriterler belirtilir. Bu kapsamda;\na) Ekonomik ve mali yeterlik ile mesleki ve teknik yeterliğin saptanması amacıyla öngörülecek değerlendirme kriterleri ve istenecek belgeler, rekabeti engelleyecek şekilde belirlenemez, alım konusu iş veya benzer işler aşağıdaki hususlar dikkate alınarak tarif edilir;\n1) Benzer işlerin tarifinde; en az 3 örnek belirtmek ve “ve muadili” ifadesini kullanmak kaydıyla marka belirtilebilir.\n2) İş deneyim belgeleri için belirlenen benzer işler, genel anlamda tarif edilir, rekabeti engelleyici şekilde, benzer iş alanı çok daraltılarak, bir ya da birbirine çok benzeyen birkaç iş baz alınarak belirlenemez.\n3) İsteklilere ve ürünlere ilişkin olarak yabancı belgelendirme kuruluşları tarafından düzenlenen ve zorunlu olmayan belgeler yeterlik şartı olarak belirlenemez.\n4) Varlık satışı ihalelerinde, yalnızca elektrik dağıtım şirketlerinden alınan iş deneyim belgelerinin kabul edilmesi şartı konulamaz.\n5) Varlık satışı ihalelerinde, ihale konusu işin yapımında kullanılacak araç ve gereçlerin isteklilerin öz malı olması tek şart olarak istenemez. Yeterlik şartları ve şartnameler, söz konusu araç ve gereçlerin kiralama yolu ile de karşılanabileceği şekilde düzenlenir.\n6) Varlık satışı ihalelerinde satışa konu malzemeye ilişkin olmayan yeterlik şartları konulamaz, sertifika ve benzeri belgeler talep edilemez.\nb) Kiraya verme işleri hariç, elektrik dağıtım şirketi tarafından açık ihalelerde ihale konusu iş ile ilgili iş deneyim belgesi istenir. İstenecek iş deneyim belgesi tutarları, isteklinin, her bir sözleşme için yıllık toplam teklif bedeli tutarının %150’sinden fazla %25’inden az olamaz. Malzeme ihalelerinde, malzeme tedarikinin ve garanti şartlarının belgelendirilmesi halinde söz konusu belgeler iş deneyim belgesi olarak kabul edilebilir ve %25 asgari iş deneyim belgesi şartı aranmayabilir. Yıllık ciro ve benzeri mali yeterlik belgeleri istenmesi halinde bu belge tutarları her bir sözleşme için yıllık toplam teklif bedeli tutarının %200'ünden fazla olamaz.\n(3) Ekonomik açıdan en avantajlı teklif, teklif fiyatı veya teklif fiyatının yanı sıra, işletme ve bakım maliyeti, verimlilik, kalite ve teknik üstünlükler, iş sağlığı ve güvenliği performansı gibi fiyat dışı unsurlar da dikkate alınarak puanlama yöntemi ile belirlenebilir. Bu kapsamda;\na) Fiyat dışındaki unsurların parasal değerleri veya nispi ağırlıkları ile hesaplama yöntemi ve bu unsurlara ilişkin değerlendirmenin puanlama yöntemi ile yapılabilmesi için teklif sahibi tarafından sunulacak belge veya numunenin, ihale dokümanlarında açıkça ifade edilmesi gerekir. Bu durumda uygulanacak kriterlerin rekabeti engellememesi ve bir firmayı veya bir ürünü tanımlamaması gerekir.\nb) Teklif değerlendirmelerinin fiyat dışında belirlenen unsurlar da geçerli olacak şekilde puanlama yöntemi ile yapılacak ihalelerde, ihale konusu işin tekniğine göre ikinci fıkrada belirtilen bilgi veya belgelerden hangilerinin değerlendirmede kullanılacağı ve puan değerleri, ihale dokümanında belirtilir.\nc) Fiyatla birlikte fiyat dışı unsurlar da dikkate alınarak puanlama yöntemi ile en uygun teklifin belirlendiği ihalelerde, ihale komisyonunca; fiyat dışı unsurlara, bu unsurların parasal değerlerine veya nispi ağırlıklarına ve hesaplamaya ilişkin işlemlerin gerekçelerinin yer aldığı açıklama belgesi düzenlenir.",
+      "quote": "Aynı Yönetmeliğin 12 nci maddesinin birinci, ikinci, üçüncü ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 13 üncü maddesinin beşinci ve yedinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "13",
+      "action": "replace",
+      "place": "beşinci ve yedinci fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(5) Yapılacak olan ihalelerde, gelen tekliflerin ikiden az olması ve teklifin alım için yaklaşık maliyetin üzerinde satış için ise altında olması durumunda ihale iptal edilir. İhalenin iptal edilmesi halinde, bu durum ihale komisyonunca hazırlanan bir tutanakla tespit altına alınır ve yenilenen ihale, 8 inci madde hükümlerine uygun olarak ilan edilir. Tekrar edilen ihalede bu maddede belirtilen teklif sayısı şartı aranmaz. Yenilenen ihalenin, ilk ihale tarihinden sonraki 30 gün içinde yapılması durumunda ilk ihalede teklif veren isteklinin yeniden ihaleye katılması ve tek istekli olması durumunda; teklifin satın alma için ilk ihalede verdiği tekliften daha yüksek ve satış için ilk ihalede verdiği tekliften daha düşük olması veya teklifin alım için yaklaşık maliyetin üzerinde satış için ise altında olması durumunda teklif değerlendirmeye alınmaz. Bu hususlara ihale dokümanında yer verilir.",
+      "quote": "Aynı Yönetmeliğin 13 üncü maddesinin beşinci ve yedinci fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "15",
+      "action": "replace",
+      "place": "ikinci fıkrası aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(2) Kapsam dışı ve doğrudan temin yöntemiyle yapılan alımlar hariç, yapılacak tüm satın alma-satma ve ihale işleri, metodu ile birlikte 8 inci maddeye uygun olarak yayımlanır.",
+      "quote": "Aynı Yönetmeliğin 15 inci maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğin 17 nci maddesine aşağıdaki fıkra eklenmiştir.",
+    "changes": [
+     {
+      "article": "17",
+      "action": "add",
+      "place": "aşağıdaki fıkra eklenmiştir",
+      "old": "",
+      "new": "(2) Her uygulama dönemi başlangıç yılına ait tek bir sözleşmeye bağlanacak olan işlerin üst limit tutarı hesaplanmasında MLt-1 ilk onaylı yatırım planında ilgili uygulama döneminin ilk yılına ait yatırım tavanı olarak dikkate alınır.",
+      "quote": "Aynı Yönetmeliğin 17 nci maddesine aşağıdaki fıkra eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki ek madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "ek 1",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "MASS kapsamındaki alımlar\nEK MADDE 1- (1) MASS kapsamındaki akıllı sayaç eko, akıllı sayaç pro ve bu sayaçlara ait modem alımlarına ilişkin hususlar Kurul tarafından belirlenir.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki ek madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "geçici 2",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Geçiş hükmü\nGEÇİCİ MADDE 2- (1) Bu maddenin yürürlüğe girdiği tarih itibarıyla ihale ilanı yapılmış ve sözleşmeye bağlanmamış ihaleler için bu maddeyi ihdas eden Yönetmelik ile yapılan düzenlemeler uygulanmaz.",
+      "quote": "Aynı Yönetmeliğe aşağıdaki geçici madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-31",
+  "file": "20261231-21.htm",
+  "issue": "33477",
+  "regulation": "İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2022/1)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-21.htm",
+  "official": null,
+  "start_quote": "Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "review",
+    "order": "24/12/2021 tarihli ve 31699 sayılı Resmî Gazete’de yayımlanan İthalatta Gözetim Uygulanmasına İlişkin Tebliğ (Tebliğ No: 2022/1)’in EK 1’inde yer alan Kayda Alınan Eşya Listesine 0306.95 gümrük tarife pozisyonlu eşya satırından sonra gelmek üzere aşağıdaki satırlar eklenmiştir.",
+    "changes": []
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin EK 1’inde yer alan Kayda Alınan Eşya Listesine 0804.40.00.00.00 gümrük tarife istatistik pozisyonlu eşya satırından sonra gelmek üzere aşağıdaki satır eklenmiştir.",
+    "changes": []
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin EK 1’inde yer alan Kayda Alınan Eşya Listesine 1006.40 gümrük tarife pozisyonlu eşya satırından sonra gelmek üzere aşağıdaki satır eklenmiştir.",
+    "changes": []
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin EK 1’inde yer alan Kayda Alınan Eşya Listesine 2008.19 gümrük tarife pozisyonlu eşya satırından sonra gelmek üzere aşağıdaki satırlar eklenmiştir.",
+    "changes": []
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğin EK 2’sindeki Kayıt Belgesi Başvurusuna Eklenecek Belgeler bölümünün (3) numaralı maddesinde yer alan “1 yıl” ibaresi “3 yıl” olarak değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "annex",
+      "action": "replace_phrase",
+      "place": "yer alan “…” ibaresi “…” olarak değiştirilmiştir",
+      "old": "1 yıl",
+      "new": "3 yıl",
+      "quote": "Aynı Tebliğin EK 2’sindeki Kayıt Belgesi Başvurusuna Eklenecek Belgeler bölümünün (3) numaralı maddesinde yer alan “1 yıl” ibaresi “3 yıl” olarak değiştirilmiştir.",
+      "source": "rules",
+      "state": "unchecked"
+     }
+    ],
+    "from": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "day": "2026-12-31",
+  "file": "20261231-22.htm",
+  "issue": "33477",
+  "regulation": "İTHALATTA HAKSIZ REKABETİN ÖNLENMESİNE İLİŞKİN TEBLİĞ (TEBLİĞ NO: 2026/17)",
+  "gazette": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-22.htm",
+  "official": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=46176&MevzuatTur=9&MevzuatTertip=5",
+  "start_quote": "Bu Tebliğin; a) 1 inci maddesi yayımı tarihini takip eden otuzuncu gün, b) Diğer hükümleri yayımı tarihinde yürürlüğe girer.",
+  "items": [
+   {
+    "state": "read",
+    "order": "16/6/2026 tarihli ve 33282 sayılı Resmî Gazete’de yayımlanan İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2026/17)’in 5 inci maddesinin üçüncü, dördüncü, beşinci ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+    "changes": [
+     {
+      "article": "5",
+      "action": "replace",
+      "place": "üçüncü, dördüncü, beşinci ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir",
+      "old": "",
+      "new": "(3) Gümrük idareleri, 7225.99.00.00.21, 7225.99.00.00.22, 7225.99.00.00.29 ve 7225.99.00.00.90 GTİP’leri altında sınıflandırılan ve önlemden muaf olan “levha haddehanesinde haddelenmiş levha sac” ürünlerinin ithalatında 10/10/2024 tarihli ve 32688 sayılı Resmî Gazete’de yayımlanan Gümrük Genel Tebliği (Serbest Dolaşıma Giriş) (Seri No:18)’nin 5 inci maddesi hükümlerini uygular.\n(4) Gümrük idareleri, 4 üncü maddede GTİP’i, eşya tanımı ve menşe ülkesi belirtilen eşyanın 1.620 mm’den geniş olup yalnızca motorlu kara taşıtları/binek otomobil imalinde kullanılmak üzere önlemden muaf olanlarının ithalatında Gümrük Genel Tebliği (Serbest Dolaşıma Giriş) (Seri No:18)’nin 5 inci maddesi hükümlerini uygular.\n(5) Gümrük idareleri, 4 üncü maddede GTİP’i, eşya tanımı ve menşe ülkesi belirtilen önlemden muaf olan “pos-mac” ürünlerinin ithalatında Gümrük Genel Tebliği (Serbest Dolaşıma Giriş) (Seri No:18)’nin 5 inci maddesi hükümlerini uygular.\n(6) Gümrük idareleri, 7225.99.00.00.29 ve 7226.99.70.00.29 GTİP’leri altında sınıflandırılan ve önlemden muaf olan “kaplama oranının %90’dan daha az çinko içerdiği boyanmamış ürünlerin” ithalatında Gümrük Genel Tebliği (Serbest Dolaşıma Giriş) (Seri No:18)’nin 5 inci maddesi hükümlerini uygular.",
+      "quote": "16/6/2026 tarihli ve 33282 sayılı Resmî Gazete’de yayımlanan İthalatta Haksız Rekabetin Önlenmesine İlişkin Tebliğ (Tebliğ No: 2026/17)’in 5 inci maddesinin üçüncü, dördüncü, beşinci ve altıncı fıkraları aşağıdaki şekilde değiştirilmiştir.",
+      "source": "rules",
+      "state": "waiting"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "read",
+    "order": "Aynı Tebliğe aşağıdaki ek madde eklenmiştir.",
+    "changes": [
+     {
+      "article": "ek 1",
+      "action": "add",
+      "place": "eklenmiştir",
+      "old": "",
+      "new": "Ek karar\nEK MADDE 1- (1) Gümrük idareleri, Ek-1’de yer alan tablodaki 7210.49.00.90.11 GTİP’i altında sınıflandırılan “Yüzey İşleme Sonrası Teknolojisi (Post-Surface Treatment Technology) - LP (Yağlayıcı Fosfat) çelikler”, 7225.50.80.00.12 GTİP’i altında sınıflandırılan “780 MPa ve üzeri ileri yüksek dayanımlı çelikler” ve 7225.92.00.00.10 GTİP’i altında sınıflandırılan “Yüzey İşleme Sonrası Teknolojisi (Post-Surface Treatment Technology) - LP (Yağlayıcı Fosfat) çelikler” ve/veya “780 MPa ve üzeri ileri yüksek dayanımlı çelikler” ürünlerinin yalnızca motorlu kara taşıtları/binek otomobil imalinde kullanılmak kaydıyla önlemden muaf olanlarının ithalatında Gümrük Genel Tebliği (Serbest Dolaşıma Giriş) (Seri No:18)’nin 5 inci maddesi hükümlerini uygular.",
+      "quote": "Aynı Tebliğe aşağıdaki ek madde eklenmiştir.",
+      "source": "rules",
+      "state": "confirmed"
+     }
+    ],
+    "from": "2026-12-31"
+   },
+   {
+    "state": "review",
+    "order": "Aynı Tebliğin Ek-1’i ekteki şekilde değiştirilmiştir.",
+    "changes": []
+   }
+  ]
+ }
+]
